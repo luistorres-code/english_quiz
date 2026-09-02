@@ -116,6 +116,15 @@
 			"level": "B1-B2",
 			"icon": "�️",
 			"color": "#6b46c1"
+		},
+		{
+			"id": "get",
+			"title": "El Verbo Get",
+			"subtitle": "Become, Obtain, Passive, Causative & Phrasal Verbs",
+			"description": "Domina los múltiples usos de 'get': become/obtener/llegar, voz pasiva, causativo (get something done) y los phrasal verbs más comunes.",
+			"level": "B1-B2",
+			"icon": "🎁",
+			"color": "#319795"
 		}
 	]
 }
