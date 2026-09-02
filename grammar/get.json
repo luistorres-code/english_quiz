@@ -5,6 +5,42 @@
 	"estimatedTime": "18-22 min",
 	"sections": [
 		{
+			"title": "Explicado de Manera Sencilla",
+			"description": "Si \"get\" te sigue pareciendo confuso, olvida las reglas por un momento. Aquí está explicado de la forma más simple posible, sin tecnicismos, para que te quede claro de una vez.",
+			"uses": [
+				{
+					"use": "1. Get = Conseguir / obtener",
+					"example": "I get a coffee.",
+					"translation": "Consigo un café.",
+					"note": "Es la idea más básica: cuando obtienes, compras o recibes algo, usa get."
+				},
+				{
+					"use": "2. Get = Ponerte de cierta forma",
+					"example": "I get tired.",
+					"translation": "Me pongo cansado.",
+					"note": "Cuando algo cambia en ti o en una cosa (antes no, ahora sí), usa get + esa palabra."
+				},
+				{
+					"use": "3. Get = Llegar a un lugar",
+					"example": "I get home at 6.",
+					"translation": "Llego a casa a las 6.",
+					"note": "Get + lugar significa llegar ahí. Sin \"to\" cuando el lugar es \"home\"."
+				},
+				{
+					"use": "4. Get = Que algo te pase",
+					"example": "I get hurt.",
+					"translation": "Me lastimo / me pasa algo malo.",
+					"note": "Get + una palabra terminada en -ed casi siempre significa que algo te sucede a ti."
+				},
+				{
+					"use": "5. El truco final",
+					"example": "Get = comprar, ponerte, llegar, recibir, que te pase algo... ¡todo junto!",
+					"translation": "Get es la palabra \"comodín\" del inglés hablado.",
+					"note": "Si no sabes qué palabra usar en una conversación informal, prueba con get. Casi siempre funciona."
+				}
+			]
+		},
+		{
 			"title": "Get = Become / Obtain / Arrive",
 			"structure": "Subject + get + adjective/noun/adverb of place",
 			"description": "'Get' es uno de los verbos más versátiles del inglés. Sus tres significados más básicos son: convertirse en (become), obtener/recibir (obtain/receive) y llegar (arrive).",
@@ -43,15 +79,28 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + get(s)/got + adjective/noun",
-					"examples": ["I get bored easily", "She gets good grades", "We got home late", "They got a puppy"]
+					"examples": [
+						"I get bored easily",
+						"She gets good grades",
+						"We got home late",
+						"They got a puppy"
+					]
 				},
 				"negative": {
 					"structure": "Subject + don't/doesn't/didn't + get + adjective/noun",
-					"examples": ["I don't get tired", "He doesn't get much sleep", "We didn't get there on time"]
+					"examples": [
+						"I don't get tired",
+						"He doesn't get much sleep",
+						"We didn't get there on time"
+					]
 				},
 				"interrogative": {
 					"structure": "Do/Does/Did + subject + get + adjective/noun?",
-					"examples": ["Do you get nervous?", "Did she get the job?", "What time did you get home?"]
+					"examples": [
+						"Do you get nervous?",
+						"Did she get the job?",
+						"What time did you get home?"
+					]
 				}
 			}
 		},
@@ -88,15 +137,28 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + get(s)/got + past participle",
-					"examples": ["I get confused", "She got promoted", "We got invited", "They got engaged"]
+					"examples": [
+						"I get confused",
+						"She got promoted",
+						"We got invited",
+						"They got engaged"
+					]
 				},
 				"negative": {
 					"structure": "Subject + don't/doesn't/didn't + get + past participle",
-					"examples": ["I don't get confused", "He didn't get hurt", "We didn't get invited"]
+					"examples": [
+						"I don't get confused",
+						"He didn't get hurt",
+						"We didn't get invited"
+					]
 				},
 				"interrogative": {
 					"structure": "Do/Does/Did + subject + get + past participle?",
-					"examples": ["Did you get hurt?", "Does she get stressed?", "Did they get married?"],
+					"examples": [
+						"Did you get hurt?",
+						"Does she get stressed?",
+						"Did they get married?"
+					],
 					"note": "Compara: 'be married' (estado, ya casado) vs 'get married' (acción, el proceso de casarse)"
 				}
 			}
@@ -134,15 +196,25 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + get(s)/got + object + past participle",
-					"examples": ["I get my teeth checked every year", "He got his suit cleaned", "We got the roof repaired"]
+					"examples": [
+						"I get my teeth checked every year",
+						"He got his suit cleaned",
+						"We got the roof repaired"
+					]
 				},
 				"negative": {
 					"structure": "Subject + don't/doesn't/didn't + get + object + past participle",
-					"examples": ["I didn't get my car serviced", "She doesn't get her nails done often"]
+					"examples": [
+						"I didn't get my car serviced",
+						"She doesn't get her nails done often"
+					]
 				},
 				"interrogative": {
 					"structure": "Do/Does/Did + subject + get + object + past participle?",
-					"examples": ["Did you get your resume checked?", "Does he get his hair cut regularly?"]
+					"examples": [
+						"Did you get your resume checked?",
+						"Does he get his hair cut regularly?"
+					]
 				}
 			}
 		},
