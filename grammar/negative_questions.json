@@ -1,8 +1,12 @@
 {
+	"id": "negative_questions",
 	"title": "Preguntas Negativas en Inglés",
 	"subtitle": "Negative Questions - Don't you...?, Isn't he...?",
 	"level": "B1-B2",
+	"icon": "❓",
+	"color": "#e53e3e",
 	"estimatedTime": "10-15 minutos",
+	"description": "Aprende a formar y usar preguntas negativas para expresar sorpresa, confirmar información o hacer invitaciones corteses.",
 	"sections": [
 		{
 			"title": "¿Qué son las Preguntas Negativas?",
@@ -37,66 +41,185 @@
 		},
 		{
 			"title": "Formación con diferentes tiempos verbales",
-			"sections": [
+			"blocks": [
 				{
-					"tense": "Present Simple",
-					"structure": "Don't/Doesn't + sujeto + verbo base + ?",
-					"examples": ["Don't you work here? → ¿No trabajas aquí?", "Doesn't she speak English? → ¿No habla ella inglés?", "Don't they live nearby? → ¿No viven cerca?"],
-					"rules": ["Don't para I, you, we, they", "Doesn't para he, she, it"]
+					"type": "subsection",
+					"title": "Present Simple",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "Don't/Doesn't + sujeto + verbo base + ?",
+							"title": "Estructura"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Don't you work here? → ¿No trabajas aquí?",
+								"Doesn't she speak English? → ¿No habla ella inglés?",
+								"Don't they live nearby? → ¿No viven cerca?"
+							],
+							"title": "Ejemplos"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Don't para I, you, we, they",
+								"Doesn't para he, she, it"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Present Continuous",
-					"structure": "Aren't/Isn't + sujeto + verb-ing + ?",
-					"examples": ["Aren't you coming with us? → ¿No vienes con nosotros?", "Isn't he working today? → ¿No está trabajando hoy?", "Aren't they studying for the exam? → ¿No están estudiando para el examen?"],
-					"rules": ["Aren't para I, you, we, they", "Isn't para he, she, it"]
+					"type": "subsection",
+					"title": "Present Continuous",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "Aren't/Isn't + sujeto + verb-ing + ?",
+							"title": "Estructura"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Aren't you coming with us? → ¿No vienes con nosotros?",
+								"Isn't he working today? → ¿No está trabajando hoy?",
+								"Aren't they studying for the exam? → ¿No están estudiando para el examen?"
+							],
+							"title": "Ejemplos"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Aren't para I, you, we, they",
+								"Isn't para he, she, it"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Past Simple",
-					"structure": "Didn't + sujeto + verbo base + ?",
-					"examples": ["Didn't you see the movie? → ¿No viste la película?", "Didn't she call you yesterday? → ¿No te llamó ayer?", "Didn't they finish the project? → ¿No terminaron el proyecto?"],
-					"rules": ["Didn't para todas las personas"]
+					"type": "subsection",
+					"title": "Past Simple",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "Didn't + sujeto + verbo base + ?",
+							"title": "Estructura"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Didn't you see the movie? → ¿No viste la película?",
+								"Didn't she call you yesterday? → ¿No te llamó ayer?",
+								"Didn't they finish the project? → ¿No terminaron el proyecto?"
+							],
+							"title": "Ejemplos"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Didn't para todas las personas"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Future Simple",
-					"structure": "Won't + sujeto + verbo base + ?",
-					"examples": ["Won't you be there? → ¿No estarás ahí?", "Won't she graduate this year? → ¿No se graduará este año?", "Won't they help us? → ¿No nos ayudarán?"],
-					"rules": ["Won't para todas las personas"]
+					"type": "subsection",
+					"title": "Future Simple",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "Won't + sujeto + verbo base + ?",
+							"title": "Estructura"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Won't you be there? → ¿No estarás ahí?",
+								"Won't she graduate this year? → ¿No se graduará este año?",
+								"Won't they help us? → ¿No nos ayudarán?"
+							],
+							"title": "Ejemplos"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Won't para todas las personas"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Modal Verbs",
-					"structure": "Modal negativo + sujeto + verbo base + ?",
-					"examples": ["Can't you swim? → ¿No sabes nadar?", "Shouldn't we leave now? → ¿No deberíamos irnos ahora?", "Wouldn't you prefer tea? → ¿No preferirías té?"],
-					"rules": ["Can't, shouldn't, wouldn't, etc."]
+					"type": "subsection",
+					"title": "Modal Verbs",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "Modal negativo + sujeto + verbo base + ?",
+							"title": "Estructura"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Can't you swim? → ¿No sabes nadar?",
+								"Shouldn't we leave now? → ¿No deberíamos irnos ahora?",
+								"Wouldn't you prefer tea? → ¿No preferirías té?"
+							],
+							"title": "Ejemplos"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Can't, shouldn't, wouldn't, etc."
+							],
+							"title": "Reglas"
+						}
+					]
 				}
 			]
 		},
 		{
 			"title": "Respuestas a Preguntas Negativas",
 			"description": "Las respuestas a preguntas negativas pueden ser confusas. La clave es responder según la realidad, no según la forma negativa de la pregunta.",
-			"examples": [
+			"blocks": [
 				{
-					"question": "Don't you like coffee?",
-					"situation": "Si SÍ te gusta el café:",
-					"answer": "Yes, I do. (Sí, me gusta)",
-					"explanation": "Respuesta afirmativa porque la realidad es afirmativa"
-				},
-				{
-					"question": "Don't you like coffee?",
-					"situation": "Si NO te gusta el café:",
-					"answer": "No, I don't. (No, no me gusta)",
-					"explanation": "Respuesta negativa porque la realidad es negativa"
-				},
-				{
-					"question": "Isn't she coming?",
-					"situation": "Si SÍ viene:",
-					"answer": "Yes, she is. (Sí, viene)",
-					"explanation": "Respuesta afirmativa porque la realidad es afirmativa"
-				},
-				{
-					"question": "Isn't she coming?",
-					"situation": "Si NO viene:",
-					"answer": "No, she isn't. (No, no viene)",
-					"explanation": "Respuesta negativa porque la realidad es negativa"
+					"type": "table",
+					"columns": [
+						"question",
+						"situation",
+						"answer",
+						"explanation"
+					],
+					"rows": [
+						[
+							"Don't you like coffee?",
+							"Si SÍ te gusta el café:",
+							"Yes, I do. (Sí, me gusta)",
+							"Respuesta afirmativa porque la realidad es afirmativa"
+						],
+						[
+							"Don't you like coffee?",
+							"Si NO te gusta el café:",
+							"No, I don't. (No, no me gusta)",
+							"Respuesta negativa porque la realidad es negativa"
+						],
+						[
+							"Isn't she coming?",
+							"Si SÍ viene:",
+							"Yes, she is. (Sí, viene)",
+							"Respuesta afirmativa porque la realidad es afirmativa"
+						],
+						[
+							"Isn't she coming?",
+							"Si NO viene:",
+							"No, she isn't. (No, no viene)",
+							"Respuesta negativa porque la realidad es negativa"
+						]
+					],
+					"title": "Ejemplos"
 				}
 			]
 		}

@@ -12,37 +12,38 @@
 		<link rel="icon" type="image/png" href="./assets/icons/favicon-16x16.png" sizes="16x16" />
 		<link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
 
-		<link rel="stylesheet" href="./styles/quiz_styles.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Baloo+2:wght@600;700;800&display=swap" />
+
+		<link rel="stylesheet" href="./styles/tokens.css" />
+		<link rel="stylesheet" href="./styles/base.css" />
+		<link rel="stylesheet" href="./styles/layout.css" />
+		<link rel="stylesheet" href="./styles/components/buttons.css" />
+		<link rel="stylesheet" href="./styles/components/cards.css" />
+		<link rel="stylesheet" href="./styles/components/quiz.css" />
+		<link rel="stylesheet" href="./styles/components/grammar-blocks.css" />
+		<link rel="stylesheet" href="./styles/themes.css" />
 	</head>
 	<body>
-		<div class="quiz-container">
-			<!-- Logo Header -->
-			<header class="app-header">
-				<div class="app-header-content">
-					<img src="./assets/logos/logo-englifish-horizontal.svg" alt="EngliFish - Aprende inglés con la medusita" class="app-logo" />
-					<button id="theme-toggle" class="theme-toggle" aria-label="Cambiar modo oscuro" title="Cambiar modo oscuro">
-						<span class="theme-icon">🌙</span>
-					</button>
-				</div>
-			</header>
-			<section class="quiz-selector" role="region" aria-labelledby="selector-title">
-				<h2 id="selector-title">¿Qué quieres hacer hoy?</h2>
+		<!-- Barra superior compacta -->
+		<header class="app-header">
+			<img src="./assets/logos/logo-englifish-horizontal.svg" alt="EngliFish - Aprende inglés con la medusita" class="app-logo" />
+			<button id="theme-toggle" class="theme-toggle" aria-label="Cambiar modo oscuro" title="Cambiar modo oscuro">
+				<span class="theme-icon">🌙</span>
+			</button>
+		</header>
 
-				<!-- Navigation Menu -->
-				<nav class="main-navigation" role="navigation" aria-label="Navegación principal">
-					<button id="exercises-tab" class="nav-tab active" type="button" aria-pressed="true">
-						<span class="nav-icon">🎯</span>
-						<span class="nav-text">Ejercicios</span>
-					</button>
-					<button id="grammar-tab" class="nav-tab" type="button" aria-pressed="false">
-						<span class="nav-icon">📚</span>
-						<span class="nav-text">Gramática</span>
-					</button>
-				</nav>
+		<div class="quiz-container">
+			<section class="quiz-selector" role="region" aria-labelledby="selector-title">
+				<h2 id="selector-title" class="visually-hidden">¿Qué quieres hacer hoy?</h2>
 
 				<!-- Exercises Section -->
 				<div id="exercises-section" class="content-section active">
-					<h3>Selecciona un ejercicio para comenzar:</h3>
+					<div class="view-toggle" role="group" aria-label="Cambiar vista">
+						<button type="button" class="view-toggle-btn active" data-view="grid" data-target="exercise-cards-container" aria-label="Ver como tarjetas" title="Tarjetas">⊞</button>
+						<button type="button" class="view-toggle-btn" data-view="list" data-target="exercise-cards-container" aria-label="Ver como lista" title="Lista">☰</button>
+					</div>
 					<div id="exercise-cards-container" class="exercise-cards-grid">
 						<!-- Las tarjetas de ejercicios se cargan dinámicamente -->
 						<div class="loading-card">
@@ -54,7 +55,17 @@
 
 				<!-- Grammar Section -->
 				<div id="grammar-section" class="content-section">
-					<h3>Estudia gramática inglesa:</h3>
+					<div class="grammar-toolbar">
+						<div class="topic-search">
+							<span class="topic-search-icon" aria-hidden="true">🔍</span>
+							<input type="search" id="grammar-topic-search" class="topic-search-input" placeholder="Buscar tema de gramática..." aria-label="Buscar tema de gramática" autocomplete="off" />
+						</div>
+						<div class="view-toggle" role="group" aria-label="Cambiar vista">
+							<button type="button" class="view-toggle-btn active" data-view="grid" data-target="grammar-topics-container" aria-label="Ver como tarjetas" title="Tarjetas">⊞</button>
+							<button type="button" class="view-toggle-btn" data-view="list" data-target="grammar-topics-container" aria-label="Ver como lista" title="Lista">☰</button>
+						</div>
+					</div>
+					<p id="grammar-search-empty" class="empty-exercises" hidden>No encontramos temas que coincidan con tu búsqueda.</p>
 					<div id="grammar-topics-container" class="grammar-topics-grid">
 						<!-- Los temas de gramática se cargan dinámicamente -->
 						<div class="loading-card">
@@ -67,32 +78,42 @@
 				<div id="selector-help" class="visually-hidden">Selecciona un ejercicio de las tarjetas para comenzar a practicar inglés</div>
 			</section>
 
-			<header class="quiz-header" style="display: none">
-				<h1>Ejercicios de Inglés</h1>
-				<button id="home-button" class="header-home-button" style="display: none" type="button" aria-label="Volver al inicio">
-					<span class="home-icon" aria-hidden="true">🏠</span>
-					<span class="home-text">Inicio</span>
-				</button>
-			</header>
+			<div id="quiz-panel" class="quiz-panel panel reading-width" hidden>
+				<header class="quiz-header" hidden>
+					<h1>Ejercicios de Inglés</h1>
+					<button id="home-button" class="header-home-button" hidden type="button" aria-label="Volver al inicio">
+						<span class="home-icon" aria-hidden="true">🏠</span>
+						<span class="home-text">Inicio</span>
+					</button>
+				</header>
 
-			<!-- Progress Bar -->
-			<div id="progress-container" style="display: none" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progress-text">
-				<div class="progress-info">
-					<span id="progress-text">Pregunta 1 de 10</span>
-					<span id="progress-percentage">10%</span>
+				<!-- Progress Bar -->
+				<div id="progress-container" hidden role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progress-text">
+					<div class="progress-info">
+						<span id="progress-text">Pregunta 1 de 10</span>
+						<span id="progress-percentage">10%</span>
+					</div>
+					<div class="progress-bar">
+						<div id="progress-fill" class="progress-fill"></div>
+					</div>
 				</div>
-				<div class="progress-bar">
-					<div id="progress-fill" class="progress-fill"></div>
-				</div>
-			</div>
 
-			<!-- Área de Feedback Prominente -->
-			<div id="feedback-area" class="feedback-area" style="display: none" role="status" aria-live="polite">
-				<!-- El feedback se mostrará aquí de manera prominente -->
+				<!-- Área de Feedback Prominente -->
+				<div id="feedback-area" class="feedback-area" hidden role="status" aria-live="polite">
+					<!-- El feedback se mostrará aquí de manera prominente -->
+				</div>
+
+				<div id="quiz" role="main"></div>
+
+				<nav class="navigation-buttons" role="navigation" aria-label="Navegación del ejercicio">
+					<button id="next-button" type="button" hidden>Siguiente Pregunta</button>
+				</nav>
+
+				<div id="score-display" class="score-section" hidden></div>
 			</div>
 
 			<!-- Grammar Study View -->
-			<div id="grammar-study" class="grammar-study-container" style="display: none">
+			<div id="grammar-study" class="grammar-study-container panel reading-width" hidden>
 				<header class="grammar-header">
 					<button id="grammar-back-button" class="back-button" type="button" aria-label="Volver a la selección de gramática">
 						<span class="back-icon" aria-hidden="true">←</span>
@@ -104,19 +125,26 @@
 					<!-- El contenido de gramática se carga aquí -->
 				</div>
 			</div>
-
-			<div id="quiz" role="main"></div>
-
-			<nav class="navigation-buttons" role="navigation" aria-label="Navegación del ejercicio">
-				<button id="next-button" type="button">Siguiente Pregunta</button>
-			</nav>
-
-			<div id="score-display" class="score-section"></div>
 		</div>
+
+		<!-- Navegación principal (barra inferior fija, mobile-first) -->
+		<nav class="bottom-nav" role="navigation" aria-label="Navegación principal">
+			<button id="exercises-tab" class="nav-tab active" type="button" aria-pressed="true">
+				<span class="nav-icon">🎯</span>
+				<span class="nav-text">Ejercicios</span>
+			</button>
+			<button id="grammar-tab" class="nav-tab" type="button" aria-pressed="false">
+				<span class="nav-icon">📚</span>
+				<span class="nav-text">Gramática</span>
+			</button>
+		</nav>
 
 		<!-- Scripts modulares refactorizados -->
 		<script src="./js/quiz-functions.js"></script>
+		<script src="./js/data-schema.js"></script>
+		<script src="./js/data-service.js"></script>
 		<script src="./js/theme-manager.js"></script>
+		<script src="./js/view-mode.js"></script>
 		<script src="./js/feedback-manager.js"></script>
 		<script src="./js/ui-state-manager.js"></script>
 		<script src="./js/exercise-renderer.js"></script>

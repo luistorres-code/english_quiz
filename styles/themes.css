@@ -1,0 +1,158 @@
+/* ====================================================================
+   THEMES — toggle de tema claro/oscuro y su animación de transición
+   ==================================================================== */
+
+.theme-toggle {
+	flex-shrink: 0;
+	background: var(--bg-card);
+	border: 2px solid var(--border-default);
+	border-radius: var(--radius-md);
+	padding: 8px;
+	cursor: pointer;
+	transition: border-color 0.2s ease;
+	min-width: 40px;
+	min-height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.theme-toggle:hover {
+	background: var(--bg-card-hover);
+	border-color: var(--border-focus);
+	transform: translateY(-1px);
+	box-shadow: var(--shadow-card-hover);
+}
+
+.theme-toggle:active {
+	transform: translateY(0);
+	box-shadow: var(--shadow-card);
+}
+
+.theme-icon {
+	font-size: 1.2rem;
+	display: block;
+	transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	z-index: 2;
+}
+
+.theme-toggle:hover .theme-icon {
+	transform: rotate(15deg);
+}
+
+/* Theme Transition Ripple Effect */
+.theme-ripple-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	pointer-events: none;
+	z-index: 9998;
+	opacity: 0;
+	transition: opacity 0.2s ease;
+}
+
+.theme-ripple-overlay.active {
+	opacity: 1;
+}
+
+.theme-ripple {
+	position: absolute;
+	border-radius: 50%;
+	transform: scale(0);
+	opacity: 0;
+	border: 3px solid rgba(79, 184, 212, 0.35);
+	background: radial-gradient(circle, rgba(79, 184, 212, 0.12) 0%, rgba(79, 184, 212, 0.05) 40%, transparent 70%);
+}
+
+.theme-ripple.expanding {
+	animation: ripple-expand 0.8s ease-out forwards;
+}
+
+@keyframes ripple-expand {
+	0% {
+		transform: scale(0);
+		opacity: 0.8;
+	}
+	50% {
+		opacity: 0.3;
+	}
+	100% {
+		transform: scale(1);
+		opacity: 0;
+	}
+}
+
+/* Enhanced theme transformation */
+body.theme-transforming * {
+	transition-duration: 0.6s !important;
+	transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Staggered animation effect */
+body.theme-transforming .quiz-container {
+	transition-delay: 0.1s !important;
+}
+
+body.theme-transforming .app-header {
+	transition-delay: 0.15s !important;
+}
+
+body.theme-transforming .quiz-selector {
+	transition-delay: 0.2s !important;
+}
+
+body.theme-transforming #progress-container {
+	transition-delay: 0.25s !important;
+}
+
+body.theme-transforming .answer-button {
+	transition-delay: 0.3s !important;
+}
+
+body.theme-transforming .navigation-buttons {
+	transition-delay: 0.35s !important;
+}
+
+/* Wave-like staggered effect for multiple elements */
+body.theme-transforming .answer-button:nth-child(1) {
+	transition-delay: 0.3s !important;
+}
+body.theme-transforming .answer-button:nth-child(2) {
+	transition-delay: 0.32s !important;
+}
+body.theme-transforming .answer-button:nth-child(3) {
+	transition-delay: 0.34s !important;
+}
+body.theme-transforming .answer-button:nth-child(4) {
+	transition-delay: 0.36s !important;
+}
+body.theme-transforming .answer-button:nth-child(5) {
+	transition-delay: 0.38s !important;
+}
+
+/* Animación de pulso en el botón durante el cambio */
+.theme-toggle.transitioning {
+	animation: theme-pulse 1s ease-out;
+}
+
+@keyframes theme-pulse {
+	0% {
+		box-shadow: var(--shadow-card);
+		transform: scale(1);
+	}
+	20% {
+		box-shadow: 0 0 20px rgba(79, 184, 212, 0.6);
+		transform: scale(1.15);
+	}
+	50% {
+		box-shadow: 0 0 30px rgba(79, 184, 212, 0.4);
+		transform: scale(1.1);
+	}
+	100% {
+		box-shadow: var(--shadow-card);
+		transform: scale(1);
+	}
+}

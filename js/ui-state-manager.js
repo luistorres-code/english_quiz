@@ -8,18 +8,18 @@
  */
 const UI_STATE_CONFIG = {
 	button: {
-		show: { display: "block" },
-		hide: { display: "none" },
+		show: { hidden: false },
+		hide: { hidden: true },
 		enable: { disabled: false, className: { remove: "disabled" } },
 		disable: { disabled: true, className: { add: "disabled" } },
 	},
 	container: {
-		show: { display: "block", "aria-hidden": "false" },
-		hide: { display: "none", "aria-hidden": "true" },
+		show: { hidden: false },
+		hide: { hidden: true },
 	},
 	progressBar: {
-		show: { display: "block", "aria-hidden": "false" },
-		hide: { display: "none", "aria-hidden": "true" },
+		show: { hidden: false },
+		hide: { hidden: true },
 	},
 };
 
@@ -63,6 +63,8 @@ function applyStateToElement(element, stateConfig) {
 			handleClassNameChanges(element, value);
 		} else if (key === "disabled") {
 			element.disabled = value;
+		} else if (key === "hidden") {
+			element.hidden = value;
 		} else if (key === "aria-hidden") {
 			element.setAttribute("aria-hidden", value);
 		} else {
@@ -171,21 +173,27 @@ const ExerciseElementsManager = {
 		showContainer(elements.container);
 		hideContainer(elements.selectorDiv);
 
-		// Mostrar header del quiz manteniendo su display flex
-		const quizHeader = document.querySelector(".quiz-header");
-		if (quizHeader) {
-			quizHeader.style.display = "flex";
+		// Mostrar el panel que envuelve toda la vista de quiz
+		const quizPanel = document.getElementById("quiz-panel");
+		if (quizPanel) {
+			quizPanel.hidden = false;
 		}
 
-		// Mostrar botón home con display flex para que funcione con el header
+		// Mostrar header del quiz (el display flex lo aporta layout.css vía :not([hidden]))
+		const quizHeader = document.querySelector(".quiz-header");
+		if (quizHeader) {
+			quizHeader.hidden = false;
+		}
+
+		// Mostrar botón home (layout.css aporta el display flex)
 		if (elements.homeButton) {
-			elements.homeButton.style.display = "flex";
+			elements.homeButton.hidden = false;
 		}
 
 		// Preparar área de feedback para el quiz (inicialmente oculta)
 		const feedbackArea = document.getElementById("feedback-area");
 		if (feedbackArea) {
-			feedbackArea.style.display = "none";
+			feedbackArea.hidden = true;
 		}
 	},
 
@@ -198,16 +206,22 @@ const ExerciseElementsManager = {
 		hideContainer([elements.container, elements.scoreDisplay]);
 		hideProgressBar(elements.progressContainer);
 
+		// Ocultar el panel que envuelve toda la vista de quiz
+		const quizPanel = document.getElementById("quiz-panel");
+		if (quizPanel) {
+			quizPanel.hidden = true;
+		}
+
 		// Ocultar header del quiz
 		const quizHeader = document.querySelector(".quiz-header");
 		if (quizHeader) {
-			quizHeader.style.display = "none";
+			quizHeader.hidden = true;
 		}
 
 		// Ocultar área de feedback
 		const feedbackArea = document.getElementById("feedback-area");
 		if (feedbackArea) {
-			feedbackArea.style.display = "none";
+			feedbackArea.hidden = true;
 		}
 
 		// Restaurar estado inicial completo
@@ -226,7 +240,7 @@ const ExerciseElementsManager = {
 		// Ocultar área de feedback en resultados
 		const feedbackArea = document.getElementById("feedback-area");
 		if (feedbackArea) {
-			feedbackArea.style.display = "none";
+			feedbackArea.hidden = true;
 		}
 	},
 
@@ -245,7 +259,7 @@ const ExerciseElementsManager = {
 		} else {
 			const feedbackArea = document.getElementById("feedback-area");
 			if (feedbackArea) {
-				feedbackArea.style.display = "none";
+				feedbackArea.hidden = true;
 				while (feedbackArea.firstChild) {
 					feedbackArea.removeChild(feedbackArea.firstChild);
 				}

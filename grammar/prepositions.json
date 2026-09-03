@@ -1,8 +1,12 @@
 {
+	"id": "prepositions",
 	"title": "Preposiciones en Inglés",
 	"subtitle": "In, On, At, By, For, With y más",
 	"level": "A2-B1",
+	"icon": "🧭",
+	"color": "#f6ad55",
 	"estimatedTime": "20-25 minutos",
+	"description": "Domina las preposiciones más importantes de forma super fácil y amigable. ¡Perfecto para principiantes!",
 	"sections": [
 		{
 			"title": "Preposiciones de Tiempo - IN, ON, AT",

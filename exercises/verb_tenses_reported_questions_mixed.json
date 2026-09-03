@@ -181,8 +181,28 @@
 		{
 			"type": "ordering",
 			"question": "Arrange these words to form a correct indirect question:",
-			"items": ["Could", "you", "tell", "me", "what", "your", "name", "is", "?"],
-			"correctOrder": ["Could", "you", "tell", "me", "what", "your", "name", "is", "?"],
+			"items": [
+				"Could",
+				"you",
+				"tell",
+				"me",
+				"what",
+				"your",
+				"name",
+				"is",
+				"?"
+			],
+			"correctOrder": [
+				"Could",
+				"you",
+				"tell",
+				"me",
+				"what",
+				"your",
+				"name",
+				"is",
+				"?"
+			],
 			"explanation": "Estructura de pregunta indirecta: Could you tell me + palabra interrogativa + sujeto + verbo + ?"
 		},
 		{
@@ -261,7 +281,9 @@
 			"type": "short_answer",
 			"question": "What word do we use to introduce indirect yes/no questions in reported speech?",
 			"correctAnswer": "if",
-			"alternatives": ["whether"],
+			"alternatives": [
+				"whether"
+			],
 			"caseSensitive": false,
 			"explanation": "Para reportar preguntas sí/no usamos 'if' o 'whether'. Ejemplo: 'Are you coming?' → He asked if I was coming."
 		},
@@ -317,5 +339,7 @@
 			"hint": "Usa present perfect para experiencias, past simple para acciones específicas del pasado, y orden afirmativo en preguntas indirectas.",
 			"explanation": "Present perfect para experiencias de vida, past simple para tiempo específico, e indirect questions con orden afirmativo."
 		}
-	]
+	],
+	"id": "verb_tenses_reported_questions_mixed",
+	"category": "mixed"
 }

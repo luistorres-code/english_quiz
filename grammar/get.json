@@ -1,8 +1,12 @@
 {
+	"id": "get",
 	"title": "El Verbo Get",
 	"subtitle": "Become, Obtain, Passive, Causative & Phrasal Verbs",
 	"level": "B1-B2",
+	"icon": "🎁",
+	"color": "#319795",
 	"estimatedTime": "18-22 min",
+	"description": "Domina los múltiples usos de 'get': become/obtener/llegar, voz pasiva, causativo (get something done) y los phrasal verbs más comunes.",
 	"sections": [
 		{
 			"title": "Explicado de Manera Sencilla",
@@ -42,8 +46,8 @@
 		},
 		{
 			"title": "Get = Become / Obtain / Arrive",
-			"structure": "Subject + get + adjective/noun/adverb of place",
 			"description": "'Get' es uno de los verbos más versátiles del inglés. Sus tres significados más básicos son: convertirse en (become), obtener/recibir (obtain/receive) y llegar (arrive).",
+			"structure": "Subject + get + adjective/noun/adverb of place",
 			"uses": [
 				{
 					"use": "Become - Cambio de estado (+ adjetivo)",
@@ -106,8 +110,8 @@
 		},
 		{
 			"title": "Get + Participio Pasado - Pasiva y Reflexivo",
-			"structure": "Subject + get + past participle",
 			"description": "'Get' + participio pasado forma una pasiva informal y dinámica, muy usada en el habla cotidiana en lugar de 'be' + participio, especialmente para acciones repentinas, accidentales o que afectan directamente al sujeto.",
+			"structure": "Subject + get + past participle",
 			"uses": [
 				{
 					"use": "Pasiva informal/dinámica",
@@ -165,8 +169,8 @@
 		},
 		{
 			"title": "Have/Get Something Done - Causativo",
-			"structure": "Subject + have/get + object + past participle",
 			"description": "Se usa cuando alguien más hace algo por nosotros (normalmente un profesional o servicio), en lugar de hacerlo nosotros mismos.",
+			"structure": "Subject + have/get + object + past participle",
 			"uses": [
 				{
 					"use": "Servicios que pagamos o pedimos",
@@ -220,8 +224,8 @@
 		},
 		{
 			"title": "Phrasal Verbs con Get",
-			"structure": "Get + adverbio/preposición",
 			"description": "'Get' forma muchísimos phrasal verbs de uso diario. Aquí están los más comunes y útiles para la comunicación cotidiana.",
+			"structure": "Get + adverbio/preposición",
 			"uses": [
 				{
 					"use": "Get up - Levantarse",

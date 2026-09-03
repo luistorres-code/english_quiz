@@ -1,0 +1,251 @@
+/* ====================================================================
+   LAYOUT — scaffolding de página, mobile-first.
+   Barra superior compacta + contenido + barra de navegación inferior
+   fija (bottom nav). Sin decoración de fondo, sin hero: minimalista.
+   ==================================================================== */
+
+/* ==================== CONTENEDOR DE PÁGINA ==================== */
+.quiz-container {
+	background: transparent;
+	width: 100%;
+	max-width: 600px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+	text-align: center;
+	padding: var(--space-4) var(--space-4) 0;
+	/* Deja espacio para que la bottom nav fija no tape el contenido */
+	padding-bottom: calc(var(--bottom-nav-height) + var(--space-4) + env(safe-area-inset-bottom));
+}
+
+/* En pantallas grandes el contenedor crece para aprovechar el ancho:
+   el grid de tarjetas usa ese espacio extra en más columnas, mientras
+   que el contenido de lectura (quiz/gramática) se limita a un ancho
+   cómodo con .reading-width para no estirar líneas de texto. */
+@media (min-width: 768px) {
+	.quiz-container {
+		max-width: 760px;
+	}
+}
+
+@media (min-width: 1024px) {
+	.quiz-container {
+		max-width: 980px;
+	}
+}
+
+@media (min-width: 1280px) {
+	.quiz-container {
+		max-width: 1140px;
+	}
+}
+
+.reading-width {
+	max-width: 700px;
+	margin-left: auto;
+	margin-right: auto;
+	width: 100%;
+}
+
+/* Superficie compartida por cada sección/vista de la app */
+.panel {
+	background: var(--bg-card);
+	padding: var(--space-4);
+	border-radius: var(--radius-lg);
+	border: 2px solid var(--border-default);
+	transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ==================== BARRA SUPERIOR (compacta, sticky, full-bleed) ==================== */
+.app-header {
+	position: sticky;
+	top: 0;
+	z-index: 5;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-3);
+	padding: var(--space-3) var(--space-4);
+	background: var(--bg-app);
+	border-bottom: 2px solid var(--border-default);
+}
+
+.app-logo {
+	height: 32px;
+	width: auto;
+}
+
+/* ==================== BOTTOM NAV — navegación principal (fija, mobile-first) ==================== */
+.bottom-nav {
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 10;
+	display: flex;
+	justify-content: center;
+	gap: var(--space-2);
+	background: var(--bg-card);
+	border-top: 2px solid var(--border-default);
+	padding: var(--space-2) var(--space-3) calc(var(--space-2) + env(safe-area-inset-bottom));
+}
+
+.nav-tab {
+	flex: 1;
+	max-width: 160px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 2px;
+	padding: var(--space-2) var(--space-3);
+	background: transparent;
+	border: none;
+	border-radius: var(--radius-sm);
+	cursor: pointer;
+	color: var(--text-muted);
+	font-weight: 700;
+}
+
+.nav-tab .nav-icon {
+	font-size: 1.35rem;
+	line-height: 1;
+}
+
+.nav-tab .nav-text {
+	font-size: 0.7rem;
+	letter-spacing: 0.02em;
+}
+
+.nav-tab.active {
+	color: var(--accent-primary);
+}
+
+/* ==================== VIEW TOGGLES (atributo hidden) ==================== */
+/* Elementos cuyo display "mostrado" no es el default del navegador para
+   su tipo de elemento necesitan una regla explícita :not([hidden]).
+   Los <div> (feedback-area, progress-container, grammar-study, #quiz,
+   .quiz-selector, #score-display) usan el display block por defecto y
+   no requieren regla adicional. */
+.quiz-header:not([hidden]) {
+	display: flex;
+}
+
+#home-button:not([hidden]) {
+	display: flex;
+}
+
+#next-button:not([hidden]) {
+	display: block;
+}
+
+.check-button:not([hidden]) {
+	display: inline-block;
+}
+
+.quiz-header {
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	margin-bottom: var(--space-3);
+	gap: 12px;
+}
+
+.quiz-header h1 {
+	margin: 0;
+	flex: 1;
+	min-width: 200px;
+}
+
+.header-home-button {
+	align-items: center;
+	gap: 8px;
+	padding: 12px 20px;
+	font-size: 0.9rem;
+	font-weight: 500;
+	color: var(--text-secondary);
+	background: var(--bg-card);
+	border: 2px solid var(--border-default);
+	border-radius: var(--radius-md);
+	cursor: pointer;
+	transition: all 0.2s ease;
+	text-decoration: none;
+}
+
+.header-home-button:hover {
+	color: var(--text-accent);
+	border-color: var(--border-focus);
+	background: var(--bg-card-hover);
+	transform: translateY(-1px);
+	box-shadow: var(--shadow-card);
+}
+
+.header-home-button:active {
+	transform: translateY(0);
+	box-shadow: none;
+}
+
+.home-icon {
+	font-size: 1.1em;
+	line-height: 1;
+}
+
+.home-text {
+	font-weight: 600;
+	letter-spacing: 0.02em;
+}
+
+/* ==================== QUIZ SELECTOR / HOME ==================== */
+/* La superficie (fondo, padding, radio, sombra) viene de .panel; aquí solo
+   quedan los detalles propios de esta sección. */
+.quiz-selector h2 {
+	font-family: var(--font-display);
+	font-size: 1.6rem;
+	color: var(--text-primary);
+	text-align: center;
+	margin: 0 0 var(--space-5) 0;
+	font-weight: 700;
+}
+
+/* Content Sections (toggle vía .active, no forma parte de la migración a [hidden]) */
+.content-section {
+	display: none;
+}
+
+.content-section.active {
+	display: block;
+}
+
+.content-section h3 {
+	margin: 0 0 var(--space-5) 0;
+	color: var(--text-primary);
+	font-size: 1.3rem;
+	text-align: center;
+}
+
+/* ==================== RESPONSIVO — mobile-first ==================== */
+/* Los estilos base (arriba) ya están pensados para viewport angosto:
+   una columna, bottom nav, controles grandes de fácil tap. A partir de
+   aquí solo se AMPLÍA para pantallas más anchas. */
+@media (min-width: 640px) {
+	.panel {
+		padding: var(--space-6);
+	}
+
+	.quiz-header {
+		flex-direction: row;
+		justify-content: space-between;
+		text-align: left;
+	}
+
+	.nav-tab {
+		flex-direction: row;
+		gap: 8px;
+	}
+
+	.nav-tab .nav-text {
+		font-size: 0.85rem;
+	}
+}

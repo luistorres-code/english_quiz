@@ -190,7 +190,10 @@
 			"type": "short_answer",
 			"question": "Complete: After working 12 hours, I'm absolutely _____.",
 			"correctAnswer": "exhausted",
-			"alternatives": ["knackered", "worn out"],
+			"alternatives": [
+				"knackered",
+				"worn out"
+			],
 			"explanation": "'Exhausted' expresa cansancio extremo después de mucho trabajo físico o mental."
 		},
 		{
@@ -294,8 +297,24 @@
 		{
 			"type": "ordering",
 			"question": "Arrange to form a preference sentence:",
-			"items": ["would", "rather", "I", "tea", "than", "coffee", "drink"],
-			"correctOrder": ["I", "would", "rather", "drink", "tea", "than", "coffee"],
+			"items": [
+				"would",
+				"rather",
+				"I",
+				"tea",
+				"than",
+				"coffee",
+				"drink"
+			],
+			"correctOrder": [
+				"I",
+				"would",
+				"rather",
+				"drink",
+				"tea",
+				"than",
+				"coffee"
+			],
 			"explanation": "La estructura es: I would rather + verb + option 1 + than + option 2."
 		},
 		{
@@ -361,5 +380,9 @@
 			],
 			"hint": "'Work out' tiene dos significados principales."
 		}
-	]
+	],
+	"id": "mixed_grammar_vocab_set2",
+	"level": "A2-B2",
+	"estimatedTime": "15-20 minutos",
+	"category": "mixed"
 }

@@ -1,13 +1,13 @@
 {
 	"grammarTopics": [
 		{
-			"id": "simple_tenses",
-			"title": "Tiempos Simples",
-			"subtitle": "Present, Past & Future Simple",
-			"description": "Aprende los tres tiempos fundamentales del inglés: presente, pasado y futuro simple.",
-			"level": "A2-B1",
-			"icon": "⏰",
-			"color": "#667eea"
+			"id": "clauses_of_result",
+			"title": "Oraciones de Resultado en Inglés",
+			"subtitle": "Clauses of Result - So...that, Such...that",
+			"description": "Expresa consecuencias usando so...that y such...that para mostrar resultados de grados extremos.",
+			"level": "B1-B2",
+			"icon": "🎯",
+			"color": "#3182ce"
 		},
 		{
 			"id": "continuous_tenses",
@@ -19,24 +19,6 @@
 			"color": "#48bb78"
 		},
 		{
-			"id": "modal_verbs",
-			"title": "Verbos Modales",
-			"subtitle": "Can, Could, May, Might, Should, Must",
-			"description": "Aprende a usar los verbos modales para expresar habilidad, posibilidad y obligación.",
-			"level": "B1-B2",
-			"icon": "🎭",
-			"color": "#ed8936"
-		},
-		{
-			"id": "perfect_tenses",
-			"title": "Tiempos Perfectos",
-			"subtitle": "Present, Past & Future Perfect",
-			"description": "Comprende los tiempos perfectos para conectar diferentes momentos en el tiempo.",
-			"level": "B1-B2",
-			"icon": "💎",
-			"color": "#9f7aea"
-		},
-		{
 			"id": "either_neither_so",
 			"title": "Either, Neither, So",
 			"subtitle": "Agreement, Disagreement & Alternatives",
@@ -44,6 +26,24 @@
 			"level": "B1",
 			"icon": "⚖️",
 			"color": "#38b2ac"
+		},
+		{
+			"id": "exclamatory_sentences",
+			"title": "Oraciones Exclamativas en Inglés",
+			"subtitle": "Exclamatory Sentences - What a lovely day!, How difficult!",
+			"description": "Aprende a expresar emociones fuertes usando What y How en oraciones exclamativas.",
+			"level": "B1-B2",
+			"icon": "❗",
+			"color": "#38a169"
+		},
+		{
+			"id": "get",
+			"title": "El Verbo Get",
+			"subtitle": "Become, Obtain, Passive, Causative & Phrasal Verbs",
+			"description": "Domina los múltiples usos de 'get': become/obtener/llegar, voz pasiva, causativo (get something done) y los phrasal verbs más comunes.",
+			"level": "B1-B2",
+			"icon": "🎁",
+			"color": "#319795"
 		},
 		{
 			"id": "may_might_could",
@@ -55,53 +55,35 @@
 			"color": "#805ad5"
 		},
 		{
+			"id": "modal_verbs",
+			"title": "Verbos Modales en Inglés",
+			"subtitle": "Can, Could, May, Might, Should, Must",
+			"description": "Aprende a usar los verbos modales para expresar habilidad, posibilidad y obligación.",
+			"level": "B1-B2",
+			"icon": "🎭",
+			"color": "#ed8936"
+		},
+		{
 			"id": "negative_questions",
-			"title": "Preguntas Negativas",
-			"subtitle": "Don't you...?, Isn't he...?",
+			"title": "Preguntas Negativas en Inglés",
+			"subtitle": "Negative Questions - Don't you...?, Isn't he...?",
 			"description": "Aprende a formar y usar preguntas negativas para expresar sorpresa, confirmar información o hacer invitaciones corteses.",
 			"level": "B1-B2",
 			"icon": "❓",
 			"color": "#e53e3e"
 		},
 		{
-			"id": "tag_questions",
-			"title": "Tag Questions",
-			"subtitle": "Question Tags - You're coming, aren't you?",
-			"description": "Domina las preguntas de confirmación para buscar acuerdo, confirmar información o iniciar conversaciones.",
+			"id": "perfect_tenses",
+			"title": "Tiempos Perfectos",
+			"subtitle": "Present, Past & Future Perfect",
+			"description": "Comprende los tiempos perfectos para conectar diferentes momentos en el tiempo.",
 			"level": "B1-B2",
-			"icon": "🏷️",
-			"color": "#dd6b20"
-		},
-		{
-			"id": "exclamatory_sentences",
-			"title": "Oraciones Exclamativas",
-			"subtitle": "What a lovely day!, How difficult!",
-			"description": "Aprende a expresar emociones fuertes usando What y How en oraciones exclamativas.",
-			"level": "B1-B2",
-			"icon": "❗",
-			"color": "#38a169"
-		},
-		{
-			"id": "clauses_of_result",
-			"title": "Oraciones de Resultado",
-			"subtitle": "So...that, Such...that",
-			"description": "Expresa consecuencias usando so...that y such...that para mostrar resultados de grados extremos.",
-			"level": "B1-B2",
-			"icon": "🎯",
-			"color": "#3182ce"
-		},
-		{
-			"id": "reflexive_pronouns",
-			"title": "Pronombres Reflexivos",
-			"subtitle": "myself, yourself, himself, herself...",
-			"description": "Aprende a usar los pronombres reflexivos para acciones que uno hace a sí mismo.",
-			"level": "A2-B1",
-			"icon": "🪞",
-			"color": "#805ad5"
+			"icon": "💎",
+			"color": "#9f7aea"
 		},
 		{
 			"id": "prepositions",
-			"title": "Preposiciones",
+			"title": "Preposiciones en Inglés",
 			"subtitle": "In, On, At, By, For, With y más",
 			"description": "Domina las preposiciones más importantes de forma super fácil y amigable. ¡Perfecto para principiantes!",
 			"level": "A2-B1",
@@ -109,22 +91,40 @@
 			"color": "#f6ad55"
 		},
 		{
+			"id": "reflexive_pronouns",
+			"title": "Pronombres Reflexivos en Inglés",
+			"subtitle": "Reflexive Pronouns - myself, yourself, himself, herself...",
+			"description": "Aprende a usar los pronombres reflexivos para acciones que uno hace a sí mismo.",
+			"level": "A2-B1",
+			"icon": "🪞",
+			"color": "#805ad5"
+		},
+		{
 			"id": "reported_speech",
-			"title": "Reported Speech",
-			"subtitle": "Estilo Indirecto - Reportar lo que otros dijeron",
+			"title": "Reported Speech (Estilo Indirecto)",
+			"subtitle": "Cómo reportar lo que otros dijeron",
 			"description": "Aprende a reportar afirmaciones, preguntas, órdenes y peticiones cambiando tiempos verbales y pronombres.",
 			"level": "B1-B2",
 			"icon": "�️",
 			"color": "#6b46c1"
 		},
 		{
-			"id": "get",
-			"title": "El Verbo Get",
-			"subtitle": "Become, Obtain, Passive, Causative & Phrasal Verbs",
-			"description": "Domina los múltiples usos de 'get': become/obtener/llegar, voz pasiva, causativo (get something done) y los phrasal verbs más comunes.",
+			"id": "simple_tenses",
+			"title": "Tiempos Simples en Inglés",
+			"subtitle": "Present Simple, Past Simple & Future Simple",
+			"description": "Aprende los tres tiempos fundamentales del inglés: presente, pasado y futuro simple.",
+			"level": "A2-B1",
+			"icon": "⏰",
+			"color": "#667eea"
+		},
+		{
+			"id": "tag_questions",
+			"title": "Tag Questions en Inglés",
+			"subtitle": "Question Tags - You are coming, aren't you?",
+			"description": "Domina las preguntas de confirmación para buscar acuerdo, confirmar información o iniciar conversaciones.",
 			"level": "B1-B2",
-			"icon": "🎁",
-			"color": "#319795"
+			"icon": "🏷️",
+			"color": "#dd6b20"
 		}
 	]
 }

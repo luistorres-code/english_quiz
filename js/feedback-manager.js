@@ -97,13 +97,13 @@ function showUnifiedFeedback(container, options = {}) {
 	// Usar el área de feedback prominente si está disponible y es un quiz activo
 	const feedbackArea = document.getElementById("feedback-area");
 	const progressContainer = document.getElementById("progress-container");
-	const isQuizActive = progressContainer && progressContainer.style.display !== "none";
+	const isQuizActive = progressContainer && !progressContainer.hidden;
 
 	const targetContainer = feedbackArea && isQuizActive ? feedbackArea : container;
 
 	// Mostrar el área de feedback si se va a usar
 	if (targetContainer === feedbackArea) {
-		feedbackArea.style.display = "block";
+		feedbackArea.hidden = false;
 		// Limpiar contenido anterior
 		clearContainer(feedbackArea);
 	} else {
@@ -133,13 +133,18 @@ function showUnifiedFeedback(container, options = {}) {
 			break;
 	}
 
+	// Mostrar con animación si es necesario: se inserta oculto y se revela
+	// en el siguiente frame para que la animación de entrada se dispare.
+	if (type === "general") {
+		feedbackElement.hidden = true;
+	}
+
 	// Agregar al contenedor target
 	targetContainer.appendChild(feedbackElement);
 
-	// Mostrar con animación si es necesario
 	if (type === "general") {
 		requestAnimationFrame(() => {
-			feedbackElement.style.display = "block";
+			feedbackElement.hidden = false;
 		});
 	}
 
@@ -150,7 +155,7 @@ function showUnifiedFeedback(container, options = {}) {
 				feedbackElement.remove();
 				// Ocultar el área de feedback si está vacía
 				if (targetContainer === feedbackArea && !feedbackArea.hasChildNodes()) {
-					feedbackArea.style.display = "none";
+					feedbackArea.hidden = true;
 				}
 			}
 		}, finalDuration);
@@ -266,7 +271,7 @@ function createRetryFeedback(message, additionalData, config) {
 function clearFeedbackArea() {
 	const feedbackArea = document.getElementById("feedback-area");
 	if (feedbackArea) {
-		feedbackArea.style.display = "none";
+		feedbackArea.hidden = true;
 		clearContainer(feedbackArea);
 	}
 }
@@ -285,7 +290,7 @@ function hideFeedback(container) {
 	// Si es el área de feedback prominente, ocultarla
 	const feedbackArea = document.getElementById("feedback-area");
 	if (container === feedbackArea) {
-		feedbackArea.style.display = "none";
+		feedbackArea.hidden = true;
 	}
 }
 

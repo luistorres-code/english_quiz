@@ -10,7 +10,9 @@
 				{
 					"answer": "look",
 					"label": "expresión facial",
-					"alternatives": ["seem"]
+					"alternatives": [
+						"seem"
+					]
 				},
 				" worried. What's wrong?\nB: I ",
 				{
@@ -162,7 +164,9 @@
 			"type": "short_answer",
 			"question": "What phrasal verb means 'to become friends again after an argument'?",
 			"correctAnswer": "make up",
-			"alternatives": ["make up with each other"],
+			"alternatives": [
+				"make up with each other"
+			],
 			"explanation": "'Make up' significa reconciliarse o volver a ser amigos después de una pelea."
 		},
 		{
@@ -231,8 +235,22 @@
 		{
 			"type": "ordering",
 			"question": "Arrange the words to form a strong recommendation:",
-			"items": ["better", "you", "had", "that", "medicine", "take"],
-			"correctOrder": ["you", "had", "better", "take", "that", "medicine"],
+			"items": [
+				"better",
+				"you",
+				"had",
+				"that",
+				"medicine",
+				"take"
+			],
+			"correctOrder": [
+				"you",
+				"had",
+				"better",
+				"take",
+				"that",
+				"medicine"
+			],
 			"explanation": "La estructura es: You had better + infinitive (sin 'to')."
 		},
 		{
@@ -315,7 +333,10 @@
 			"type": "short_answer",
 			"question": "What phrasal verb means 'to tolerate or endure something difficult'?",
 			"correctAnswer": "put up with",
-			"alternatives": ["tolerate", "endure"],
+			"alternatives": [
+				"tolerate",
+				"endure"
+			],
 			"explanation": "'Put up with' significa tolerar algo molesto o difícil de soportar."
 		},
 		{
@@ -381,5 +402,9 @@
 			],
 			"hint": "El hablante no está seguro del resultado. ¿Qué modal expresa incertidumbre sobre el pasado?"
 		}
-	]
+	],
+	"id": "mixed_grammar_vocab_set3",
+	"level": "A2-B2",
+	"estimatedTime": "15-20 minutos",
+	"category": "mixed"
 }

@@ -199,297 +199,125 @@ Ejemplo:
 
 			<div class="button-group">
 				<button class="validate-btn" onclick="validateJSON()">🔍 Validar JSON</button>
-				<button class="load-template-btn" onclick="loadSampleTemplate()">📋 Cargar Ejemplo</button>
+				<button class="load-template-btn" onclick="loadSampleTemplate()">📋 Cargar Ejemplo (Ejercicio)</button>
+				<button class="load-template-btn" onclick="loadGrammarTemplate()">📚 Cargar Ejemplo (Gramática)</button>
 				<button class="clear-btn" onclick="clearInput()">🗑️ Limpiar</button>
 			</div>
 
 			<div id="result"></div>
 		</div>
 
+		<script src="../js/data-schema.js"></script>
 		<script>
-			const requiredFields = {
-				all: ["type", "question"],
-				multiple_choice: ["answerOptions"],
-				fill_in_the_blanks: ["questionParts"],
-				matching: ["pairs"],
-				true_false: ["answer", "explanation"],
-				short_answer: ["correctAnswer"],
-				ordering: ["items", "correctOrder"],
-				reading_comprehension: ["readingText", "questions"],
-			};
-
+			// Este validador usa las mismas funciones que la app en tiempo de ejecución
+			// (js/data-schema.js) para que la herramienta manual y la validación en vivo
+			// nunca diverjan. Detecta automáticamente si el JSON pegado es un set de
+			// ejercicios ("questions") o un tema de gramática ("sections").
 			function validateJSON() {
 				const input = document.getElementById("jsonInput").value.trim();
-				const resultDiv = document.getElementById("result");
 
 				if (!input) {
 					showResult("error", "Por favor, ingresa un JSON para validar.");
 					return;
 				}
 
+				let data;
 				try {
-					const quiz = JSON.parse(input);
-					const validation = validateQuizStructure(quiz);
-
-					if (validation.isValid) {
-						showSuccessResult(validation);
-					} else {
-						showErrorResult(validation);
-					}
+					data = JSON.parse(input);
 				} catch (error) {
 					showResult("error", "Error de sintaxis JSON", `El JSON no es válido: ${error.message}`);
+					return;
+				}
+
+				const kind = Array.isArray(data.questions) ? "exercise" : Array.isArray(data.sections) ? "grammar" : null;
+				if (!kind) {
+					showResult("error", "No se pudo detectar el tipo de JSON", 'Debe tener un array "questions" (set de ejercicios) o "sections" (tema de gramática).');
+					return;
+				}
+
+				const { valid, errors } = kind === "exercise" ? EngliFishSchema.validateExerciseSet(data) : EngliFishSchema.validateGrammarTopic(data);
+
+				if (valid) {
+					showSuccessResult(kind, data);
+				} else {
+					showErrorResult(kind, errors);
 				}
 			}
 
-			function validateQuizStructure(quiz) {
-				const result = {
-					isValid: true,
-					errors: [],
-					warnings: [],
-					stats: {
-						totalQuestions: 0,
-						questionTypes: {},
-						hasTitle: !!quiz.title,
-						hasDescription: !!quiz.description,
-					},
-				};
-
-				// Validar estructura básica
-				if (!quiz.title) {
-					result.warnings.push("Se recomienda incluir un título para el quiz");
-				}
-
-				if (!quiz.description) {
-					result.warnings.push("Se recomienda incluir una descripción del quiz");
-				}
-
-				if (!quiz.questions || !Array.isArray(quiz.questions)) {
-					result.isValid = false;
-					result.errors.push('El quiz debe tener un array "questions"');
-					return result;
-				}
-
-				if (quiz.questions.length === 0) {
-					result.isValid = false;
-					result.errors.push("El quiz debe tener al menos una pregunta");
-					return result;
-				}
-
-				// Validar cada pregunta
-				quiz.questions.forEach((question, index) => {
-					const questionResult = validateQuestion(question, index + 1);
-
-					if (!questionResult.isValid) {
-						result.isValid = false;
-						result.errors.push(...questionResult.errors);
-					}
-
-					result.warnings.push(...questionResult.warnings);
-
-					// Estadísticas
-					if (question.type) {
-						result.stats.questionTypes[question.type] = (result.stats.questionTypes[question.type] || 0) + 1;
-					}
+			function countQuestionTypes(questions) {
+				const counts = {};
+				(questions || []).forEach((q) => {
+					if (q.type) counts[q.type] = (counts[q.type] || 0) + 1;
 				});
-
-				result.stats.totalQuestions = quiz.questions.length;
-
-				return result;
+				return counts;
 			}
 
-			function validateQuestion(question, questionNumber) {
-				const result = {
-					isValid: true,
-					errors: [],
-					warnings: [],
-				};
-
-				const prefix = `Pregunta ${questionNumber}`;
-
-				// Validar campos requeridos básicos
-				requiredFields.all.forEach((field) => {
-					if (!question[field]) {
-						result.isValid = false;
-						result.errors.push(`${prefix}: Falta el campo requerido "${field}"`);
-					}
-				});
-
-				if (!question.type) return result;
-
-				// Validar campos específicos por tipo
-				const specificFields = requiredFields[question.type];
-				if (specificFields) {
-					specificFields.forEach((field) => {
-						if (!question[field]) {
-							result.isValid = false;
-							result.errors.push(`${prefix}: El tipo "${question.type}" requiere el campo "${field}"`);
-						}
-					});
-				}
-
-				// Validaciones específicas por tipo
-				switch (question.type) {
-					case "multiple_choice":
-						validateMultipleChoice(question, prefix, result);
-						break;
-					case "matching":
-						validateMatching(question, prefix, result);
-						break;
-					case "reading_comprehension":
-						validateReadingComprehension(question, prefix, result);
-						break;
-					case "short_answer":
-						validateShortAnswer(question, prefix, result);
-						break;
-				}
-				return result;
-			}
-
-			function validateMultipleChoice(question, prefix, result) {
-				if (question.answerOptions && Array.isArray(question.answerOptions)) {
-					const correctAnswers = question.answerOptions.filter((opt) => opt.isCorrect);
-
-					if (correctAnswers.length === 0) {
-						result.errors.push(`${prefix}: Debe haber al menos una respuesta correcta`);
-						result.isValid = false;
-					}
-
-					if (correctAnswers.length > 1) {
-						result.warnings.push(`${prefix}: Hay múltiples respuestas correctas. ¿Es intencional?`);
-					}
-
-					question.answerOptions.forEach((option, idx) => {
-						if (!option.text) {
-							result.errors.push(`${prefix}: La opción ${idx + 1} necesita texto`);
-							result.isValid = false;
-						}
-
-						if (typeof option.isCorrect !== "boolean") {
-							result.errors.push(`${prefix}: La opción ${idx + 1} necesita isCorrect (true/false)`);
-							result.isValid = false;
-						}
-					});
-				}
-			}
-
-			function validateMatching(question, prefix, result) {
-				if (question.pairs && Array.isArray(question.pairs)) {
-					question.pairs.forEach((pair, idx) => {
-						if (!pair.text1 || !pair.text2) {
-							result.errors.push(`${prefix}: El par ${idx + 1} necesita text1 y text2`);
-							result.isValid = false;
-						}
-					});
-
-					if (question.pairs.length < 2) {
-						result.warnings.push(`${prefix}: Se recomienda tener al menos 2 pares para matching`);
-					}
-				}
-			}
-
-			function validateReadingComprehension(question, prefix, result) {
-				if (question.questions && Array.isArray(question.questions)) {
-					question.questions.forEach((subQ, idx) => {
-						const subResult = validateQuestion(subQ, `${prefix}.${idx + 1}`);
-						if (!subResult.isValid) {
-							result.isValid = false;
-							result.errors.push(...subResult.errors);
-						}
-						result.warnings.push(...subResult.warnings);
-					});
-				}
-			}
-
-			function validateShortAnswer(question, prefix, result) {
-				// Validar alternatives si existe
-				if (question.alternatives && !Array.isArray(question.alternatives)) {
-					result.errors.push(`${prefix}: El campo "alternatives" debe ser un array`);
-					result.isValid = false;
-				}
-
-				// Validar caseSensitive si existe
-				if (question.caseSensitive !== undefined && typeof question.caseSensitive !== "boolean") {
-					result.errors.push(`${prefix}: El campo "caseSensitive" debe ser true o false`);
-					result.isValid = false;
-				}
-
-				// Advertencias para campos recomendados
-				if (!question.explanation && !question.hint) {
-					result.warnings.push(`${prefix}: Se recomienda incluir "explanation" para proporcionar retroalimentación`);
-				}
-
-				if (!question.alternatives || question.alternatives.length === 0) {
-					result.warnings.push(`${prefix}: Considera agregar "alternatives" para aceptar múltiples respuestas válidas`);
-				}
-
-				// Validar que no tenga hint (campo obsoleto)
-				if (question.hint) {
-					result.warnings.push(`${prefix}: El campo "hint" está obsoleto para short_answer, usa "explanation" en su lugar`);
-				}
-			}
-			function showSuccessResult(validation) {
-				const typesList = Object.entries(validation.stats.questionTypes)
-					.map(([type, count]) => `${type}: ${count}`)
-					.join(", ");
-
-				let details = `
+			function showSuccessResult(kind, data) {
+				let details;
+				if (kind === "exercise") {
+					const types = countQuestionTypes(data.questions);
+					const typesList = Object.entries(types)
+						.map(([type, count]) => `${type}: ${count}`)
+						.join(", ");
+					details = `
                 <div class="stats">
                     <div class="stat-card">
-                        <div class="stat-number">${validation.stats.totalQuestions}</div>
+                        <div class="stat-number">${data.questions.length}</div>
                         <div class="stat-label">Total Preguntas</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number">${Object.keys(validation.stats.questionTypes).length}</div>
+                        <div class="stat-number">${Object.keys(types).length}</div>
                         <div class="stat-label">Tipos de Ejercicios</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number">${validation.stats.hasTitle ? "✅" : "❌"}</div>
+                        <div class="stat-number">${data.title ? "✅" : "❌"}</div>
                         <div class="stat-label">Título</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number">${validation.stats.hasDescription ? "✅" : "❌"}</div>
-                        <div class="stat-label">Descripción</div>
+                        <div class="stat-number">${data.level ? "✅" : "❌"}</div>
+                        <div class="stat-label">Nivel</div>
                     </div>
                 </div>
                 <div class="details">
                     <strong>Tipos de ejercicios:</strong> ${typesList || "Ninguno detectado"}
                 </div>
             `;
-
-				if (validation.warnings.length > 0) {
-					details += `
-                    <div class="details" style="margin-top: 15px;">
-                        <strong>⚠️ Advertencias:</strong>
-                        <ul style="margin: 5px 0 0 20px;">
-                            ${validation.warnings.map((w) => `<li>${w}</li>`).join("")}
-                        </ul>
+				} else {
+					const blockCount = (data.sections || []).reduce((total, s) => total + (Array.isArray(s.blocks) ? s.blocks.length : 0), 0);
+					details = `
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-number">${(data.sections || []).length}</div>
+                        <div class="stat-label">Secciones</div>
                     </div>
-                `;
+                    <div class="stat-card">
+                        <div class="stat-number">${blockCount}</div>
+                        <div class="stat-label">Bloques (note/list/table/comparison/subsection)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">${data.icon || "—"}</div>
+                        <div class="stat-label">Icono</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">${data.level || "—"}</div>
+                        <div class="stat-label">Nivel</div>
+                    </div>
+                </div>
+            `;
 				}
 
-				showResult("success", "✅ JSON Válido - Listo para usar en EngliFish", details);
+				showResult("success", `✅ JSON Válido (${kind === "exercise" ? "set de ejercicios" : "tema de gramática"}) - Listo para usar en EngliFish`, details);
 			}
 
-			function showErrorResult(validation) {
-				let details = `
+			function showErrorResult(kind, errors) {
+				const details = `
                 <div class="details">
-                    <strong>❌ Errores encontrados:</strong>
+                    <strong>❌ Errores encontrados (${kind === "exercise" ? "set de ejercicios" : "tema de gramática"}):</strong>
                     <ul style="margin: 5px 0 0 20px;">
-                        ${validation.errors.map((error) => `<li>${error}</li>`).join("")}
+                        ${errors.map((error) => `<li>${error}</li>`).join("")}
                     </ul>
                 </div>
             `;
-
-				if (validation.warnings.length > 0) {
-					details += `
-                    <div class="details" style="margin-top: 15px;">
-                        <strong>⚠️ Advertencias:</strong>
-                        <ul style="margin: 5px 0 0 20px;">
-                            ${validation.warnings.map((w) => `<li>${w}</li>`).join("")}
-                        </ul>
-                    </div>
-                `;
-				}
 
 				showResult("error", "JSON Inválido - Corrige los errores", details);
 			}
@@ -540,6 +368,38 @@ Ejemplo:
 							explanation: "Mandarin Chinese is actually the most spoken language by number of native speakers, though English is widely used as a second language globally.",
 						},
 					],
+				};
+
+				document.getElementById("jsonInput").value = JSON.stringify(template, null, 2);
+			}
+
+			function loadGrammarTemplate() {
+				const template = {
+					id: "example_topic",
+					title: "Tema de Ejemplo",
+					subtitle: "Subtítulo del tema",
+					level: "B1",
+					icon: "📘",
+					color: "#4fb8d4",
+					estimatedTime: "15-20 min",
+					description: "Descripción breve del tema.",
+					sections: [
+						{
+							title: "Sección de ejemplo",
+							description: "Explicación de la sección.",
+							structure: "Subject + verb + object",
+							uses: [{ use: "Uso 1", example: "Example sentence.", translation: "Oración de ejemplo.", note: "Nota opcional." }],
+							forms: { affirmative: "...", negative: "...", interrogative: "..." },
+							blocks: [
+								{ type: "note", title: "Nota importante", content: "Contenido de la nota." },
+								{ type: "list", title: "Lista de casos", items: [{ term: "Término", detail: "Explicación", example: "Ejemplo" }] },
+								{ type: "table", title: "Tabla comparativa", columns: ["columna1", "columna2"], rows: [["valor1", "valor2"]] },
+								{ type: "comparison", title: "Comparación", items: [{ label: "Opción A", example: "..." }, { label: "Opción B", example: "..." }] },
+								{ type: "subsection", title: "Sub-sección", blocks: [{ type: "note", content: "Contenido anidado." }] },
+							],
+						},
+					],
+					tips: [{ title: "Tip 1", content: "Contenido del tip.", example: "Ejemplo del tip." }],
 				};
 
 				document.getElementById("jsonInput").value = JSON.stringify(template, null, 2);

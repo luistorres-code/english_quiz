@@ -41,12 +41,7 @@ async function initializeGrammarSystem() {
  */
 async function loadGrammarTopics() {
 	try {
-		const response = await fetch("grammar/index.json");
-		if (!response.ok) {
-			throw new Error(`HTTP error! status: ${response.status}`);
-		}
-
-		const data = await response.json();
+		const data = await DataService.getGrammarIndex();
 
 		// Convertir array a objeto con id como key
 		GRAMMAR_TOPICS = {};
@@ -84,18 +79,14 @@ function setupGrammarEventListeners() {
 
 	if (!grammarContainer) return;
 
-	// Delegación de eventos para botones dinámicos en la grid de temas
+	// Delegación de eventos: toda la tarjeta es clickeable (tanto en vista
+	// de tarjetas como en vista de lista, donde el botón queda oculto).
 	grammarContainer.addEventListener("click", (event) => {
-		const target = event.target;
-
-		// Botón de estudiar tema
-		if (target.classList.contains("study-topic-btn") || target.closest(".study-topic-btn")) {
-			const topicCard = target.closest(".grammar-topic-card");
-			if (topicCard) {
-				const topicId = topicCard.getAttribute("data-topic");
-				if (topicId) {
-					loadGrammarTopic(topicId);
-				}
+		const topicCard = event.target.closest(".grammar-topic-card");
+		if (topicCard) {
+			const topicId = topicCard.getAttribute("data-topic");
+			if (topicId) {
+				loadGrammarTopic(topicId);
 			}
 		}
 	});
@@ -106,6 +97,45 @@ function setupGrammarEventListeners() {
 			returnToGrammarSelection();
 		});
 	}
+
+	setupGrammarTopicSearch();
+}
+
+/**
+ * Filtra las tarjetas de temas de gramática según el texto buscado
+ * (compara título y subtítulo, sin distinguir mayúsculas/acentos).
+ */
+function normalizeSearchText(text) {
+	return (text || "")
+		.toLowerCase()
+		.normalize("NFD")
+		.replace(/[\u0300-\u036f]/g, "");
+}
+
+function setupGrammarTopicSearch() {
+	const searchInput = document.getElementById("grammar-topic-search");
+	const container = document.getElementById("grammar-topics-container");
+	const emptyMessage = document.getElementById("grammar-search-empty");
+
+	if (!searchInput || !container) return;
+
+	searchInput.addEventListener("input", () => {
+		const query = normalizeSearchText(searchInput.value.trim());
+		const cards = container.querySelectorAll(".grammar-topic-card");
+		let visibleCount = 0;
+
+		cards.forEach((card) => {
+			const title = card.querySelector(".topic-title")?.textContent || "";
+			const subtitle = card.querySelector(".topic-subtitle")?.textContent || "";
+			const matches = !query || normalizeSearchText(title).includes(query) || normalizeSearchText(subtitle).includes(query);
+			card.classList.toggle("hidden-by-search", !matches);
+			if (matches) visibleCount++;
+		});
+
+		if (emptyMessage) {
+			emptyMessage.hidden = visibleCount > 0;
+		}
+	});
 }
 
 /**
@@ -117,7 +147,7 @@ function returnToGrammarSelection() {
 	const grammarTitle = document.getElementById("grammar-title");
 
 	if (grammarSection && grammarStudy) {
-		grammarStudy.style.display = "none";
+		grammarStudy.hidden = true;
 		grammarSection.classList.add("active");
 	}
 
@@ -147,8 +177,8 @@ function showGrammarTopics() {
 	container.innerHTML = "";
 
 	// Crear cada tarjeta de tema directamente
-	Object.values(GRAMMAR_TOPICS).forEach((topic) => {
-		const card = createTopicCard(topic);
+	Object.values(GRAMMAR_TOPICS).forEach((topic, index) => {
+		const card = createTopicCard(topic, index);
 		container.appendChild(card);
 	});
 }
@@ -156,12 +186,13 @@ function showGrammarTopics() {
 /**
  * Crea una tarjeta de tema usando createElement
  */
-function createTopicCard(topic) {
+function createTopicCard(topic, index = 0) {
 	const card = createElement("div", {
 		className: "grammar-topic-card",
 	});
 	card.setAttribute("data-topic", topic.id);
 	card.style.setProperty("--topic-color", topic.color);
+	card.style.animationDelay = `${Math.min(index, 10) * 0.04}s`;
 
 	// Header
 	const header = createElement("div", {
@@ -261,19 +292,14 @@ async function loadGrammarTopic(topicId) {
 	}
 
 	grammarSection.classList.remove("active");
-	grammarStudy.style.display = "block";
+	grammarStudy.hidden = false;
 
 	// Mostrar loading
 	showLoadingState(container, topic);
 
 	try {
 		// Cargar datos del tema
-		const response = await fetch(`grammar/${topicId}.json`);
-		if (!response.ok) {
-			throw new Error(`HTTP error! status: ${response.status}`);
-		}
-
-		const topicData = await response.json();
+		const topicData = await DataService.getGrammarTopic(topicId);
 		currentGrammarData = { ...topicData, ...topic };
 
 		// Mostrar contenido
@@ -550,6 +576,14 @@ function createGrammarSection(section, index) {
 		content.appendChild(irregularVerbs);
 	}
 
+	// Bloques genéricos (esquema unificado: note, list, table, comparison, subsection)
+	if (Array.isArray(section.blocks)) {
+		section.blocks.forEach((block) => {
+			const blockElement = renderBlock(block);
+			if (blockElement) content.appendChild(blockElement);
+		});
+	}
+
 	sectionDiv.appendChild(header);
 	sectionDiv.appendChild(description);
 	if (basicRule) {
@@ -558,6 +592,151 @@ function createGrammarSection(section, index) {
 	sectionDiv.appendChild(content);
 
 	return sectionDiv;
+}
+
+/**
+ * Formatea una clave de objeto ("verbChanges") como etiqueta legible ("Verb Changes")
+ */
+function formatBlockKey(key) {
+	return key
+		.replace(/([a-z])([A-Z])/g, "$1 $2")
+		.replace(/[_-]/g, " ")
+		.replace(/^./, (c) => c.toUpperCase());
+}
+
+/**
+ * Renderiza un valor de item de forma legible (string, o pares clave:valor si es objeto)
+ */
+function renderItemEntries(item, container, { skipKeys = [] } = {}) {
+	if (typeof item === "string") {
+		container.appendChild(document.createTextNode(item));
+		return;
+	}
+	if (!item || typeof item !== "object") return;
+
+	Object.entries(item).forEach(([key, value]) => {
+		if (skipKeys.includes(key) || value === undefined || value === null || value === "") return;
+		const entry = createElement("div", { className: "block-list-detail" });
+		const label = createElement("strong", { textContent: `${formatBlockKey(key)}: ` });
+		entry.appendChild(label);
+		entry.appendChild(document.createTextNode(Array.isArray(value) ? value.join(", ") : String(value)));
+		container.appendChild(entry);
+	});
+}
+
+/**
+ * Dispatcher genérico de bloques del esquema unificado de gramática.
+ * section.blocks[] contiene entradas { type: "note"|"list"|"table"|"comparison"|"subsection", ... }
+ */
+function renderBlock(block) {
+	if (!block || !block.type) return null;
+	switch (block.type) {
+		case "note":
+			return renderNoteBlock(block);
+		case "list":
+			return renderListBlock(block);
+		case "table":
+			return renderTableBlock(block);
+		case "comparison":
+			return renderComparisonBlock(block);
+		case "subsection":
+			return renderSubsectionBlock(block);
+		default:
+			console.warn(`Tipo de bloque desconocido: ${block.type}`);
+			return null;
+	}
+}
+
+function renderNoteBlock(block) {
+	const note = createElement("div", { className: "block-note" });
+	if (block.title) {
+		note.appendChild(createElement("strong", { className: "block-note-title", textContent: block.title }));
+	}
+	if (block.content) {
+		note.appendChild(createElement("span", { textContent: block.content }));
+	}
+	return note;
+}
+
+function renderListBlock(block) {
+	const wrapper = createElement("div", { className: "block-list" });
+	if (block.title) {
+		wrapper.appendChild(createElement("h4", { className: "block-list-title", textContent: block.title }));
+	}
+	const list = createElement("ul");
+	(block.items || []).forEach((item) => {
+		const li = createElement("li", { className: "block-list-item" });
+		if (typeof item === "string") {
+			li.textContent = item;
+		} else if (item && typeof item === "object") {
+			const term = item.term || item.use || item.title;
+			if (term) li.appendChild(createElement("span", { className: "block-list-term", textContent: term }));
+			renderItemEntries(item, li, { skipKeys: ["term", "use", "title", "example"] });
+			if (item.example) {
+				li.appendChild(createElement("div", { className: "block-list-example", textContent: item.example }));
+			}
+		}
+		list.appendChild(li);
+	});
+	wrapper.appendChild(list);
+	return wrapper;
+}
+
+function renderTableBlock(block) {
+	const wrapper = createElement("div", { className: "block-table" });
+	if (block.title) {
+		wrapper.appendChild(createElement("h4", { className: "block-table-title", textContent: block.title }));
+	}
+	const rows = block.rows || [];
+	const columns = block.columns && block.columns.length ? block.columns : rows[0] && typeof rows[0] === "object" && !Array.isArray(rows[0]) ? Object.keys(rows[0]) : [];
+
+	const header = createElement("div", { className: "block-table-header" });
+	header.style.setProperty("--block-table-columns", columns.length || 1);
+	columns.forEach((col) => {
+		header.appendChild(createElement("span", { className: "block-table-cell", textContent: formatBlockKey(col) }));
+	});
+	wrapper.appendChild(header);
+
+	rows.forEach((row) => {
+		const rowDiv = createElement("div", { className: "block-table-row" });
+		rowDiv.style.setProperty("--block-table-columns", columns.length || 1);
+		columns.forEach((col, i) => {
+			const value = Array.isArray(row) ? row[i] : row[col];
+			rowDiv.appendChild(createElement("span", { className: "block-table-cell", textContent: value ?? "" }));
+		});
+		wrapper.appendChild(rowDiv);
+	});
+
+	return wrapper;
+}
+
+function renderComparisonBlock(block) {
+	const wrapper = createElement("div", { className: "block-comparison" });
+	if (block.title) {
+		wrapper.appendChild(createElement("h4", { className: "block-comparison-title", textContent: block.title }));
+	}
+	(block.items || []).forEach((item) => {
+		const card = createElement("div", { className: "block-comparison-item" });
+		if (item && typeof item === "object") {
+			const heading = item.label || item.title || item.type;
+			if (heading) card.appendChild(createElement("div", { className: "block-comparison-item-heading", textContent: heading }));
+			renderItemEntries(item, card, { skipKeys: ["label", "title", "type"] });
+		} else {
+			card.textContent = String(item);
+		}
+		wrapper.appendChild(card);
+	});
+	return wrapper;
+}
+
+function renderSubsectionBlock(block) {
+	const wrapper = createElement("div", { className: "block-subsection" });
+	wrapper.appendChild(createElement("h4", { className: "block-subsection-title", textContent: block.title || "" }));
+	(block.blocks || []).forEach((child) => {
+		const childElement = renderBlock(child);
+		if (childElement) wrapper.appendChild(childElement);
+	});
+	return wrapper;
 }
 
 /**

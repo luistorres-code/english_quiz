@@ -1,13 +1,17 @@
 {
+	"id": "either_neither_so",
 	"title": "Either, Neither, So",
 	"subtitle": "Agreement, Disagreement & Alternatives",
 	"level": "B1",
+	"icon": "⚖️",
+	"color": "#38b2ac",
 	"estimatedTime": "12-15 min",
+	"description": "Domina el uso de either, neither y so para expresar acuerdo, desacuerdo y alternativas.",
 	"sections": [
 		{
 			"title": "So - Agreement with Positive Statements",
-			"structure": "So + auxiliary verb + subject",
 			"description": "Se usa 'so' para expresar acuerdo con declaraciones positivas.",
+			"structure": "So + auxiliary verb + subject",
 			"uses": [
 				{
 					"use": "Acuerdo con presente simple",
@@ -37,30 +41,55 @@
 			"forms": {
 				"Presente simple": {
 					"structure": "So + do/does + subject",
-					"examples": ["So do I", "So does he", "So do we", "So do they"]
+					"examples": [
+						"So do I",
+						"So does he",
+						"So do we",
+						"So do they"
+					]
 				},
 				"Pasado simple": {
 					"structure": "So + did + subject",
-					"examples": ["So did I", "So did he", "So did we", "So did they"]
+					"examples": [
+						"So did I",
+						"So did he",
+						"So did we",
+						"So did they"
+					]
 				},
 				"Be verb": {
 					"structure": "So + am/is/are/was/were + subject",
-					"examples": ["So am I", "So is she", "So are we", "So was I", "So were they"]
+					"examples": [
+						"So am I",
+						"So is she",
+						"So are we",
+						"So was I",
+						"So were they"
+					]
 				},
 				"Verbos modales": {
 					"structure": "So + modal + subject",
-					"examples": ["So can I", "So will he", "So should we", "So could they"]
+					"examples": [
+						"So can I",
+						"So will he",
+						"So should we",
+						"So could they"
+					]
 				},
 				"Perfectos": {
 					"structure": "So + have/has/had + subject",
-					"examples": ["So have I", "So has she", "So had we"]
+					"examples": [
+						"So have I",
+						"So has she",
+						"So had we"
+					]
 				}
 			}
 		},
 		{
 			"title": "Neither - Agreement with Negative Statements",
-			"structure": "Neither + auxiliary verb + subject",
 			"description": "Se usa 'neither' para expresar acuerdo con declaraciones negativas.",
+			"structure": "Neither + auxiliary verb + subject",
 			"uses": [
 				{
 					"use": "Acuerdo con negativo presente",
@@ -90,30 +119,55 @@
 			"forms": {
 				"Presente simple": {
 					"structure": "Neither + do/does + subject",
-					"examples": ["Neither do I", "Neither does he", "Neither do we", "Neither do they"]
+					"examples": [
+						"Neither do I",
+						"Neither does he",
+						"Neither do we",
+						"Neither do they"
+					]
 				},
 				"Pasado simple": {
 					"structure": "Neither + did + subject",
-					"examples": ["Neither did I", "Neither did he", "Neither did we", "Neither did they"]
+					"examples": [
+						"Neither did I",
+						"Neither did he",
+						"Neither did we",
+						"Neither did they"
+					]
 				},
 				"Be verb": {
 					"structure": "Neither + am/is/are/was/were + subject",
-					"examples": ["Neither am I", "Neither is she", "Neither are we", "Neither was I", "Neither were they"]
+					"examples": [
+						"Neither am I",
+						"Neither is she",
+						"Neither are we",
+						"Neither was I",
+						"Neither were they"
+					]
 				},
 				"Verbos modales": {
 					"structure": "Neither + modal + subject",
-					"examples": ["Neither can I", "Neither will he", "Neither should we", "Neither could they"]
+					"examples": [
+						"Neither can I",
+						"Neither will he",
+						"Neither should we",
+						"Neither could they"
+					]
 				},
 				"Perfectos": {
 					"structure": "Neither + have/has/had + subject",
-					"examples": ["Neither have I", "Neither has she", "Neither had we"]
+					"examples": [
+						"Neither have I",
+						"Neither has she",
+						"Neither had we"
+					]
 				}
 			}
 		},
 		{
 			"title": "Either...or - Alternatives and Choices",
-			"structure": "Either...or",
 			"description": "Se usa 'either...or' para presentar dos opciones o alternativas.",
+			"structure": "Either...or",
 			"uses": [
 				{
 					"use": "Ofrecer dos opciones",
@@ -137,22 +191,34 @@
 			"forms": {
 				"Con verbos": {
 					"structure": "Subject + verb + either + option 1 + or + option 2",
-					"examples": ["I can either walk or drive", "She will either study or work", "We can either stay or leave"]
+					"examples": [
+						"I can either walk or drive",
+						"She will either study or work",
+						"We can either stay or leave"
+					]
 				},
 				"Con sujetos": {
 					"structure": "Either + subject 1 + or + subject 2 + verb",
-					"examples": ["Either Tom or his brother is coming", "Either you or I have to go", "Either the students or the teacher has the key"]
+					"examples": [
+						"Either Tom or his brother is coming",
+						"Either you or I have to go",
+						"Either the students or the teacher has the key"
+					]
 				},
 				"Negativo": {
 					"structure": "Subject + don't/doesn't + verb + either + option 1 + or + option 2",
-					"examples": ["I don't want either cake or ice cream", "She doesn't like either cats or dogs", "We don't need either help or advice"]
+					"examples": [
+						"I don't want either cake or ice cream",
+						"She doesn't like either cats or dogs",
+						"We don't need either help or advice"
+					]
 				}
 			}
 		},
 		{
 			"title": "Neither...nor - Negative Alternatives",
-			"structure": "Neither...nor",
 			"description": "Se usa 'neither...nor' para expresar que ninguna de las dos opciones es cierta.",
+			"structure": "Neither...nor",
 			"uses": [
 				{
 					"use": "Ninguna de dos opciones",
@@ -176,15 +242,27 @@
 			"forms": {
 				"Estructura básica": {
 					"structure": "Neither + option 1 + nor + option 2",
-					"examples": ["Neither hot nor cold", "Neither big nor small", "Neither early nor late"]
+					"examples": [
+						"Neither hot nor cold",
+						"Neither big nor small",
+						"Neither early nor late"
+					]
 				},
 				"Con sujetos": {
 					"structure": "Neither + subject 1 + nor + subject 2 + verb",
-					"examples": ["Neither Tom nor his sister likes pizza", "Neither you nor I know the answer", "Neither the car nor the bike works"]
+					"examples": [
+						"Neither Tom nor his sister likes pizza",
+						"Neither you nor I know the answer",
+						"Neither the car nor the bike works"
+					]
 				},
 				"Con verbos": {
 					"structure": "Subject + neither + verb 1 + nor + verb 2",
-					"examples": ["He neither smokes nor drinks", "She neither calls nor writes", "We neither run nor walk"]
+					"examples": [
+						"He neither smokes nor drinks",
+						"She neither calls nor writes",
+						"We neither run nor walk"
+					]
 				}
 			}
 		}

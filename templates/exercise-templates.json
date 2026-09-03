@@ -225,6 +225,49 @@
 		]
 	},
 
+	"grammarTopicTemplate": {
+		"description": "Template del esquema unificado de temas de gramática (grammar/*.json). Cada sección puede incluir campos fijos (title, description, structure, uses, forms) y un array 'blocks' con contenido genérico tipado, en vez de campos ad-hoc por tema.",
+		"template": {
+			"id": "example_topic",
+			"title": "Título del Tema",
+			"subtitle": "Subtítulo en inglés",
+			"level": "B1",
+			"icon": "📘",
+			"color": "#4fb8d4",
+			"estimatedTime": "15-20 min",
+			"description": "Descripción breve del tema para el catálogo (grammar/index.json se genera a partir de estos campos, no se edita a mano).",
+			"sections": [
+				{
+					"title": "Título de la sección",
+					"description": "Explicación de la sección.",
+					"structure": "Subject + verb + object",
+					"uses": [{ "use": "Uso 1", "example": "Example sentence.", "translation": "Traducción.", "note": "Nota opcional." }],
+					"forms": {
+						"affirmative": { "structure": "...", "examples": ["..."] },
+						"negative": { "structure": "...", "examples": ["..."] },
+						"interrogative": { "structure": "...", "examples": ["..."] }
+					},
+					"blocks": [
+						{ "type": "note", "title": "Nota importante", "content": "Contenido de una sola idea." },
+						{ "type": "list", "title": "Lista de casos", "items": [{ "term": "Término", "detail": "Explicación", "example": "Ejemplo" }] },
+						{ "type": "table", "title": "Tabla comparativa", "columns": ["columna1", "columna2"], "rows": [["valor1", "valor2"]] },
+						{ "type": "comparison", "title": "Comparación", "items": [{ "label": "Opción A", "example": "..." }, { "label": "Opción B", "example": "..." }] },
+						{ "type": "subsection", "title": "Sub-sección anidada", "blocks": [{ "type": "note", "content": "Contenido anidado." }] }
+					]
+				}
+			],
+			"tips": [{ "title": "Tip 1", "content": "Contenido del tip.", "example": "Ejemplo del tip." }]
+		},
+		"blockTypes": {
+			"note": "Callout de una sola idea. Campos: title? (string), content? (string) — al menos uno de los dos.",
+			"list": "Lista de strings o de objetos con term/detail/example (u otras claves libres). Campos: title?, items[] (requerido, no vacío).",
+			"table": "Filas con columnas nombradas. Campos: title?, columns[] (requerido), rows[] (requerido, arrays o objetos con esas claves).",
+			"comparison": "Columnas paralelas de ejemplos. Campos: title?, items[] (requerido, no vacío, objetos con label/example u otras claves libres).",
+			"subsection": "Mini-sección anidada. Campos: title (requerido), blocks[] (requerido, puede contener cualquiera de los 4 tipos anteriores, recursivamente)."
+		},
+		"validation": "Usa EngliFishSchema.validateGrammarTopic(data) de js/data-schema.js (o tools/json-validator.html, que ahora comparte esta misma lógica) para validar un archivo antes de agregarlo a grammar/."
+	},
+
 	"notes": {
 		"fileUsage": "This template file is for reference only and should not be loaded as an actual quiz in the application.",
 		"integration": "Use these templates to create new JSON files in the /model directory.",

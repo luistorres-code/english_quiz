@@ -31,13 +31,11 @@ function initializeSystem() {
 async function loadAvailableExercises() {
 	try {
 		// Cargar el índice de ejercicios disponibles
-		const indexResponse = await fetch("./exercises/index.json");
 		let knownExercises = ["first_steps.json"]; // Fallback
-
-		if (indexResponse.ok) {
-			const indexData = await indexResponse.json();
+		try {
+			const indexData = await DataService.getExerciseIndex();
 			knownExercises = indexData.exercises || knownExercises;
-		} else {
+		} catch (error) {
 			console.warn("Could not load exercises index, using fallback list");
 		}
 
@@ -46,16 +44,13 @@ async function loadAvailableExercises() {
 		// Intentar cargar cada archivo para obtener su título
 		for (const fileName of knownExercises) {
 			try {
-				const response = await fetch(`./exercises/${fileName}`);
-				if (response.ok) {
-					const data = await response.json();
-					const cleanName = fileToExerciseName(fileName);
-					exerciseOptions.push({
-						value: cleanName,
-						title: data.title || formatFileName(cleanName),
-						description: data.description || "",
-					});
-				}
+				const data = await DataService.getExerciseSet(fileName);
+				const cleanName = fileToExerciseName(fileName);
+				exerciseOptions.push({
+					value: cleanName,
+					title: data.title || formatFileName(cleanName),
+					description: data.description || "",
+				});
 			} catch (error) {
 				console.warn(`Could not load ${fileName}:`, error);
 			}
@@ -101,14 +96,23 @@ function createExerciseCards(exercises) {
 	}
 
 	// Crear tarjeta para cada ejercicio
-	exercises.forEach((exercise) => {
-		const card = createExerciseCard(exercise);
+	exercises.forEach((exercise, index) => {
+		const card = createExerciseCard(exercise, index);
 		elements.exerciseCardsContainer.appendChild(card);
 	});
 }
 
+// Emoji insignia por nivel, para el badge visual de cada tarjeta
+const LEVEL_ICONS = {
+	"level-a1": "🌱",
+	"level-a2": "🌊",
+	"level-b1": "🐬",
+	"level-b2": "🦈",
+	"level-mixed": "🪼",
+};
+
 // Create individual exercise card
-function createExerciseCard(exercise) {
+function createExerciseCard(exercise, index = 0) {
 	const card = createElement("div", {
 		className: "exercise-card",
 		attributes: {
@@ -127,9 +131,16 @@ function createExerciseCard(exercise) {
 			},
 		},
 	});
+	card.style.animationDelay = `${Math.min(index, 10) * 0.04}s`;
 
 	// Determinar el nivel del ejercicio basado en el nombre del archivo
 	const level = determineExerciseLevel(exercise.value);
+	card.classList.add(level.className);
+
+	const cardIcon = createElement("div", {
+		className: `exercise-card-icon ${level.className}`,
+		textContent: LEVEL_ICONS[level.className] || "🎯",
+	});
 
 	// Crear contenido de la tarjeta
 	const cardContent = createElement("div", {
@@ -156,6 +167,7 @@ function createExerciseCard(exercise) {
 	cardMeta.appendChild(cardLevel);
 
 	// Ensamblar la tarjeta
+	card.appendChild(cardIcon);
 	card.appendChild(cardContent);
 	card.appendChild(cardMeta);
 
@@ -232,12 +244,7 @@ function setupEventListeners() {
 
 async function loadExercise(exerciseFile) {
 	try {
-		const response = await fetch(`./exercises/${exerciseFile}`);
-		if (!response.ok) {
-			throw new Error(`Error loading exercise: ${response.status}`);
-		}
-
-		exerciseData = await response.json();
+		exerciseData = await DataService.getExerciseSet(exerciseFile);
 		exerciseData.questions = shuffleArray(exerciseData.questions);
 
 		// Calcular el total real de preguntas (incluyendo sub-preguntas)
@@ -503,7 +510,7 @@ function goHome() {
 	// Asegurar que la vista de gramática esté oculta
 	const grammarStudy = document.getElementById("grammar-study");
 	if (grammarStudy) {
-		grammarStudy.style.display = "none";
+		grammarStudy.hidden = true;
 	}
 
 	// Restaurar la vista de ejercicios por defecto
@@ -560,7 +567,7 @@ function resetQuestionState() {
 		// Fallback si la función no está disponible
 		const feedbackArea = document.getElementById("feedback-area");
 		if (feedbackArea) {
-			feedbackArea.style.display = "none";
+			feedbackArea.hidden = true;
 			while (feedbackArea.firstChild) {
 				feedbackArea.removeChild(feedbackArea.firstChild);
 			}

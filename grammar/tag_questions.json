@@ -1,186 +1,383 @@
 {
+	"id": "tag_questions",
 	"title": "Tag Questions en Inglés",
 	"subtitle": "Question Tags - You are coming, aren't you?",
 	"level": "B1-B2",
+	"icon": "🏷️",
+	"color": "#dd6b20",
 	"estimatedTime": "15-20 minutos",
+	"description": "Domina las preguntas de confirmación para buscar acuerdo, confirmar información o iniciar conversaciones.",
 	"sections": [
 		{
 			"title": "¿Qué son las Tag Questions?",
 			"description": "Las tag questions (preguntas de confirmación) son preguntas cortas que se añaden al final de una oración para confirmar información, buscar acuerdo o iniciar conversación. Siguen una regla básica: si la oración principal es afirmativa, el tag es negativo, y viceversa.",
 			"structure": "Oración principal + , + auxiliar + pronombre + ?",
-			"basicRule": "Afirmativa + tag negativo / Negativa + tag afirmativo"
+			"blocks": [
+				{
+					"type": "note",
+					"content": "Afirmativa + tag negativo / Negativa + tag afirmativo",
+					"title": "Regla básica"
+				}
+			]
 		},
 		{
 			"title": "Regla Principal: Afirmativa + Tag Negativo",
 			"description": "Cuando la oración principal es afirmativa, el tag question es negativo.",
-			"examples": [
+			"blocks": [
 				{
-					"sentence": "You are a student, aren't you?",
-					"translation": "Eres estudiante, ¿verdad?",
-					"explanation": "Oración afirmativa + tag negativo"
-				},
-				{
-					"sentence": "She works here, doesn't she?",
-					"translation": "Ella trabaja aquí, ¿no es así?",
-					"explanation": "Present simple afirmativo + doesn't"
-				},
-				{
-					"sentence": "They have finished, haven't they?",
-					"translation": "Han terminado, ¿verdad?",
-					"explanation": "Present perfect afirmativo + haven't"
-				},
-				{
-					"sentence": "You can swim, can't you?",
-					"translation": "Sabes nadar, ¿no?",
-					"explanation": "Modal afirmativo + can't"
+					"type": "table",
+					"columns": [
+						"sentence",
+						"translation",
+						"explanation"
+					],
+					"rows": [
+						[
+							"You are a student, aren't you?",
+							"Eres estudiante, ¿verdad?",
+							"Oración afirmativa + tag negativo"
+						],
+						[
+							"She works here, doesn't she?",
+							"Ella trabaja aquí, ¿no es así?",
+							"Present simple afirmativo + doesn't"
+						],
+						[
+							"They have finished, haven't they?",
+							"Han terminado, ¿verdad?",
+							"Present perfect afirmativo + haven't"
+						],
+						[
+							"You can swim, can't you?",
+							"Sabes nadar, ¿no?",
+							"Modal afirmativo + can't"
+						]
+					],
+					"title": "Ejemplos"
 				}
 			]
 		},
 		{
 			"title": "Regla Principal: Negativa + Tag Afirmativo",
 			"description": "Cuando la oración principal es negativa, el tag question es afirmativo.",
-			"examples": [
+			"blocks": [
 				{
-					"sentence": "You aren't busy, are you?",
-					"translation": "No estás ocupado, ¿verdad?",
-					"explanation": "Oración negativa + tag afirmativo"
-				},
-				{
-					"sentence": "She doesn't like coffee, does she?",
-					"translation": "No le gusta el café, ¿cierto?",
-					"explanation": "Present simple negativo + does"
-				},
-				{
-					"sentence": "They haven't arrived, have they?",
-					"translation": "No han llegado, ¿verdad?",
-					"explanation": "Present perfect negativo + have"
-				},
-				{
-					"sentence": "You can't drive, can you?",
-					"translation": "No sabes conducir, ¿verdad?",
-					"explanation": "Modal negativo + can"
+					"type": "table",
+					"columns": [
+						"sentence",
+						"translation",
+						"explanation"
+					],
+					"rows": [
+						[
+							"You aren't busy, are you?",
+							"No estás ocupado, ¿verdad?",
+							"Oración negativa + tag afirmativo"
+						],
+						[
+							"She doesn't like coffee, does she?",
+							"No le gusta el café, ¿cierto?",
+							"Present simple negativo + does"
+						],
+						[
+							"They haven't arrived, have they?",
+							"No han llegado, ¿verdad?",
+							"Present perfect negativo + have"
+						],
+						[
+							"You can't drive, can you?",
+							"No sabes conducir, ¿verdad?",
+							"Modal negativo + can"
+						]
+					],
+					"title": "Ejemplos"
 				}
 			]
 		},
 		{
 			"title": "Tag Questions con diferentes tiempos verbales",
-			"sections": [
+			"blocks": [
 				{
-					"tense": "Present Simple (be)",
-					"affirmative": "You are tired, aren't you?",
-					"negative": "You aren't ready, are you?",
-					"rules": ["am → aren't I?", "are → aren't", "is → isn't"]
+					"type": "subsection",
+					"title": "Present Simple (be)",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "You are tired, aren't you?",
+							"title": "Afirmativo"
+						},
+						{
+							"type": "note",
+							"content": "You aren't ready, are you?",
+							"title": "Negativo"
+						},
+						{
+							"type": "list",
+							"items": [
+								"am → aren't I?",
+								"are → aren't",
+								"is → isn't"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Present Simple (otros verbos)",
-					"affirmative": "She works hard, doesn't she?",
-					"negative": "They don't study, do they?",
-					"rules": ["do/don't para I, you, we, they", "does/doesn't para he, she, it"]
+					"type": "subsection",
+					"title": "Present Simple (otros verbos)",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "She works hard, doesn't she?",
+							"title": "Afirmativo"
+						},
+						{
+							"type": "note",
+							"content": "They don't study, do they?",
+							"title": "Negativo"
+						},
+						{
+							"type": "list",
+							"items": [
+								"do/don't para I, you, we, they",
+								"does/doesn't para he, she, it"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Present Continuous",
-					"affirmative": "You are working, aren't you?",
-					"negative": "She isn't coming, is she?",
-					"rules": ["am/is/are en la oración → aren't/isn't/aren't en el tag"]
+					"type": "subsection",
+					"title": "Present Continuous",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "You are working, aren't you?",
+							"title": "Afirmativo"
+						},
+						{
+							"type": "note",
+							"content": "She isn't coming, is she?",
+							"title": "Negativo"
+						},
+						{
+							"type": "list",
+							"items": [
+								"am/is/are en la oración → aren't/isn't/aren't en el tag"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Past Simple (be)",
-					"affirmative": "You were there, weren't you?",
-					"negative": "She wasn't happy, was she?",
-					"rules": ["was → wasn't", "were → weren't"]
+					"type": "subsection",
+					"title": "Past Simple (be)",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "You were there, weren't you?",
+							"title": "Afirmativo"
+						},
+						{
+							"type": "note",
+							"content": "She wasn't happy, was she?",
+							"title": "Negativo"
+						},
+						{
+							"type": "list",
+							"items": [
+								"was → wasn't",
+								"were → weren't"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Past Simple (otros verbos)",
-					"affirmative": "They arrived late, didn't they?",
-					"negative": "You didn't see him, did you?",
-					"rules": ["did/didn't para todas las personas"]
+					"type": "subsection",
+					"title": "Past Simple (otros verbos)",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "They arrived late, didn't they?",
+							"title": "Afirmativo"
+						},
+						{
+							"type": "note",
+							"content": "You didn't see him, did you?",
+							"title": "Negativo"
+						},
+						{
+							"type": "list",
+							"items": [
+								"did/didn't para todas las personas"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Present Perfect",
-					"affirmative": "You have been here before, haven't you?",
-					"negative": "She hasn't finished, has she?",
-					"rules": ["have/has → haven't/hasn't"]
+					"type": "subsection",
+					"title": "Present Perfect",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "You have been here before, haven't you?",
+							"title": "Afirmativo"
+						},
+						{
+							"type": "note",
+							"content": "She hasn't finished, has she?",
+							"title": "Negativo"
+						},
+						{
+							"type": "list",
+							"items": [
+								"have/has → haven't/hasn't"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Future Simple",
-					"affirmative": "You will come, won't you?",
-					"negative": "They won't be late, will they?",
-					"rules": ["will → won't", "won't → will"]
+					"type": "subsection",
+					"title": "Future Simple",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "You will come, won't you?",
+							"title": "Afirmativo"
+						},
+						{
+							"type": "note",
+							"content": "They won't be late, will they?",
+							"title": "Negativo"
+						},
+						{
+							"type": "list",
+							"items": [
+								"will → won't",
+								"won't → will"
+							],
+							"title": "Reglas"
+						}
+					]
 				},
 				{
-					"tense": "Modal Verbs",
-					"affirmative": "You can help, can't you?",
-					"negative": "She shouldn't go, should she?",
-					"rules": ["Modal afirmativo → modal negativo", "Modal negativo → modal afirmativo"]
+					"type": "subsection",
+					"title": "Modal Verbs",
+					"blocks": [
+						{
+							"type": "note",
+							"content": "You can help, can't you?",
+							"title": "Afirmativo"
+						},
+						{
+							"type": "note",
+							"content": "She shouldn't go, should she?",
+							"title": "Negativo"
+						},
+						{
+							"type": "list",
+							"items": [
+								"Modal afirmativo → modal negativo",
+								"Modal negativo → modal afirmativo"
+							],
+							"title": "Reglas"
+						}
+					]
 				}
 			]
 		},
 		{
 			"title": "Casos Especiales",
-			"specialCases": [
+			"blocks": [
 				{
-					"case": "I am",
-					"example": "I am right, aren't I?",
-					"note": "Con 'I am' siempre usamos 'aren't I?' (no 'amn't I?')",
-					"translation": "Tengo razón, ¿verdad?"
-				},
-				{
-					"case": "Let's",
-					"example": "Let's go to the cinema, shall we?",
-					"note": "Con 'Let's' usamos 'shall we?'",
-					"translation": "Vamos al cine, ¿te parece?"
-				},
-				{
-					"case": "Imperativo",
-					"example": "Close the door, will you?",
-					"note": "Con imperativos usamos 'will you?' o 'won't you?'",
-					"translation": "Cierra la puerta, ¿quieres?"
-				},
-				{
-					"case": "There is/are",
-					"example": "There is a problem, isn't there?",
-					"note": "Con 'there is/are' el tag usa 'there'",
-					"translation": "Hay un problema, ¿no?"
-				},
-				{
-					"case": "Nobody/Nothing",
-					"example": "Nobody came, did they?",
-					"note": "Palabras negativas como nobody, nothing requieren tag afirmativo",
-					"translation": "Nadie vino, ¿verdad?"
+					"type": "list",
+					"items": [
+						{
+							"case": "I am",
+							"example": "I am right, aren't I?",
+							"note": "Con 'I am' siempre usamos 'aren't I?' (no 'amn't I?')",
+							"translation": "Tengo razón, ¿verdad?"
+						},
+						{
+							"case": "Let's",
+							"example": "Let's go to the cinema, shall we?",
+							"note": "Con 'Let's' usamos 'shall we?'",
+							"translation": "Vamos al cine, ¿te parece?"
+						},
+						{
+							"case": "Imperativo",
+							"example": "Close the door, will you?",
+							"note": "Con imperativos usamos 'will you?' o 'won't you?'",
+							"translation": "Cierra la puerta, ¿quieres?"
+						},
+						{
+							"case": "There is/are",
+							"example": "There is a problem, isn't there?",
+							"note": "Con 'there is/are' el tag usa 'there'",
+							"translation": "Hay un problema, ¿no?"
+						},
+						{
+							"case": "Nobody/Nothing",
+							"example": "Nobody came, did they?",
+							"note": "Palabras negativas como nobody, nothing requieren tag afirmativo",
+							"translation": "Nadie vino, ¿verdad?"
+						}
+					],
+					"title": "Casos especiales"
 				}
 			]
 		},
 		{
 			"title": "Entonación y Significado",
 			"description": "La entonación cambia el significado de las tag questions:",
-			"intonationTypes": [
+			"blocks": [
 				{
-					"type": "Entonación descendente ↘",
-					"meaning": "Buscar confirmación (estamos bastante seguros)",
-					"example": "You're coming to the party, aren't you? ↘",
-					"translation": "Vienes a la fiesta, ¿verdad? (esperamos que sí)"
-				},
-				{
-					"type": "Entonación ascendente ↗",
-					"meaning": "Hacer una pregunta real (no estamos seguros)",
-					"example": "You're coming to the party, aren't you? ↗",
-					"translation": "¿Vienes a la fiesta? (realmente no sabemos)"
+					"type": "list",
+					"items": [
+						{
+							"type": "Entonación descendente ↘",
+							"meaning": "Buscar confirmación (estamos bastante seguros)",
+							"example": "You're coming to the party, aren't you? ↘",
+							"translation": "Vienes a la fiesta, ¿verdad? (esperamos que sí)"
+						},
+						{
+							"type": "Entonación ascendente ↗",
+							"meaning": "Hacer una pregunta real (no estamos seguros)",
+							"example": "You're coming to the party, aren't you? ↗",
+							"translation": "¿Vienes a la fiesta? (realmente no sabemos)"
+						}
+					],
+					"title": "Tipos de entonación"
 				}
 			]
 		},
 		{
 			"title": "Respuestas a Tag Questions",
 			"description": "Las respuestas siguen la misma regla que las preguntas normales:",
-			"examples": [
+			"blocks": [
 				{
-					"question": "You like pizza, don't you?",
-					"positiveAnswer": "Yes, I do. (Si me gusta)",
-					"negativeAnswer": "No, I don't. (Si no me gusta)"
-				},
-				{
-					"question": "You don't like coffee, do you?",
-					"positiveAnswer": "Yes, I do. (Si me gusta el café)",
-					"negativeAnswer": "No, I don't. (Si no me gusta el café)"
+					"type": "table",
+					"columns": [
+						"question",
+						"positiveAnswer",
+						"negativeAnswer"
+					],
+					"rows": [
+						[
+							"You like pizza, don't you?",
+							"Yes, I do. (Si me gusta)",
+							"No, I don't. (Si no me gusta)"
+						],
+						[
+							"You don't like coffee, do you?",
+							"Yes, I do. (Si me gusta el café)",
+							"No, I don't. (Si no me gusta el café)"
+						]
+					],
+					"title": "Ejemplos"
 				}
 			]
 		}

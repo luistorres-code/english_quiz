@@ -284,7 +284,9 @@
 			"type": "short_answer",
 			"question": "What's the noun form of the verb 'develop'?",
 			"correctAnswer": "development",
-			"alternatives": ["development"],
+			"alternatives": [
+				"development"
+			],
 			"explanation": "'Development' es el sustantivo derivado de 'develop', muy usado en contextos profesionales."
 		},
 		{
@@ -353,9 +355,25 @@
 		{
 			"type": "ordering",
 			"question": "Put the words in the correct order:",
-			"items": ["some", "make", "I", "tea", "should"],
-			"correctOrder": ["I", "should", "make", "some", "tea"],
+			"items": [
+				"some",
+				"make",
+				"I",
+				"tea",
+				"should"
+			],
+			"correctOrder": [
+				"I",
+				"should",
+				"make",
+				"some",
+				"tea"
+			],
 			"explanation": "La estructura correcta es: Subject + modal + make + object. 'Make tea' es la expresión correcta."
 		}
-	]
+	],
+	"id": "mixed_grammar_vocab_set1",
+	"level": "A2-B2",
+	"estimatedTime": "15-20 minutos",
+	"category": "mixed"
 }

@@ -1,13 +1,17 @@
 {
+	"id": "may_might_could",
 	"title": "May, Might, Could",
 	"subtitle": "Modal Verbs for Possibility, Permission & Requests",
 	"level": "B1",
+	"icon": "🎯",
+	"color": "#805ad5",
 	"estimatedTime": "15-18 min",
+	"description": "Aprende los verbos modales may, might y could para posibilidad, permiso y peticiones corteses.",
 	"sections": [
 		{
 			"title": "May - Formal Permission & Possibility",
-			"structure": "Subject + may + base verb",
 			"description": "Se usa 'may' para pedir permiso formal y expresar posibilidad moderada.",
+			"structure": "Subject + may + base verb",
 			"uses": [
 				{
 					"use": "Permiso formal",
@@ -37,23 +41,40 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + may + base verb",
-					"examples": ["I may go", "You may leave", "He may call", "We may visit", "They may agree"]
+					"examples": [
+						"I may go",
+						"You may leave",
+						"He may call",
+						"We may visit",
+						"They may agree"
+					]
 				},
 				"negative": {
 					"structure": "Subject + may not + base verb",
-					"examples": ["I may not go", "You may not leave", "He may not call", "We may not visit", "They may not agree"]
+					"examples": [
+						"I may not go",
+						"You may not leave",
+						"He may not call",
+						"We may not visit",
+						"They may not agree"
+					]
 				},
 				"interrogative": {
 					"structure": "May + subject + base verb?",
-					"examples": ["May I go?", "May we leave?", "May he call?", "May they visit?"],
+					"examples": [
+						"May I go?",
+						"May we leave?",
+						"May he call?",
+						"May they visit?"
+					],
 					"note": "Solo para pedir permiso, no para preguntas sobre posibilidad"
 				}
 			}
 		},
 		{
 			"title": "Might - Weak Possibility & Polite Suggestions",
-			"structure": "Subject + might + base verb",
 			"description": "Se usa 'might' para expresar posibilidad débil y hacer sugerencias suaves.",
+			"structure": "Subject + might + base verb",
 			"uses": [
 				{
 					"use": "Posibilidad débil",
@@ -83,23 +104,38 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + might + base verb",
-					"examples": ["I might go", "You might like it", "He might call", "We might stay", "They might agree"]
+					"examples": [
+						"I might go",
+						"You might like it",
+						"He might call",
+						"We might stay",
+						"They might agree"
+					]
 				},
 				"negative": {
 					"structure": "Subject + might not + base verb",
-					"examples": ["I might not go", "You might not like it", "He might not call", "We might not stay", "They might not agree"]
+					"examples": [
+						"I might not go",
+						"You might not like it",
+						"He might not call",
+						"We might not stay",
+						"They might not agree"
+					]
 				},
 				"interrogative": {
 					"structure": "Might + subject + base verb?",
-					"examples": ["Might he call?", "Might they come?"],
+					"examples": [
+						"Might he call?",
+						"Might they come?"
+					],
 					"note": "Menos común en preguntas, principalmente en formal/literario"
 				}
 			}
 		},
 		{
 			"title": "Could - Past Ability, Polite Requests & Possibility",
-			"structure": "Subject + could + base verb",
 			"description": "Se usa 'could' para habilidad pasada, peticiones corteses y posibilidad presente.",
+			"structure": "Subject + could + base verb",
 			"uses": [
 				{
 					"use": "Habilidad en el pasado",
@@ -135,15 +171,33 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + could + base verb",
-					"examples": ["I could swim", "You could try", "He could help", "We could go", "They could win"]
+					"examples": [
+						"I could swim",
+						"You could try",
+						"He could help",
+						"We could go",
+						"They could win"
+					]
 				},
 				"negative": {
 					"structure": "Subject + could not/couldn't + base verb",
-					"examples": ["I couldn't swim", "You couldn't try", "He couldn't help", "We couldn't go", "They couldn't win"]
+					"examples": [
+						"I couldn't swim",
+						"You couldn't try",
+						"He couldn't help",
+						"We couldn't go",
+						"They couldn't win"
+					]
 				},
 				"interrogative": {
 					"structure": "Could + subject + base verb?",
-					"examples": ["Could I swim?", "Could you try?", "Could he help?", "Could we go?", "Could they win?"]
+					"examples": [
+						"Could I swim?",
+						"Could you try?",
+						"Could he help?",
+						"Could we go?",
+						"Could they win?"
+					]
 				}
 			}
 		}

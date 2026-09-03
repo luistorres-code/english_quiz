@@ -1,13 +1,17 @@
 {
+	"id": "modal_verbs",
 	"title": "Verbos Modales en Inglés",
 	"subtitle": "Can, Could, May, Might, Should, Must",
 	"level": "B1-B2",
+	"icon": "🎭",
+	"color": "#ed8936",
 	"estimatedTime": "20-25 minutos",
+	"description": "Aprende a usar los verbos modales para expresar habilidad, posibilidad y obligación.",
 	"sections": [
 		{
 			"title": "Can (Habilidad y Posibilidad)",
-			"structure": "Subject + can + Verb (base form)",
 			"description": "Can expresa habilidad en el presente y posibilidad general.",
+			"structure": "Subject + can + Verb (base form)",
 			"uses": [
 				{
 					"use": "Habilidad en el presente",
@@ -37,22 +41,32 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + can + Verb",
-					"examples": ["I can swim → Puedo nadar", "She can drive → Ella puede manejar", "We can help → Podemos ayudar"]
+					"examples": [
+						"I can swim → Puedo nadar",
+						"She can drive → Ella puede manejar",
+						"We can help → Podemos ayudar"
+					]
 				},
 				"negative": {
 					"structure": "Subject + cannot (can't) + Verb",
-					"examples": ["I can't swim → No puedo nadar", "She cannot drive → Ella no puede manejar"]
+					"examples": [
+						"I can't swim → No puedo nadar",
+						"She cannot drive → Ella no puede manejar"
+					]
 				},
 				"interrogative": {
 					"structure": "Can + Subject + Verb?",
-					"examples": ["Can you swim? → ¿Puedes nadar?", "Can she drive? → ¿Puede ella manejar?"]
+					"examples": [
+						"Can you swim? → ¿Puedes nadar?",
+						"Can she drive? → ¿Puede ella manejar?"
+					]
 				}
 			}
 		},
 		{
 			"title": "Could (Habilidad Pasada y Educación)",
-			"structure": "Subject + could + Verb (base form)",
 			"description": "Could es el pasado de can y también se usa para ser más educado.",
+			"structure": "Subject + could + Verb (base form)",
 			"uses": [
 				{
 					"use": "Habilidad en el pasado",
@@ -76,22 +90,31 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + could + Verb",
-					"examples": ["I could play piano → Podía tocar piano", "She could speak French → Ella podía hablar francés"]
+					"examples": [
+						"I could play piano → Podía tocar piano",
+						"She could speak French → Ella podía hablar francés"
+					]
 				},
 				"negative": {
 					"structure": "Subject + could not (couldn't) + Verb",
-					"examples": ["I couldn't understand → No podía entender", "They couldn't come → No pudieron venir"]
+					"examples": [
+						"I couldn't understand → No podía entender",
+						"They couldn't come → No pudieron venir"
+					]
 				},
 				"interrogative": {
 					"structure": "Could + Subject + Verb?",
-					"examples": ["Could you help? → ¿Podrías ayudar?", "Could we meet tomorrow? → ¿Podríamos reunirnos mañana?"]
+					"examples": [
+						"Could you help? → ¿Podrías ayudar?",
+						"Could we meet tomorrow? → ¿Podríamos reunirnos mañana?"
+					]
 				}
 			}
 		},
 		{
 			"title": "Should (Consejo y Obligación Suave)",
-			"structure": "Subject + should + Verb (base form)",
 			"description": "Should expresa consejos, recomendaciones y obligaciones morales.",
+			"structure": "Subject + should + Verb (base form)",
 			"uses": [
 				{
 					"use": "Consejos y recomendaciones",
@@ -115,22 +138,31 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + should + Verb",
-					"examples": ["You should go → Deberías ir", "We should call → Deberíamos llamar"]
+					"examples": [
+						"You should go → Deberías ir",
+						"We should call → Deberíamos llamar"
+					]
 				},
 				"negative": {
 					"structure": "Subject + should not (shouldn't) + Verb",
-					"examples": ["You shouldn't smoke → No deberías fumar", "We shouldn't be late → No deberíamos llegar tarde"]
+					"examples": [
+						"You shouldn't smoke → No deberías fumar",
+						"We shouldn't be late → No deberíamos llegar tarde"
+					]
 				},
 				"interrogative": {
 					"structure": "Should + Subject + Verb?",
-					"examples": ["Should I call him? → ¿Debería llamarlo?", "Should we wait? → ¿Deberíamos esperar?"]
+					"examples": [
+						"Should I call him? → ¿Debería llamarlo?",
+						"Should we wait? → ¿Deberíamos esperar?"
+					]
 				}
 			}
 		},
 		{
 			"title": "Must (Obligación Fuerte y Deducción)",
-			"structure": "Subject + must + Verb (base form)",
 			"description": "Must expresa obligación fuerte y deducciones lógicas.",
+			"structure": "Subject + must + Verb (base form)",
 			"uses": [
 				{
 					"use": "Obligación fuerte",
@@ -154,45 +186,62 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + must + Verb",
-					"examples": ["You must study → Debes estudiar", "She must leave → Ella debe irse"]
+					"examples": [
+						"You must study → Debes estudiar",
+						"She must leave → Ella debe irse"
+					]
 				},
 				"negative": {
 					"structure": "Subject + must not (mustn't) + Verb",
-					"examples": ["You mustn't smoke here → No debes fumar aquí", "We mustn't be late → No debemos llegar tarde"],
-					"rules": ["Must not = prohibición (está prohibido)", "Para 'no necesidad' usar don't have to"]
+					"examples": [
+						"You mustn't smoke here → No debes fumar aquí",
+						"We mustn't be late → No debemos llegar tarde"
+					],
+					"rules": [
+						"Must not = prohibición (está prohibido)",
+						"Para 'no necesidad' usar don't have to"
+					]
 				},
 				"interrogative": {
 					"structure": "Must + Subject + Verb?",
-					"examples": ["Must I attend? → ¿Debo asistir?", "Must we decide now? → ¿Debemos decidir ahora?"]
+					"examples": [
+						"Must I attend? → ¿Debo asistir?",
+						"Must we decide now? → ¿Debemos decidir ahora?"
+					]
 				}
 			}
+		},
+		{
+			"title": "Comparación de Modales",
+			"blocks": [
+				{
+					"type": "comparison",
+					"items": [
+						{
+							"ability": {
+								"present": "I can swim. (habilidad presente)",
+								"past": "I could swim when I was 5. (habilidad pasada)"
+							}
+						},
+						{
+							"obligation": {
+								"strong": "You must study. (obligación fuerte)",
+								"advice": "You should study. (consejo)",
+								"permission": "You can study here. (permiso)"
+							}
+						},
+						{
+							"possibility": {
+								"general": "It can rain in April. (posibilidad general)",
+								"specific": "It could rain today. (posibilidad específica con menos certeza)",
+								"deduction": "It must be raining. (deducción - estoy seguro)"
+							}
+						}
+					]
+				}
+			]
 		}
 	],
-	"comparison": {
-		"title": "Comparación de Modales",
-		"examples": [
-			{
-				"ability": {
-					"present": "I can swim. (habilidad presente)",
-					"past": "I could swim when I was 5. (habilidad pasada)"
-				}
-			},
-			{
-				"obligation": {
-					"strong": "You must study. (obligación fuerte)",
-					"advice": "You should study. (consejo)",
-					"permission": "You can study here. (permiso)"
-				}
-			},
-			{
-				"possibility": {
-					"general": "It can rain in April. (posibilidad general)",
-					"specific": "It could rain today. (posibilidad específica con menos certeza)",
-					"deduction": "It must be raining. (deducción - estoy seguro)"
-				}
-			}
-		]
-	},
 	"tips": [
 		{
 			"title": "Diferencia entre Can y Could",

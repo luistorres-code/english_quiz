@@ -1,13 +1,17 @@
 {
+	"id": "perfect_tenses",
 	"title": "Tiempos Perfectos",
 	"subtitle": "Present, Past & Future Perfect",
 	"level": "B1-B2",
+	"icon": "💎",
+	"color": "#9f7aea",
 	"estimatedTime": "20-25 min",
+	"description": "Comprende los tiempos perfectos para conectar diferentes momentos en el tiempo.",
 	"sections": [
 		{
 			"title": "Present Perfect",
-			"structure": "Subject + have/has + past participle",
 			"description": "El presente perfecto conecta el pasado con el presente. Se usa para acciones que ocurrieron en el pasado pero tienen relevancia en el presente.",
+			"structure": "Subject + have/has + past participle",
 			"uses": [
 				{
 					"use": "Experiencias de vida",
@@ -37,56 +41,104 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + have/has + past participle",
-					"examples": ["I have worked", "You have played", "He/She/It has slept", "We have learned", "They have run"],
-					"rules": ["I, you, we, they + have", "He, she, it + has"]
+					"examples": [
+						"I have worked",
+						"You have played",
+						"He/She/It has slept",
+						"We have learned",
+						"They have run"
+					],
+					"rules": [
+						"I, you, we, they + have",
+						"He, she, it + has"
+					]
 				},
 				"negative": {
 					"structure": "Subject + have/has + not + past participle",
-					"examples": ["I have not worked", "You have not played", "He/She/It has not slept", "We have not learned", "They have not run"]
+					"examples": [
+						"I have not worked",
+						"You have not played",
+						"He/She/It has not slept",
+						"We have not learned",
+						"They have not run"
+					]
 				},
 				"interrogative": {
 					"structure": "Have/Has + subject + past participle?",
-					"examples": ["Have I worked?", "Have you played?", "Has he/she/it slept?", "Have we learned?", "Have they run?"]
+					"examples": [
+						"Have I worked?",
+						"Have you played?",
+						"Has he/she/it slept?",
+						"Have we learned?",
+						"Have they run?"
+					]
 				}
 			},
-			"timeExpressions": ["just", "already", "yet", "never", "ever", "since", "for", "recently", "lately", "so far", "up to now"],
-			"irregularVerbs": [
+			"blocks": [
 				{
-					"base": "go",
-					"past": "gone",
-					"meaning": "ir"
+					"type": "list",
+					"items": [
+						"just",
+						"already",
+						"yet",
+						"never",
+						"ever",
+						"since",
+						"for",
+						"recently",
+						"lately",
+						"so far",
+						"up to now"
+					],
+					"title": "Expresiones de tiempo"
 				},
 				{
-					"base": "see",
-					"past": "seen",
-					"meaning": "ver"
-				},
-				{
-					"base": "do",
-					"past": "done",
-					"meaning": "hacer"
-				},
-				{
-					"base": "take",
-					"past": "taken",
-					"meaning": "tomar"
-				},
-				{
-					"base": "write",
-					"past": "written",
-					"meaning": "escribir"
-				},
-				{
-					"base": "eat",
-					"past": "eaten",
-					"meaning": "comer"
+					"type": "table",
+					"columns": [
+						"base",
+						"past",
+						"meaning"
+					],
+					"rows": [
+						[
+							"go",
+							"gone",
+							"ir"
+						],
+						[
+							"see",
+							"seen",
+							"ver"
+						],
+						[
+							"do",
+							"done",
+							"hacer"
+						],
+						[
+							"take",
+							"taken",
+							"tomar"
+						],
+						[
+							"write",
+							"written",
+							"escribir"
+						],
+						[
+							"eat",
+							"eaten",
+							"comer"
+						]
+					],
+					"title": "Verbos irregulares"
 				}
 			]
 		},
 		{
 			"title": "Past Perfect",
-			"structure": "Subject + had + past participle",
 			"description": "El pasado perfecto se usa para acciones que ocurrieron antes de otro momento o acción en el pasado.",
+			"structure": "Subject + had + past participle",
 			"uses": [
 				{
 					"use": "Acción antes de otra en el pasado",
@@ -110,23 +162,58 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + had + past participle",
-					"examples": ["I had worked", "You had played", "He/She/It had slept", "We had learned", "They had run"]
+					"examples": [
+						"I had worked",
+						"You had played",
+						"He/She/It had slept",
+						"We had learned",
+						"They had run"
+					]
 				},
 				"negative": {
 					"structure": "Subject + had + not + past participle",
-					"examples": ["I had not worked", "You had not played", "He/She/It had not slept", "We had not learned", "They had not run"]
+					"examples": [
+						"I had not worked",
+						"You had not played",
+						"He/She/It had not slept",
+						"We had not learned",
+						"They had not run"
+					]
 				},
 				"interrogative": {
 					"structure": "Had + subject + past participle?",
-					"examples": ["Had I worked?", "Had you played?", "Had he/she/it slept?", "Had we learned?", "Had they run?"]
+					"examples": [
+						"Had I worked?",
+						"Had you played?",
+						"Had he/she/it slept?",
+						"Had we learned?",
+						"Had they run?"
+					]
 				}
 			},
-			"timeExpressions": ["before", "after", "when", "by the time", "already", "just", "never", "ever", "until", "by then"]
+			"blocks": [
+				{
+					"type": "list",
+					"items": [
+						"before",
+						"after",
+						"when",
+						"by the time",
+						"already",
+						"just",
+						"never",
+						"ever",
+						"until",
+						"by then"
+					],
+					"title": "Expresiones de tiempo"
+				}
+			]
 		},
 		{
 			"title": "Future Perfect",
-			"structure": "Subject + will have + past participle",
 			"description": "El futuro perfecto se usa para acciones que estarán completadas antes de un momento específico en el futuro.",
+			"structure": "Subject + will have + past participle",
 			"uses": [
 				{
 					"use": "Acción completada antes de un tiempo futuro",
@@ -144,31 +231,67 @@
 			"forms": {
 				"affirmative": {
 					"structure": "Subject + will have + past participle",
-					"examples": ["I will have worked", "You will have played", "He/She/It will have slept", "We will have learned", "They will have run"]
+					"examples": [
+						"I will have worked",
+						"You will have played",
+						"He/She/It will have slept",
+						"We will have learned",
+						"They will have run"
+					]
 				},
 				"negative": {
 					"structure": "Subject + will not have + past participle",
-					"examples": ["I will not have worked", "You will not have played", "He/She/It will not have slept", "We will not have learned", "They will not have run"]
+					"examples": [
+						"I will not have worked",
+						"You will not have played",
+						"He/She/It will not have slept",
+						"We will not have learned",
+						"They will not have run"
+					]
 				},
 				"interrogative": {
 					"structure": "Will + subject + have + past participle?",
-					"examples": ["Will I have worked?", "Will you have played?", "Will he/she/it have slept?", "Will we have learned?", "Will they have run?"]
+					"examples": [
+						"Will I have worked?",
+						"Will you have played?",
+						"Will he/she/it have slept?",
+						"Will we have learned?",
+						"Will they have run?"
+					]
 				}
 			},
-			"timeExpressions": ["by then", "by the time", "by + time/date", "before", "until", "in + time period"]
+			"blocks": [
+				{
+					"type": "list",
+					"items": [
+						"by then",
+						"by the time",
+						"by + time/date",
+						"before",
+						"until",
+						"in + time period"
+					],
+					"title": "Expresiones de tiempo"
+				}
+			]
+		},
+		{
+			"title": "Comparación de Tiempos Perfectos",
+			"blocks": [
+				{
+					"type": "comparison",
+					"items": [
+						{
+							"present": "I have finished my work (relevante ahora)",
+							"past": "I had finished my work when you called (antes de que llamaras)",
+							"future": "I will have finished my work by 5 PM (completado antes de las 5)",
+							"translation": "He terminado / Había terminado / Habré terminado mi trabajo"
+						}
+					]
+				}
+			]
 		}
 	],
-	"comparison": {
-		"title": "Comparación de Tiempos Perfectos",
-		"examples": [
-			{
-				"present": "I have finished my work (relevante ahora)",
-				"past": "I had finished my work when you called (antes de que llamaras)",
-				"future": "I will have finished my work by 5 PM (completado antes de las 5)",
-				"translation": "He terminado / Había terminado / Habré terminado mi trabajo"
-			}
-		]
-	},
 	"tips": [
 		{
 			"title": "Present Perfect vs Past Simple",
