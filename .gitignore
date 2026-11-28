@@ -1,2 +1,9 @@
+node_modules
+dist
+dev-dist
+.DS_Store
+*.local
 .vscode/
 .github/
+CLAUDE.*
+notes

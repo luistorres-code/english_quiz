@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root {
+  color-scheme: light;
+  --bg: #eef3f4;
+  --surface: #ffffff;
+  --ink: #14273a;
+  --muted: #5f788a;
+  --line: #dbe4e6;
+  --ocean: #2f97b8;
+  --coral: #f2653f;
+  --jelly: #38b28e;
+  --deep: #1e3a5f;
+  --deep-ink: #eaf4f8;
+  --ok: #268a6c;
+  --bad: #d9483c;
+  --seal: #f2653f;
+  --seal-ink: #fff6f1;
+  --grain: 0.05;
+  --shadow: 0 1px 2px rgb(20 39 58 / 0.05), 0 12px 32px -18px rgb(20 39 58 / 0.22);
+
+  --font-sans-stack: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-ui-family: var(--font-sans-stack);
+  --font-display-family: var(--font-sans-stack);
+  --font-brand-family: 'Baloo 2', var(--font-sans-stack);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b1622;
+  --surface: #16273a;
+  --ink: #eaf4f8;
+  --muted: #8fa9b8;
+  --line: #22384a;
+  --ocean: #5cc9e6;
+  --coral: #ff9f80;
+  --jelly: #4fd6ac;
+  --deep: #102a44;
+  --deep-ink: #eaf4f8;
+  --ok: #4fd6ac;
+  --bad: #ff7a63;
+  --grain: 0.035;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 16px 40px -20px rgb(0 0 0 / 0.7);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-ocean: var(--ocean);
+  --color-coral: var(--coral);
+  --color-jelly: var(--jelly);
+  --color-deep: var(--deep);
+  --color-deep-ink: var(--deep-ink);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+  --color-seal: var(--seal);
+  --color-seal-ink: var(--seal-ink);
+
+  --font-ui: var(--font-ui-family);
+  --font-brand: var(--font-brand-family);
+
+  --shadow-soft: var(--shadow);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    background: var(--bg);
+  }
+
+  body {
+    @apply bg-bg font-ui text-ink antialiased;
+    min-height: 100dvh;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+    overflow-wrap: break-word;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: var(--grain);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.12 0 0 0 0 0.3 0 0 0 0 0.4 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  #root {
+    position: relative;
+    z-index: 1;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ocean);
+    outline-offset: 2px;
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display-family);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+@utility font-wordmark {
+  font-family: var(--font-brand-family);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

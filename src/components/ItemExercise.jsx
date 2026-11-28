@@ -1,0 +1,23 @@
+import { useMemo } from 'react'
+import { getDeck } from '../data/load'
+import { acceptedAnswers } from '../lib/answer'
+import { pickDistractors, shuffle, verbOptions } from '../lib/session'
+import { useEnglishVoice } from '../lib/speak'
+import WordExercise from './WordExercise.jsx'
+import FraseExercise from './FraseExercise.jsx'
+
+function choicesFor(item) {
+  const pool = getDeck(item.deck).items
+  if (item.deck === 'verbos') return verbOptions(item, pool)
+  return shuffle([item, ...pickDistractors(item, pool)]).map((o) => ({ text: acceptedAnswers(o.en)[0], correct: o.id === item.id }))
+}
+
+export default function ItemExercise({ item, mode, graded = true, blind = false, card, onDone }) {
+  const voice = useEnglishVoice()
+  const options = useMemo(() => (mode === 'choice' && item.deck !== 'frases' ? choicesFor(item) : null), [item, mode])
+  if (item.deck === 'frases') return <FraseExercise item={item} mode={mode === 'choice' ? 'hint' : mode} graded={graded} blind={blind} card={card} onDone={onDone} />
+  let m = mode
+  if (m === 'choice' && options.length < 2) m = 'type'
+  if (m === 'dictado' && !voice) m = 'type'
+  return <WordExercise key={m} item={item} mode={m} options={options} graded={graded} card={card} onDone={onDone} />
+}

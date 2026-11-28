@@ -1,0 +1,53 @@
+import { HashRouter, Route, Routes, useMatch } from 'react-router'
+import { MotionConfig } from 'motion/react'
+import TabBar from './components/TabBar.jsx'
+import Home from './pages/Home.jsx'
+import Section from './pages/Section.jsx'
+import Study from './pages/Study.jsx'
+import Learn from './pages/Learn.jsx'
+import Mock from './pages/Mock.jsx'
+import Search from './pages/Search.jsx'
+import Grammar from './pages/Grammar.jsx'
+import GrammarPoint from './pages/GrammarPoint.jsx'
+import Readings from './pages/Readings.jsx'
+import Reading from './pages/Reading.jsx'
+import Settings from './pages/Settings.jsx'
+
+function Shell() {
+  const studying = useMatch('/s/:deck/estudiar')
+  const learning = useMatch('/s/:deck/aprender')
+  const mock = useMatch('/simulacro')
+  const reading = useMatch('/lecturas/:id')
+  const full = studying || learning || mock || reading
+  return (
+    <>
+      {!full && <TabBar />}
+      <main className={full ? '' : 'pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:pb-0 lg:pl-24'}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/s/:deck" element={<Section />} />
+          <Route path="/s/:deck/estudiar" element={<Study />} />
+          <Route path="/s/:deck/aprender" element={<Learn />} />
+          <Route path="/simulacro" element={<Mock />} />
+          <Route path="/buscar" element={<Search />} />
+          <Route path="/gramatica" element={<Grammar />} />
+          <Route path="/gramatica/:id" element={<GrammarPoint />} />
+          <Route path="/lecturas" element={<Readings />} />
+          <Route path="/lecturas/:id" element={<Reading />} />
+          <Route path="/ajustes" element={<Settings />} />
+          <Route path="*" element={<Home />} />
+        </Routes>
+      </main>
+    </>
+  )
+}
+
+export default function App() {
+  return (
+    <MotionConfig reducedMotion="user">
+      <HashRouter>
+        <Shell />
+      </HashRouter>
+    </MotionConfig>
+  )
+}
