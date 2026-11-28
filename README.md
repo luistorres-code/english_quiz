@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/favicon.svg" width="88" alt="Sello de EngliFish">
+  <img src="src/assets/medusa.svg" width="110" alt="La medusita de EngliFish">
 </p>
 
 <h1 align="center">EngliFish</h1>

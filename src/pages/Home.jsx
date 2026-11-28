@@ -8,7 +8,7 @@ import { BATCH } from './Learn.jsx'
 import { greeting, COPY } from '../lib/copy'
 import { ease, list, listItem } from '../lib/motion'
 import { Page, buttonClass } from '../components/Page.jsx'
-import { Wordmark } from '../components/Seal.jsx'
+import { Medusa, Wordmark } from '../components/Seal.jsx'
 import Streak from '../components/Streak.jsx'
 import SearchIcon from '../components/SearchIcon.jsx'
 
@@ -38,7 +38,8 @@ export default function Home() {
           <p lang="en" className="mb-1 text-sm text-muted">
             {greeting(now)}
           </p>
-          <h1 className="text-[2.2rem] leading-none md:text-[2.7rem]">
+          <h1 className="flex items-center gap-2 text-[2.2rem] leading-none md:text-[2.7rem]">
+            <Medusa className="-ml-1 size-12 md:size-14" />
             <Wordmark />
           </h1>
         </div>

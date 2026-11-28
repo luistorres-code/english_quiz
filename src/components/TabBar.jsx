@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router'
 import { TONE } from '../data/load'
-import { Jelly, Seal } from './Seal.jsx'
+import { Medusa, Seal } from './Seal.jsx'
 
 function GearIcon() {
   return (
@@ -12,7 +12,7 @@ function GearIcon() {
 }
 
 const TABS = [
-  { to: '/', label: 'Inicio', icon: <Jelly className="size-6" eyes="var(--ink)" />, tone: 'ink', end: true },
+  { to: '/', label: 'Inicio', icon: <Medusa className="size-6" />, tone: 'ink', end: true },
   { to: '/s/vocabulario', label: 'Vocabulario', glyph: 'Aa', tone: 'ocean' },
   { to: '/s/verbos', label: 'Verbos', glyph: 'Vb', tone: 'coral' },
   { to: '/s/frases', label: 'Frases', glyph: 'Fr', tone: 'jelly' },
@@ -27,7 +27,7 @@ export default function TabBar() {
       className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-bg/85 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl lg:inset-y-0 lg:right-auto lg:w-24 lg:border-t-0 lg:border-r lg:pt-8 lg:pb-0"
     >
       <div className="mb-10 hidden justify-center lg:flex">
-        <Seal className="size-11" />
+        <Seal className="size-14" />
       </div>
       <ul className="mx-auto flex max-w-xl justify-around px-1 lg:max-w-none lg:flex-col lg:items-center lg:gap-3 lg:px-0">
         {TABS.map((t) => (
