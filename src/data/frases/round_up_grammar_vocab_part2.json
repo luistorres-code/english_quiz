@@ -1,0 +1,179 @@
+{
+  "id": "round_up_grammar_vocab_part2",
+  "titulo": "Grammar & Vocabulary Round-Up - Part 2",
+  "descripcion": "Segundo ejercicio comprehensivo con enfoque en situaciones reales. Cubre cooking vocabulary, reported speech, wish sentences y estructuras condicionales en contextos prácticos.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Complete the cooking instructions with the correct vocabulary:",
+      "frase": "To make a perfect omelet, first [beat|whisk] three eggs in a bowl. Heat some oil in a [frying pan|pan] and [pour] the egg mixture into it. When it's almost ready, [fold] it in half and serve immediately.",
+      "pistas": [
+        "cooking verb",
+        "cooking utensil",
+        "cooking action",
+        "cooking technique"
+      ],
+      "explicacion": "This exercise practices cooking vocabulary essential for following recipes.",
+      "pista": "Think about the specific verbs and tools used in cooking."
+    },
+    {
+      "id": "2",
+      "formato": "ordenar",
+      "enunciado": "Arrange these words to form a correct reported speech sentence:",
+      "palabras": [
+        "asked",
+        "where",
+        "the",
+        "he",
+        "concert",
+        "was"
+      ],
+      "respuesta": [
+        "he asked where the concert was"
+      ],
+      "explicacion": "In reported questions, the word order is: subject + reporting verb + question word + subject + verb (no inversion)."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "The [traditions|customs] of different cultures often involve special foods and ceremonies.",
+      "errores": [
+        "invitations",
+        "ingredients"
+      ],
+      "explicacion": "'Traditions' are customs passed down through generations in cultures.",
+      "pista": "Think about cultural practices that are passed down through generations."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Transform this dialogue into reported speech:",
+      "frase": "Teacher: 'Study hard for the exam next week.' → The teacher [told us to study] hard for the exam the following week.",
+      "pistas": [
+        "reported imperative"
+      ],
+      "pista": "Positive imperatives become 'told + person + to + verb' in reported speech."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Complete this wish sentence about a current situation:",
+      "frase": "It's raining and I don't have an umbrella. I wish it [weren't raining|wasn't raining] right now.",
+      "pistas": [
+        "wish + past continuous"
+      ],
+      "pista": "For current situations you want to change, use 'wish + past tense'."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Complete the conditional sentence:",
+      "frase": "I'm not brave enough to bungee jump. If I [were] braver, I [would try] it.",
+      "pistas": [
+        "subjunctive 'be'",
+        "conditional"
+      ],
+      "pista": "Use 'were' (not 'was') in the if-clause of second conditional with 'I'."
+    },
+    {
+      "id": "7",
+      "formato": "responder",
+      "pregunta": "What cooking utensil do you use to mix ingredients thoroughly and incorporate air?",
+      "respuesta": [
+        "whisk",
+        "a whisk",
+        "mixer",
+        "beater"
+      ],
+      "explicacion": "A whisk is specifically designed to mix ingredients and incorporate air, especially useful for eggs and cream."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "The detective managed to [capture|catch|arrest] the criminal who had been hiding in the forest.",
+      "errores": [
+        "escape",
+        "release",
+        "approach"
+      ],
+      "explicacion": "'Capture' means to catch and hold someone, especially a criminal.",
+      "pista": "What does a detective do when they find a criminal they've been chasing?"
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Transform to reported speech:",
+      "frase": "'Have you finished your homework?' the teacher asked. → The teacher asked [if we had finished|whether we had finished] our homework.",
+      "pistas": [
+        "reported yes/no question"
+      ],
+      "pista": "Yes/no questions in reported speech use 'if' or 'whether' and change the tense back."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Complete with the correct phrasal verb (increase the volume):",
+      "frase": "Can you [turn up] the music? I can't hear it.",
+      "pista": "Subir el volumen.",
+      "explicacion": "'Turn up' = increase volume/intensity."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Complete with the correct phrasal verb (provide accommodation):",
+      "frase": "When I missed the last train, my friend [put] me [up] for the night.",
+      "pistas": [
+        "past simple",
+        "particle"
+      ],
+      "pista": "Alojar a alguien.",
+      "explicacion": "'Put someone up' = provide accommodation."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Complete with the correct phrasal verb (stop trying):",
+      "frase": "Don't [give up]! You're almost there.",
+      "pista": "Rendirse.",
+      "explicacion": "'Give up' = stop trying/quit."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Complete with the correct phrasal verb (search for information):",
+      "frase": "If you don't know a word, [look] it [up] in the dictionary.",
+      "pistas": [
+        "verb",
+        "particle"
+      ],
+      "pista": "Buscar información.",
+      "explicacion": "'Look something up' = search for information."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Complete the first conditional:",
+      "frase": "If you [follow] the recipe carefully, the cake [will be] perfect.",
+      "pistas": [
+        "follow",
+        "be"
+      ],
+      "pista": "Real possibility: if + present, will + verb.",
+      "explicacion": "First conditional: if + present simple, will + base form."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Transform to reported speech:",
+      "frase": "'I am going to the market.' → She said she [was going] to the market.",
+      "pista": "am/is/are going → was/were going",
+      "explicacion": "'Was going' here represents 'going to' future from the past, not past continuous. It's the reported form of 'I am going to the market.'"
+    }
+  ],
+  "orden": 26
+}

@@ -1,0 +1,75 @@
+{
+  "id": "reading_a2_walking_benefits",
+  "titulo": null,
+  "enunciado": "Read the following text about walking and answer the questions:",
+  "texto": [
+    "Walking is one of the easiest and most popular forms of exercise. You don't need special equipment or expensive gym memberships. You can walk anywhere - in your neighborhood, at the park, or even inside a shopping mall.",
+    "Regular walking has many health benefits. It helps strengthen your heart and lungs. Walking for 30 minutes a day can help you lose weight and feel more energetic. It also reduces stress and improves your mood.",
+    "Walking is also good for your bones and muscles. As you get older, walking helps prevent bone loss and keeps your muscles strong. Many doctors recommend walking to their patients because it's a safe exercise for people of all ages.",
+    "The best thing about walking is that you can do it with friends or family. It's a great way to spend time together while staying healthy. You can talk and enjoy nature at the same time."
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "According to the text, what makes walking so popular?",
+      "formato": "elegir",
+      "opciones": [
+        "It's expensive but effective",
+        "It's easy and doesn't require special equipment",
+        "It can only be done at the gym",
+        "It requires a lot of training"
+      ],
+      "respuesta": "It's easy and doesn't require special equipment"
+    },
+    {
+      "id": "2",
+      "pregunta": "How many minutes of walking per day does the text recommend?",
+      "formato": "responder",
+      "respuesta": [
+        "30 minutes",
+        "thirty minutes",
+        "30 mins",
+        "thirty mins"
+      ]
+    },
+    {
+      "id": "3",
+      "pregunta": "Walking is only recommended for young people.",
+      "formato": "verdadero",
+      "respuesta": false,
+      "explicacion": "The text states that walking is a safe exercise for people of all ages, not just young people."
+    },
+    {
+      "id": "4",
+      "pregunta": "What are two benefits of walking mentioned in the text?",
+      "formato": "elegir",
+      "opciones": [
+        "It strengthens heart and lungs, and reduces stress",
+        "It's expensive and requires equipment",
+        "It can only be done alone",
+        "It's only good for losing weight"
+      ],
+      "respuesta": "It strengthens heart and lungs, and reduces stress"
+    },
+    {
+      "id": "5",
+      "pregunta": "Why do doctors recommend walking to their patients?",
+      "formato": "responder",
+      "respuesta": [
+        "Because it's a safe exercise for people of all ages",
+        "it's safe for all ages",
+        "it's safe exercise",
+        "safe for everyone"
+      ]
+    },
+    {
+      "id": "6",
+      "pregunta": "Walking can help prevent bone loss as you get older.",
+      "formato": "verdadero",
+      "respuesta": true,
+      "explicacion": "The text specifically mentions that walking helps prevent bone loss and keeps muscles strong as you age."
+    }
+  ],
+  "nivel": "A2",
+  "fuente": "Reading Comprehension A2: The Benefits of Walking"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "relative_pronouns_mixed",
+  "titulo": "Quiz: Pronombres Relativos con Ejercicios Mixtos",
+  "descripcion": "Practica los pronombres relativos con diferentes tipos de ejercicios interactivos.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Selecciona el pronombre relativo correcto:",
+      "frase": "The person [who|that] called you is my sister.",
+      "errores": [
+        "which",
+        "where"
+      ],
+      "explicacion": "'Who' es correcto para referirse a personas.",
+      "pista": "Recuerda: 'who' para personas, 'which' para cosas, 'where' para lugares."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa la oración con el pronombre relativo correcto:",
+      "frase": "The book [which|that] I bought yesterday is very interesting.",
+      "pistas": [
+        "pronombre"
+      ],
+      "pista": "¿Se refiere a una persona, cosa o lugar?"
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa con el pronombre relativo apropiado:",
+      "frase": "The restaurant [where] we had dinner last night was excellent.",
+      "pistas": [
+        "lugar"
+      ],
+      "pista": "Esta oración habla de un lugar específico."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa con el pronombre relativo de posesión:",
+      "frase": "The student [whose] homework was excellent got an A.",
+      "errores": [
+        "who",
+        "which"
+      ],
+      "explicacion": "'Whose' indica posesión y está correctamente usado aquí.",
+      "pista": "'Whose' indica posesión y va seguido directamente de un sustantivo."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Completa con el pronombre relativo correcto:",
+      "frase": "The woman [who|that] lives next door has a dog [which|that] barks all night. They live in the house [where] I was born.",
+      "pistas": [
+        "persona",
+        "animal",
+        "lugar"
+      ],
+      "pista": "Piensa en qué tipo de sustantivo acompaña cada pronombre.",
+      "explicacion": "'Who' para personas, 'which' para cosas o animales, 'where' para lugares. 'That' puede sustituir a 'who' y 'which'."
+    }
+  ],
+  "orden": 34
+}

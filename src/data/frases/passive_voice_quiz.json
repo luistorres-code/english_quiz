@@ -1,0 +1,124 @@
+{
+  "id": "passive_voice_quiz",
+  "titulo": "Quiz: La Voz Pasiva (Presente y Pasado)",
+  "descripcion": "Esta prueba se enfoca en tu habilidad para identificar y construir oraciones en voz pasiva.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "This song [is played] on the radio every day.",
+      "errores": [
+        "was played",
+        "plays",
+        "is playing"
+      ],
+      "explicacion": "El verbo 'to be' en presente ('is') y el participio pasado ('played') forman la voz pasiva en presente simple, que concuerda con el contexto.",
+      "pista": "Considera si la acción es un evento único en el pasado o una acción repetida o general.",
+      "pistas": [
+        "play"
+      ]
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa en voz pasiva con 'see'",
+      "frase": "The film [was seen] by millions of people last year.",
+      "errores": [
+        "is seen",
+        "seen",
+        "was seeing"
+      ],
+      "explicacion": "La frase 'last night' indica pasado simple, por lo que la forma correcta de voz pasiva es con el verbo 'to be' en pasado ('was') y el participio ('seen').",
+      "pista": "Presta atención al adverbio de tiempo para elegir el tiempo verbal correcto del verbo 'to be'."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "The house [was damaged] by the storm last night.",
+      "errores": [
+        "is damaged",
+        "damaged",
+        "is damaging"
+      ],
+      "explicacion": "La oración describe un evento pasado ('last night'). La voz pasiva en pasado simple se forma con 'was' y el participio 'damaged'.",
+      "pista": "Presta atención a las palabras que te dan una pista sobre cuándo ocurrió la acción.",
+      "pistas": [
+        "damage"
+      ]
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Pasa a voz pasiva: 'Someone stole the car last week.'",
+      "frase": "[The car was stolen] last week.",
+      "errores": [
+        "The car stolen",
+        "The car stole",
+        "Someone stolen the car"
+      ],
+      "explicacion": "La estructura 'was stolen' (verbo 'to be' en pasado + participio pasado) es la correcta para la voz pasiva en pasado simple.",
+      "pista": "Asegúrate de que la forma verbal concuerde con el objeto que recibe la acción."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Transforma la oración: 'Someone broke the window.'",
+      "frase": "The window [was broken].",
+      "errores": [
+        "broke",
+        "is broken",
+        "was broke"
+      ],
+      "explicacion": "Esta es la forma correcta de la voz pasiva en pasado simple. El agente ('someone') puede omitirse cuando es desconocido o irrelevante.",
+      "pista": "Recuerda que no siempre es necesario mencionar al agente ('by someone') en la voz pasiva."
+    },
+    {
+      "id": "6",
+      "formato": "corregir",
+      "enunciado": "Corrige la oración en voz pasiva",
+      "incorrecta": "The answers were publish on Facebook.",
+      "respuesta": [
+        "The answers were published on Facebook"
+      ],
+      "pista": "Voz pasiva: 'to be' + participio pasado.",
+      "explicacion": "Después de 'were' hace falta el participio pasado: 'published', no 'publish'."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Pasa a voz pasiva: 'The new mayor built a school last month.'",
+      "frase": "A school [was built] by the new mayor last month.",
+      "pista": "El objeto de la oración activa pasa a ser el sujeto.",
+      "explicacion": "Pasado simple en pasiva: was/were + participio. Se mantiene 'last month'."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Pasa a voz pasiva: 'Gonda broke all the cashews yesterday.'",
+      "frase": "All the cashews [were broken] by Gonda yesterday.",
+      "pista": "'Cashews' es plural.",
+      "explicacion": "'Gonda broke…' está en voz activa. En pasiva: were (plural) + broken."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Pasa a voz pasiva: 'They are building a new hospital.'",
+      "frase": "A new hospital [is being built].",
+      "pista": "Presente continuo en pasiva: is/are + being + participio.",
+      "explicacion": "Presente continuo pasivo: 'is being built'."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Pasa a voz pasiva: 'The mechanic fixes my car.'",
+      "frase": "My car [is fixed] by the mechanic.",
+      "pista": "Mantén el mismo tiempo verbal (presente simple).",
+      "explicacion": "Presente simple pasivo: is/are + participio."
+    }
+  ],
+  "orden": 32
+}

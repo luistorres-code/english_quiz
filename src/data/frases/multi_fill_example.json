@@ -1,0 +1,40 @@
+{
+  "id": "multi_fill_example",
+  "titulo": "Multi Fill in the Blanks Example - Personal Introduction",
+  "descripcion": "Complete the text about Luis with the correct words. Each blank counts as an individual answer.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Complete the text about Luis with the correct words:",
+      "frase": "I [am|'m] Luis. I am 30 years old. I [have|'ve got|have got] a cat, called Mishardo. I am [working|employed] from 9AM to 4PM. Every morning, I [wake up|get up|awake] at 7:00 AM and [prepare|make|get ready] breakfast for myself and my cat.",
+      "pistas": [
+        "verb to be",
+        "verb to have",
+        "work present continuous",
+        "phrasal verb",
+        "prepare verb"
+      ],
+      "explicacion": "Each blank tests different grammar points: verb to be (am), verb to have (have), present continuous (working), phrasal verbs (wake up), and action verbs (prepare).",
+      "pista": "Think about the context of each sentence: personal information, possession, current activity, daily routine."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete this story about a typical day:",
+      "frase": "Yesterday, I [went|traveled] to the store. I [bought|purchased] some groceries and [met|encountered|saw] my friend there. We [talked|chatted|spoke] for a few minutes before I [returned|went back|came back] home.",
+      "pistas": [
+        "past tense",
+        "past tense",
+        "past tense",
+        "past tense",
+        "past tense"
+      ],
+      "explicacion": "This exercise practices past tense verbs in context: went (irregular), bought (irregular), met (irregular), talked (regular), and returned (regular).",
+      "pista": "All verbs should be in the past tense since the story happened 'yesterday'."
+    }
+  ],
+  "orden": 28
+}

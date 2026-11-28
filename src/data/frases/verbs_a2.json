@@ -1,0 +1,179 @@
+{
+  "id": "verbs_a2",
+  "titulo": "Verbos A2 - Tiempos Básicos",
+  "descripcion": "Domina los verbos más importantes del nivel A2. Practica presente simple, pasado simple y presente continuo con verbos de uso cotidiano.",
+  "nivel": "A2",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado de 'go'",
+      "frase": "Yesterday I [went] to the cinema.",
+      "errores": [
+        "go",
+        "goed"
+      ],
+      "explicacion": "'Go' es un verbo irregular. Su forma en pasado es 'went', no 'goed'.",
+      "pista": "'Go' es un verbo irregular. Su pasado es 'went'."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa con el presente continuo",
+      "frase": "She [is watching] TV right now.",
+      "pistas": [
+        "present continuous"
+      ],
+      "explicacion": "Present continuous: am/is/are + verb + ing. Con 'she' usamos 'is'."
+    },
+    {
+      "id": "3",
+      "formato": "responder",
+      "pregunta": "Escribe el pasado del verbo 'eat':",
+      "respuesta": [
+        "ate"
+      ],
+      "explicacion": "El pasado de 'eat' es 'ate'. Es un verbo irregular."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa con la forma correcta de 'have'",
+      "frase": "They [have] breakfast at 8 AM every day.",
+      "pistas": [
+        "present simple"
+      ],
+      "explicacion": "Con 'they' usamos 'have' en presente simple."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Completa con 'speak' en presente simple",
+      "frase": "He [speaks] English and Spanish.",
+      "errores": [
+        "speak",
+        "speaking"
+      ],
+      "explicacion": "En presente simple, con tercera persona singular (he/she/it) añadimos 's' al verbo: speak → speaks.",
+      "pista": "Con 'he', 'she', 'it' añadimos 's' o 'es' al verbo en presente simple."
+    },
+    {
+      "id": "6",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una pregunta en pasado: 'did / you / yesterday / What / do / ?'",
+      "palabras": [
+        "What",
+        "did",
+        "you",
+        "do",
+        "yesterday",
+        "?"
+      ],
+      "respuesta": [
+        "What did you do yesterday ?"
+      ],
+      "explicacion": "La estructura de pregunta en pasado simple es: What + did + pronoun + verb + complement?"
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa con el verbo 'be' en pasado",
+      "frase": "Last week I [was] very busy.",
+      "pistas": [
+        "past simple"
+      ],
+      "explicacion": "Con 'I' usamos 'was' como pasado del verbo 'be'."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Completa en negativo (presente simple)",
+      "frase": "I [don't] like tomatoes.",
+      "errores": [
+        "not",
+        "doesn't"
+      ],
+      "explicacion": "Para negar en presente simple usamos 'don't' (do not) con I/you/we/they y 'doesn't' (does not) con he/she/it.",
+      "pista": "Con 'I', 'you', 'we', 'they' usamos 'don't' para negar."
+    },
+    {
+      "id": "9",
+      "formato": "responder",
+      "pregunta": "¿Cuál es el pasado de 'think'?",
+      "respuesta": [
+        "thought"
+      ],
+      "explicacion": "'Think' es irregular. Su pasado es 'thought'."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa con presente continuo",
+      "frase": "We [are playing] football in the park.",
+      "pistas": [
+        "present continuous"
+      ],
+      "explicacion": "Present continuous con 'we': are + verb + ing"
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Completa la pregunta en presente continuo",
+      "frase": "What [are you] doing?",
+      "errores": [
+        "you are",
+        "do you"
+      ],
+      "explicacion": "Para preguntas en presente continuo: Question word + am/is/are + subject + verb+ing. El auxiliar va antes del sujeto.",
+      "pista": "En presente continuo: What + am/is/are + pronoun + verb + ing?"
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado de 'buy'",
+      "frase": "Yesterday I [bought] a new phone.",
+      "errores": [
+        "buyed",
+        "buied"
+      ],
+      "explicacion": "'Buy' es un verbo irregular. Su pasado es 'bought'. Los verbos irregulares no siguen la regla de añadir '-ed'.",
+      "pista": "'Buy' es irregular."
+    },
+    {
+      "id": "13",
+      "formato": "corregir",
+      "enunciado": "Corrige el error de ortografía",
+      "incorrecta": "He is runing in the park.",
+      "respuesta": [
+        "He is running in the park."
+      ],
+      "explicacion": "El presente continuo de 'run' es 'running' (se dobla la 'n')."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado (verbos irregulares)",
+      "frase": "Last weekend my cousins [came] to visit. I [gave] them a tour of the city, we [took] lots of photos and we [saw] a film.",
+      "pistas": [
+        "come",
+        "give",
+        "take",
+        "see"
+      ],
+      "explicacion": "Los verbos irregulares cambian completamente en el pasado: come→came, give→gave, take→took, see→saw."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado (verbos regulares)",
+      "frase": "Yesterday we [walked] to school and [played] football.",
+      "pistas": [
+        "walk",
+        "play"
+      ],
+      "explicacion": "Los verbos regulares forman el pasado añadiendo '-ed': walk → walked, play → played."
+    }
+  ],
+  "orden": 7
+}

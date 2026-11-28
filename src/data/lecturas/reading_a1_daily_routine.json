@@ -1,0 +1,78 @@
+{
+  "id": "reading_a1_daily_routine",
+  "titulo": null,
+  "enunciado": "Read the following text about Sarah's daily routine and answer the questions:",
+  "texto": [
+    "My name is Sarah and I am 25 years old. I live in a small apartment in London with my cat, Whiskers.",
+    "Every morning, I wake up at 7:00 AM. I brush my teeth and take a shower. Then I eat breakfast. I usually have toast and coffee.",
+    "At 8:30 AM, I go to work by bus. I work in an office. I like my job because my colleagues are very friendly.",
+    "I have lunch at 12:30 PM. After work, I go home at 5:00 PM. In the evening, I watch TV or read a book. I go to bed at 10:00 PM."
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "How old is Sarah?",
+      "formato": "elegir",
+      "opciones": [
+        "23 years old",
+        "25 years old",
+        "27 years old",
+        "30 years old"
+      ],
+      "respuesta": "25 years old"
+    },
+    {
+      "id": "2",
+      "pregunta": "What does Sarah have for breakfast?",
+      "formato": "elegir",
+      "opciones": [
+        "Cereal and milk",
+        "Toast and coffee",
+        "Eggs and juice",
+        "Fruit and tea"
+      ],
+      "respuesta": "Toast and coffee"
+    },
+    {
+      "id": "3",
+      "pregunta": "What time does Sarah wake up?",
+      "formato": "responder",
+      "respuesta": [
+        "7:00 AM",
+        "7 AM",
+        "seven o'clock",
+        "7:00",
+        "seven",
+        "7 in the morning",
+        "7 o'clock",
+        "7",
+        "seven in the morning",
+        "at 7 o'clock",
+        "at 7 in the morning",
+        "at 7:00",
+        "at 7 AM"
+      ]
+    },
+    {
+      "id": "4",
+      "pregunta": "Sarah goes to work by car.",
+      "formato": "verdadero",
+      "respuesta": false,
+      "explicacion": "Sarah goes to work by bus, not by car."
+    },
+    {
+      "id": "5",
+      "pregunta": "What is the name of Sarah's cat?",
+      "formato": "elegir",
+      "opciones": [
+        "Fluffy",
+        "Whiskers",
+        "Mittens",
+        "Shadow"
+      ],
+      "respuesta": "Whiskers"
+    }
+  ],
+  "nivel": "A1",
+  "fuente": "Reading Comprehension A1: Sarah's Daily Routine"
+}

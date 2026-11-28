@@ -1,0 +1,1044 @@
+[
+  {
+    "en": "put",
+    "pasado": "put",
+    "participio": "put",
+    "es": [
+      "poner",
+      "colocar",
+      "meter"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "I put the keys on the table."
+  },
+  {
+    "en": "let",
+    "pasado": "let",
+    "participio": "let",
+    "es": [
+      "dejar",
+      "permitir"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "My mom let me stay up late."
+  },
+  {
+    "en": "set",
+    "pasado": "set",
+    "participio": "set",
+    "es": [
+      "poner",
+      "establecer",
+      "fijar"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "She set the alarm for six o'clock."
+  },
+  {
+    "en": "read",
+    "pasado": "read",
+    "participio": "read",
+    "es": [
+      "leer"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "I read that book last summer."
+  },
+  {
+    "en": "cut",
+    "pasado": "cut",
+    "participio": "cut",
+    "es": [
+      "cortar"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "He cut his finger with a knife."
+  },
+  {
+    "en": "hit",
+    "pasado": "hit",
+    "participio": "hit",
+    "es": [
+      "golpear",
+      "pegar",
+      "chocar"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "The car hit a tree."
+  },
+  {
+    "en": "cost",
+    "pasado": "cost",
+    "participio": "cost",
+    "es": [
+      "costar"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "The tickets cost fifty dollars."
+  },
+  {
+    "en": "hurt",
+    "pasado": "hurt",
+    "participio": "hurt",
+    "es": [
+      "lastimar",
+      "doler",
+      "herir"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "I hurt my back yesterday."
+  },
+  {
+    "en": "shut",
+    "pasado": "shut",
+    "participio": "shut",
+    "es": [
+      "cerrar"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "She shut the door quietly."
+  },
+  {
+    "en": "spread",
+    "pasado": "spread",
+    "participio": "spread",
+    "es": [
+      "extender",
+      "untar",
+      "propagarse"
+    ],
+    "categoria": "Tres formas iguales",
+    "ejemplo": "The news spread quickly."
+  },
+  {
+    "en": "have",
+    "pasado": "had",
+    "participio": "had",
+    "es": [
+      "tener",
+      "haber",
+      "tomar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "We had a great time at the party."
+  },
+  {
+    "en": "say",
+    "pasado": "said",
+    "participio": "said",
+    "es": [
+      "decir"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "She said she was tired."
+  },
+  {
+    "en": "make",
+    "pasado": "made",
+    "participio": "made",
+    "es": [
+      "hacer",
+      "fabricar",
+      "preparar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I made a cake for her birthday."
+  },
+  {
+    "en": "think",
+    "pasado": "thought",
+    "participio": "thought",
+    "es": [
+      "pensar",
+      "creer"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I thought you were at work."
+  },
+  {
+    "en": "find",
+    "pasado": "found",
+    "participio": "found",
+    "es": [
+      "encontrar",
+      "hallar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I found my wallet under the bed."
+  },
+  {
+    "en": "tell",
+    "pasado": "told",
+    "participio": "told",
+    "es": [
+      "decir",
+      "contar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "He told me a funny story."
+  },
+  {
+    "en": "feel",
+    "pasado": "felt",
+    "participio": "felt",
+    "es": [
+      "sentir",
+      "sentirse"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I felt sick after lunch."
+  },
+  {
+    "en": "leave",
+    "pasado": "left",
+    "participio": "left",
+    "es": [
+      "salir",
+      "irse",
+      "dejar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "The train left at nine."
+  },
+  {
+    "en": "keep",
+    "pasado": "kept",
+    "participio": "kept",
+    "es": [
+      "guardar",
+      "mantener",
+      "quedarse con"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "She kept all his letters."
+  },
+  {
+    "en": "bring",
+    "pasado": "brought",
+    "participio": "brought",
+    "es": [
+      "traer",
+      "llevar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "She brought cookies to the office."
+  },
+  {
+    "en": "hear",
+    "pasado": "heard",
+    "participio": "heard",
+    "es": [
+      "oír",
+      "escuchar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I heard a strange noise last night."
+  },
+  {
+    "en": "mean",
+    "pasado": "meant",
+    "participio": "meant",
+    "es": [
+      "significar",
+      "querer decir"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I meant to call you yesterday."
+  },
+  {
+    "en": "meet",
+    "pasado": "met",
+    "participio": "met",
+    "es": [
+      "conocer",
+      "encontrarse con",
+      "reunirse"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "We met at a party in 2019."
+  },
+  {
+    "en": "hold",
+    "pasado": "held",
+    "participio": "held",
+    "es": [
+      "sostener",
+      "agarrar",
+      "celebrar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "She held the baby in her arms."
+  },
+  {
+    "en": "pay",
+    "pasado": "paid",
+    "participio": "paid",
+    "es": [
+      "pagar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I paid the bill online."
+  },
+  {
+    "en": "stand",
+    "pasado": "stood",
+    "participio": "stood",
+    "es": [
+      "pararse",
+      "estar de pie",
+      "soportar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "We stood in line for an hour."
+  },
+  {
+    "en": "lose",
+    "pasado": "lost",
+    "participio": "lost",
+    "es": [
+      "perder"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I lost my phone at the mall."
+  },
+  {
+    "en": "learn",
+    "pasado": "learned/learnt",
+    "participio": "learned/learnt",
+    "es": [
+      "aprender",
+      "enterarse"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I have learned a lot this year."
+  },
+  {
+    "en": "understand",
+    "pasado": "understood",
+    "participio": "understood",
+    "es": [
+      "entender",
+      "comprender"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "She understood the joke immediately."
+  },
+  {
+    "en": "send",
+    "pasado": "sent",
+    "participio": "sent",
+    "es": [
+      "enviar",
+      "mandar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I sent you an email this morning."
+  },
+  {
+    "en": "build",
+    "pasado": "built",
+    "participio": "built",
+    "es": [
+      "construir"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "They built a new school near my house."
+  },
+  {
+    "en": "spend",
+    "pasado": "spent",
+    "participio": "spent",
+    "es": [
+      "gastar",
+      "pasar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "We spent the weekend at the beach."
+  },
+  {
+    "en": "buy",
+    "pasado": "bought",
+    "participio": "bought",
+    "es": [
+      "comprar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I bought new shoes yesterday."
+  },
+  {
+    "en": "sit",
+    "pasado": "sat",
+    "participio": "sat",
+    "es": [
+      "sentarse",
+      "estar sentado"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "She sat next to me in class."
+  },
+  {
+    "en": "sell",
+    "pasado": "sold",
+    "participio": "sold",
+    "es": [
+      "vender"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "He sold his car last month."
+  },
+  {
+    "en": "win",
+    "pasado": "won",
+    "participio": "won",
+    "es": [
+      "ganar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "Mexico won the game last night."
+  },
+  {
+    "en": "teach",
+    "pasado": "taught",
+    "participio": "taught",
+    "es": [
+      "enseñar",
+      "dar clases"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "My dad taught me how to drive."
+  },
+  {
+    "en": "catch",
+    "pasado": "caught",
+    "participio": "caught",
+    "es": [
+      "atrapar",
+      "agarrar",
+      "tomar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I caught the last bus home."
+  },
+  {
+    "en": "sleep",
+    "pasado": "slept",
+    "participio": "slept",
+    "es": [
+      "dormir"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I slept for ten hours."
+  },
+  {
+    "en": "deal",
+    "pasado": "dealt",
+    "participio": "dealt",
+    "es": [
+      "tratar",
+      "lidiar",
+      "repartir"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "She dealt with the problem quickly."
+  },
+  {
+    "en": "fight",
+    "pasado": "fought",
+    "participio": "fought",
+    "es": [
+      "pelear",
+      "luchar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "The two brothers fought over the toy."
+  },
+  {
+    "en": "shoot",
+    "pasado": "shot",
+    "participio": "shot",
+    "es": [
+      "disparar",
+      "filmar",
+      "grabar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "They shot the movie in Mexico City."
+  },
+  {
+    "en": "hang",
+    "pasado": "hung",
+    "participio": "hung",
+    "es": [
+      "colgar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I hung my coat behind the door."
+  },
+  {
+    "en": "feed",
+    "pasado": "fed",
+    "participio": "fed",
+    "es": [
+      "alimentar",
+      "dar de comer"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I fed the cat this morning."
+  },
+  {
+    "en": "dream",
+    "pasado": "dreamed/dreamt",
+    "participio": "dreamed/dreamt",
+    "es": [
+      "soñar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I dreamed about you last night."
+  },
+  {
+    "en": "light",
+    "pasado": "lit",
+    "participio": "lit",
+    "es": [
+      "prender",
+      "encender",
+      "iluminar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "He lit a candle."
+  },
+  {
+    "en": "burn",
+    "pasado": "burned/burnt",
+    "participio": "burned/burnt",
+    "es": [
+      "quemar",
+      "quemarse",
+      "arder"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I burned the toast again."
+  },
+  {
+    "en": "lend",
+    "pasado": "lent",
+    "participio": "lent",
+    "es": [
+      "prestar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "She lent me her bike."
+  },
+  {
+    "en": "smell",
+    "pasado": "smelled/smelt",
+    "participio": "smelled/smelt",
+    "es": [
+      "oler"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "The kitchen smelled of fresh bread."
+  },
+  {
+    "en": "spell",
+    "pasado": "spelled/spelt",
+    "participio": "spelled/spelt",
+    "es": [
+      "deletrear",
+      "escribir"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "You spelled my name wrong."
+  },
+  {
+    "en": "spill",
+    "pasado": "spilled/spilt",
+    "participio": "spilled/spilt",
+    "es": [
+      "derramar",
+      "tirar"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "I spilled coffee on my shirt."
+  },
+  {
+    "en": "sting",
+    "pasado": "stung",
+    "participio": "stung",
+    "es": [
+      "picar",
+      "arder"
+    ],
+    "categoria": "Pasado y participio iguales",
+    "ejemplo": "A bee stung me on the arm."
+  },
+  {
+    "en": "come",
+    "pasado": "came",
+    "participio": "come",
+    "es": [
+      "venir",
+      "llegar"
+    ],
+    "categoria": "Base y participio iguales",
+    "ejemplo": "She came home late last night."
+  },
+  {
+    "en": "become",
+    "pasado": "became",
+    "participio": "become",
+    "es": [
+      "convertirse en",
+      "volverse",
+      "hacerse"
+    ],
+    "categoria": "Base y participio iguales",
+    "ejemplo": "He became a doctor in 2020."
+  },
+  {
+    "en": "run",
+    "pasado": "ran",
+    "participio": "run",
+    "es": [
+      "correr",
+      "dirigir",
+      "funcionar"
+    ],
+    "categoria": "Base y participio iguales",
+    "ejemplo": "I ran five kilometers this morning."
+  },
+  {
+    "en": "be",
+    "pasado": "was/were",
+    "participio": "been",
+    "es": [
+      "ser",
+      "estar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I was very tired yesterday."
+  },
+  {
+    "en": "do",
+    "pasado": "did",
+    "participio": "done",
+    "es": [
+      "hacer"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I did my homework after dinner."
+  },
+  {
+    "en": "go",
+    "pasado": "went",
+    "participio": "gone",
+    "es": [
+      "ir",
+      "irse"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "We went to the movies on Friday."
+  },
+  {
+    "en": "get",
+    "pasado": "got",
+    "participio": "gotten/got",
+    "es": [
+      "conseguir",
+      "obtener",
+      "llegar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I got a new job last week."
+  },
+  {
+    "en": "see",
+    "pasado": "saw",
+    "participio": "seen",
+    "es": [
+      "ver"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I saw a great movie yesterday."
+  },
+  {
+    "en": "know",
+    "pasado": "knew",
+    "participio": "known",
+    "es": [
+      "saber",
+      "conocer"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I have known her since high school."
+  },
+  {
+    "en": "take",
+    "pasado": "took",
+    "participio": "taken",
+    "es": [
+      "tomar",
+      "llevar",
+      "tardar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I took a lot of photos on vacation."
+  },
+  {
+    "en": "give",
+    "pasado": "gave",
+    "participio": "given",
+    "es": [
+      "dar",
+      "regalar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "She gave me a nice present."
+  },
+  {
+    "en": "write",
+    "pasado": "wrote",
+    "participio": "written",
+    "es": [
+      "escribir"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "He wrote a letter to his grandmother."
+  },
+  {
+    "en": "show",
+    "pasado": "showed",
+    "participio": "shown",
+    "es": [
+      "mostrar",
+      "enseñar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "She showed me her new apartment."
+  },
+  {
+    "en": "begin",
+    "pasado": "began",
+    "participio": "begun",
+    "es": [
+      "empezar",
+      "comenzar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "The meeting began at ten."
+  },
+  {
+    "en": "speak",
+    "pasado": "spoke",
+    "participio": "spoken",
+    "es": [
+      "hablar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I have never spoken to him."
+  },
+  {
+    "en": "eat",
+    "pasado": "ate",
+    "participio": "eaten",
+    "es": [
+      "comer"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "We ate tacos for dinner."
+  },
+  {
+    "en": "drink",
+    "pasado": "drank",
+    "participio": "drunk",
+    "es": [
+      "tomar",
+      "beber"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I drank too much coffee today."
+  },
+  {
+    "en": "drive",
+    "pasado": "drove",
+    "participio": "driven",
+    "es": [
+      "manejar",
+      "conducir"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "She drove to Guadalajara last weekend."
+  },
+  {
+    "en": "forget",
+    "pasado": "forgot",
+    "participio": "forgotten",
+    "es": [
+      "olvidar",
+      "olvidarse de"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I forgot my password again."
+  },
+  {
+    "en": "break",
+    "pasado": "broke",
+    "participio": "broken",
+    "es": [
+      "romper",
+      "quebrar",
+      "descomponer"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "He broke his arm playing soccer."
+  },
+  {
+    "en": "choose",
+    "pasado": "chose",
+    "participio": "chosen",
+    "es": [
+      "elegir",
+      "escoger"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "She chose the red dress."
+  },
+  {
+    "en": "fall",
+    "pasado": "fell",
+    "participio": "fallen",
+    "es": [
+      "caer",
+      "caerse"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I fell off my bike."
+  },
+  {
+    "en": "grow",
+    "pasado": "grew",
+    "participio": "grown",
+    "es": [
+      "crecer",
+      "cultivar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "My little brother has grown a lot."
+  },
+  {
+    "en": "fly",
+    "pasado": "flew",
+    "participio": "flown",
+    "es": [
+      "volar",
+      "viajar en avión"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "We flew to Cancún in July."
+  },
+  {
+    "en": "wear",
+    "pasado": "wore",
+    "participio": "worn",
+    "es": [
+      "usar",
+      "llevar puesto",
+      "vestir"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "She wore a blue dress to the wedding."
+  },
+  {
+    "en": "throw",
+    "pasado": "threw",
+    "participio": "thrown",
+    "es": [
+      "lanzar",
+      "aventar",
+      "tirar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "He threw the ball to his dog."
+  },
+  {
+    "en": "draw",
+    "pasado": "drew",
+    "participio": "drawn",
+    "es": [
+      "dibujar",
+      "sacar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "My son drew a picture of our house."
+  },
+  {
+    "en": "wake",
+    "pasado": "woke",
+    "participio": "woken",
+    "es": [
+      "despertar",
+      "despertarse"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I woke up at six this morning."
+  },
+  {
+    "en": "ride",
+    "pasado": "rode",
+    "participio": "ridden",
+    "es": [
+      "andar en",
+      "montar",
+      "ir en"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I rode my bike to school."
+  },
+  {
+    "en": "sing",
+    "pasado": "sang",
+    "participio": "sung",
+    "es": [
+      "cantar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "She sang beautifully at the party."
+  },
+  {
+    "en": "swim",
+    "pasado": "swam",
+    "participio": "swum",
+    "es": [
+      "nadar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "We swam in the ocean every day."
+  },
+  {
+    "en": "steal",
+    "pasado": "stole",
+    "participio": "stolen",
+    "es": [
+      "robar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "Someone stole my wallet on the bus."
+  },
+  {
+    "en": "hide",
+    "pasado": "hid",
+    "participio": "hidden",
+    "es": [
+      "esconder",
+      "esconderse",
+      "ocultar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "The kids hid behind the sofa."
+  },
+  {
+    "en": "lie",
+    "pasado": "lay",
+    "participio": "lain",
+    "es": [
+      "acostarse",
+      "recostarse",
+      "yacer"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "The dog lay on the floor all afternoon."
+  },
+  {
+    "en": "beat",
+    "pasado": "beat",
+    "participio": "beaten",
+    "es": [
+      "vencer",
+      "ganarle a",
+      "golpear"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "Our team beat them three to one."
+  },
+  {
+    "en": "shake",
+    "pasado": "shook",
+    "participio": "shaken",
+    "es": [
+      "sacudir",
+      "agitar",
+      "temblar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "We shook hands after the meeting."
+  },
+  {
+    "en": "ring",
+    "pasado": "rang",
+    "participio": "rung",
+    "es": [
+      "sonar",
+      "tocar",
+      "llamar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "The phone rang in the middle of the night."
+  },
+  {
+    "en": "bite",
+    "pasado": "bit",
+    "participio": "bitten",
+    "es": [
+      "morder",
+      "picar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "A dog bit my neighbor yesterday."
+  },
+  {
+    "en": "blow",
+    "pasado": "blew",
+    "participio": "blown",
+    "es": [
+      "soplar",
+      "apagar"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "The wind blew all night."
+  },
+  {
+    "en": "freeze",
+    "pasado": "froze",
+    "participio": "frozen",
+    "es": [
+      "congelar",
+      "congelarse",
+      "helarse"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "The lake froze last winter."
+  },
+  {
+    "en": "sink",
+    "pasado": "sank",
+    "participio": "sunk",
+    "es": [
+      "hundirse",
+      "hundir"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "The Titanic sank in 1912."
+  },
+  {
+    "en": "withdraw",
+    "pasado": "withdrew",
+    "participio": "withdrawn",
+    "es": [
+      "retirar",
+      "sacar",
+      "retirarse"
+    ],
+    "categoria": "Tres formas distintas",
+    "ejemplo": "I withdrew some money from the ATM."
+  }
+]

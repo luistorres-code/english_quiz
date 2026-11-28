@@ -1,0 +1,356 @@
+{
+  "id": "reported_speech_complete_practice",
+  "titulo": "Reported Speech - Complete Practice",
+  "descripcion": "Ejercicio completo de estilo indirecto que cubre afirmaciones, preguntas, órdenes y peticiones. Practica todos los cambios de tiempos verbales, pronombres y expresiones de tiempo.",
+  "nivel": "Mixto",
+  "punto": "reported_speech",
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Sarah said: 'I am tired.' → How do we report this?",
+      "frase": "Sarah [said that she was|said she was] tired.",
+      "errores": [
+        "said that I was",
+        "said that she is",
+        "told that she was"
+      ],
+      "explicacion": "Correct! 'I' changes to 'she' and present 'am' changes to past 'was'.",
+      "pista": "Remember: 'I' → 'he/she' and present → past in reported speech."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Transform this direct speech to reported speech:",
+      "frase": "Tom: 'I will call you later.' → Tom said that he [would call] me later.",
+      "pistas": [
+        "will → would"
+      ],
+      "pista": "Remember: 'will' changes to 'would' in reported speech."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "How do we report: 'Do you like coffee?'",
+      "frase": "She [asked if I liked|asked whether I liked] coffee.",
+      "errores": [
+        "asked do you like",
+        "asked that I liked",
+        "said if I liked"
+      ],
+      "explicacion": "Perfect! Yes/No questions use 'if/whether' and statement order.",
+      "pista": "Yes/No questions in reported speech use 'if' or 'whether'."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Complete the reported question:",
+      "frase": "'Where do you live?' → He asked where I [lived].",
+      "pistas": [
+        "present → past"
+      ],
+      "pista": "Wh- questions keep the question word but use statement order and past tense."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Report this command: 'Close the door!'",
+      "frase": "He [told me to] close the door.",
+      "errores": [
+        "said me to",
+        "asked to",
+        "told that I"
+      ],
+      "explicacion": "Correct! Commands use 'told + object + infinitive'.",
+      "pista": "Commands use 'told + object + to + infinitive'."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "How do we report: 'Please help me.'",
+      "frase": "She [asked me to help her].",
+      "errores": [
+        "told me to help her",
+        "said me to help her",
+        "asked to help me"
+      ],
+      "explicacion": "Perfect! Polite requests use 'asked + object + infinitive'.",
+      "pista": "Polite requests use 'asked + object + to + infinitive'."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Transform this negative command:",
+      "frase": "'Don't smoke here!' → He told us [not to smoke] there.",
+      "pistas": [
+        "negative infinitive"
+      ],
+      "pista": "'Don't' becomes 'not to' in reported speech."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Mary said: 'I have finished my homework.' → Reported speech:",
+      "frase": "Mary [said that she had|said she had] finished her homework.",
+      "errores": [
+        "said that she has",
+        "said that she",
+        "told that she had"
+      ],
+      "explicacion": "Correct! Present Perfect 'have finished' → Past Perfect 'had finished'.",
+      "pista": "Present Perfect becomes Past Perfect in reported speech."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Change the time expression:",
+      "frase": "'I'm busy today.' → She said she was busy [that day].",
+      "pistas": [
+        "today → that day"
+      ],
+      "pista": "Time expressions change: 'today' becomes 'that day'."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Report this future statement:",
+      "frase": "'I'll see you tomorrow.' → She said she [would see] me the following day.",
+      "pistas": [
+        "will → would"
+      ],
+      "pista": "'Will' → 'would' and 'tomorrow' → 'the following day'."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "How do we report: 'Can you swim?'",
+      "frase": "She [asked if I could|asked whether I could] swim.",
+      "errores": [
+        "asked can I",
+        "asked if I can",
+        "said if I could"
+      ],
+      "explicacion": "Excellent! 'Can' → 'could' and Yes/No question uses 'if'.",
+      "pista": "'Can' becomes 'could' in reported questions."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Transform this modal verb:",
+      "frase": "'I must leave now.' → He said he [had to leave] then.",
+      "pistas": [
+        "must → had to"
+      ],
+      "pista": "'Must' becomes 'had to' and 'now' becomes 'then'."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Report: 'What time is it?'",
+      "frase": "She [asked what time it was].",
+      "errores": [
+        "asked what time is it",
+        "asked that what time it was",
+        "said what time it was"
+      ],
+      "explicacion": "Perfect! Wh- questions keep the question word but use statement order.",
+      "pista": "Wh- questions use statement order: subject + verb."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Change the location reference:",
+      "frase": "'I live here.' → He said he lived [there].",
+      "pistas": [
+        "here → there"
+      ],
+      "pista": "Place references change: 'here' becomes 'there'."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Transform: 'Why are you crying?'",
+      "frase": "She asked [why I was] crying.",
+      "errores": [
+        "why are you",
+        "that why I was",
+        "why you were"
+      ],
+      "explicacion": "Correct! Keep 'why', use statement order, and change tenses.",
+      "pista": "Keep the question word but change to statement order and adjust pronouns."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Report this past continuous:",
+      "frase": "'I was working when you called.' → She said she [had been working] when I had called.",
+      "pistas": [
+        "past continuous → past perfect continuous"
+      ],
+      "pista": "Past Continuous becomes Past Perfect Continuous in reported speech."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "How do we report: 'Have you ever been to London?'",
+      "frase": "He [asked if I had|asked whether I had] ever been to London.",
+      "errores": [
+        "asked have I",
+        "asked if I have",
+        "said if I had"
+      ],
+      "explicacion": "Perfect! Present Perfect → Past Perfect in Yes/No questions.",
+      "pista": "Present Perfect becomes Past Perfect in reported questions."
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Transform this polite request:",
+      "frase": "'Could you please open the window?' → She [asked me to open] the window.",
+      "pistas": [
+        "polite request structure"
+      ],
+      "pista": "Polite requests with 'could you please' become 'asked + object + to + infinitive'."
+    },
+    {
+      "id": "19",
+      "formato": "completar",
+      "enunciado": "Report: 'I may come to the party.'",
+      "frase": "She [said she might|said that she might] come to the party.",
+      "errores": [
+        "said she may",
+        "told she might",
+        "said she could"
+      ],
+      "explicacion": "Correct! 'May' often changes to 'might' in reported speech.",
+      "pista": "'May' typically becomes 'might' in reported speech."
+    },
+    {
+      "id": "20",
+      "formato": "completar",
+      "enunciado": "Change this time reference:",
+      "frase": "'I visited them last week.' → He said he had visited them [the previous week|the week before].",
+      "pistas": [
+        "last week → the previous week"
+      ],
+      "pista": "'Last week' becomes 'the previous week' or 'the week before'."
+    },
+    {
+      "id": "21",
+      "formato": "completar",
+      "enunciado": "Transform: 'Don't be late!'",
+      "frase": "She [told me not to] be late.",
+      "errores": [
+        "asked me not to",
+        "told me don't",
+        "said me not to"
+      ],
+      "explicacion": "Perfect! Negative commands use 'told + object + not to + infinitive'.",
+      "pista": "Negative commands: 'told + object + not to + infinitive'."
+    },
+    {
+      "id": "22",
+      "formato": "completar",
+      "enunciado": "Report this conditional:",
+      "frase": "'If I have time, I will help you.' → She said that if she [had time, she would help] me.",
+      "pistas": [
+        "conditional changes"
+      ],
+      "pista": "In conditionals: Present → Past, Will → Would."
+    },
+    {
+      "id": "23",
+      "formato": "completar",
+      "enunciado": "How do we report: 'Where have you been?'",
+      "frase": "He [asked where I had] been.",
+      "errores": [
+        "asked where have I",
+        "asked where I have",
+        "said where I had"
+      ],
+      "explicacion": "Excellent! Present Perfect 'have been' → Past Perfect 'had been'.",
+      "pista": "Present Perfect becomes Past Perfect in reported questions."
+    },
+    {
+      "id": "24",
+      "formato": "completar",
+      "enunciado": "Transform with pronoun change:",
+      "frase": "'We are leaving now.' → They said [they were leaving then|that they were leaving then].",
+      "pistas": [
+        "we → they, now → then"
+      ],
+      "pista": "'We' → 'they' and 'now' → 'then'."
+    },
+    {
+      "id": "25",
+      "formato": "completar",
+      "enunciado": "Report: 'I didn't see the movie.'",
+      "frase": "She [said she hadn't seen|said that she hadn't seen] the movie.",
+      "errores": [
+        "said she didn't see",
+        "told she hadn't seen",
+        "said she doesn't see"
+      ],
+      "explicacion": "Perfect! Past Simple negative → Past Perfect negative.",
+      "pista": "Past Simple negative becomes Past Perfect negative."
+    },
+    {
+      "id": "26",
+      "formato": "completar",
+      "enunciado": "Complete this reported question:",
+      "frase": "'How old are you?' → She asked how old I [was].",
+      "pistas": [
+        "present → past"
+      ],
+      "pista": "Present 'are' becomes past 'was' in reported speech."
+    },
+    {
+      "id": "27",
+      "formato": "completar",
+      "enunciado": "Transform: 'Please don't tell anyone.'",
+      "frase": "She [asked me not to] tell anyone.",
+      "errores": [
+        "told me not to",
+        "asked me don't",
+        "said me not to"
+      ],
+      "explicacion": "Perfect! Polite negative request: 'asked + object + not to + infinitive'.",
+      "pista": "Polite negative requests use 'asked + not to + infinitive'."
+    },
+    {
+      "id": "28",
+      "formato": "completar",
+      "enunciado": "Transform this complex sentence:",
+      "frase": "'I will call you when I arrive.' → He said he [would call me when he arrived].",
+      "pistas": [
+        "multiple tense changes"
+      ],
+      "pista": "Both verbs change: 'will call' → 'would call', 'arrive' → 'arrived'."
+    },
+    {
+      "id": "29",
+      "formato": "completar",
+      "enunciado": "Final challenge - Report: 'I wish I could speak French.'",
+      "frase": "She [said she wished she could|said that she wished she could] speak French.",
+      "errores": [
+        "said she wish she could",
+        "told she wished she could",
+        "said she wished she can"
+      ],
+      "explicacion": "Excellent! 'Wish' → 'wished', 'could' can stay the same as it's already past form.",
+      "pista": "Present 'wish' becomes past 'wished'. 'Could' stays the same."
+    },
+    {
+      "id": "30",
+      "formato": "completar",
+      "enunciado": "Transform: 'I went to Paris yesterday.'",
+      "frase": "He said he [had gone] to Paris [the previous day|the day before].",
+      "pistas": [
+        "past simple → past perfect",
+        "yesterday → ?"
+      ],
+      "explicacion": "Past Simple → Past Perfect ('had gone') y 'yesterday' → 'the previous day / the day before'."
+    }
+  ],
+  "orden": 38
+}

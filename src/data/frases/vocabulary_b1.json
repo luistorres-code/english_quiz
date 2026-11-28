@@ -1,0 +1,158 @@
+{
+  "id": "vocabulary_b1",
+  "titulo": "Vocabulario B1 - Temas Avanzados",
+  "descripcion": "Expande tu vocabulario para el nivel B1. Incluye temas como tecnología, medio ambiente, educación y relaciones sociales.",
+  "nivel": "B1",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con el adjetivo correcto",
+      "frase": "The movie was so [boring] that I fell asleep.",
+      "pistas": [
+        "-ing adjective"
+      ],
+      "explicacion": "Usamos '-ing' adjectives para describir cómo algo nos hace sentir a otros."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa con el sustantivo correcto",
+      "frase": "The [consequences|effects] of climate change are serious.",
+      "pistas": [
+        "plural noun"
+      ],
+      "explicacion": "'Consequences' son los resultados o efectos de una acción."
+    },
+    {
+      "id": "3",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una oración sobre tecnología: 'has / society / Technology / transformed / modern'.",
+      "palabras": [
+        "Technology",
+        "has",
+        "transformed",
+        "modern",
+        "society"
+      ],
+      "respuesta": [
+        "Technology has transformed modern society"
+      ],
+      "explicacion": "La oración correcta es 'Technology has transformed modern society'."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa con el phrasal verb correcto",
+      "frase": "Scientists are trying to [figure out|work out|find out] how to solve this problem.",
+      "pistas": [
+        "phrasal verb"
+      ],
+      "explicacion": "'Figure out' significa 'descubrir' o 'resolver' algo."
+    },
+    {
+      "id": "5",
+      "formato": "responder",
+      "pregunta": "¿Cuál es el adjetivo que describe algo 'controvertido' o 'polémico'?",
+      "respuesta": [
+        "controversial"
+      ],
+      "explicacion": "'Controversial' describe algo que causa debate o desacuerdo."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa con el problema ambiental correcto",
+      "frase": "Because of [global warming|climate change], the Earth's temperature is rising every year.",
+      "pista": "Calentamiento global.",
+      "explicacion": "'Global warming' es el aumento de la temperatura de la Tierra."
+    },
+    {
+      "id": "7",
+      "formato": "responder",
+      "pregunta": "What do we call the cutting down of forests on a large scale?",
+      "respuesta": [
+        "deforestation"
+      ],
+      "pista": "Deforestación.",
+      "explicacion": "'Deforestation' = cutting down forests."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Completa con el problema ambiental correcto",
+      "frase": "Smoke from factories and cars causes air [pollution].",
+      "pista": "Contaminación del aire o del agua.",
+      "explicacion": "'Pollution' es la contaminación del aire, el agua o la tierra."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Completa con el problema ambiental correcto",
+      "frase": "Many animals, like the tiger, are in danger of [extinction].",
+      "pista": "Cuando una especie desaparece para siempre.",
+      "explicacion": "'Extinction' = species disappearing forever. 'In danger of extinction' = en peligro de extinción."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra que significa «obligatorio»",
+      "frase": "Wearing a seat belt is [mandatory|compulsory|obligatory]; it isn't optional.",
+      "pista": "Lo contrario de 'optional'.",
+      "explicacion": "'Mandatory' significa 'obligatorio', no 'opcional'. Lo contrario es 'optional'."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Completa con el verbo que significa «abogar por» (en participio)",
+      "frase": "She has always [advocated] for the rights of children.",
+      "pista": "Apoyar públicamente una causa o idea.",
+      "explicacion": "'Advocate (for)' significa abogar por, defender públicamente una causa."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra de educación correcta",
+      "frase": "The school changed its [curriculum|syllabus], so now all students learn programming.",
+      "pista": "Plan de estudios: el contenido de los cursos.",
+      "explicacion": "'Curriculum' = course content, el plan de estudios."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra de educación correcta",
+      "frase": "She won a [scholarship|grant], so she doesn't have to pay for university.",
+      "pista": "Beca: ayuda económica para estudiar.",
+      "explicacion": "'Scholarship' = financial aid for studies."
+    },
+    {
+      "id": "14",
+      "formato": "responder",
+      "pregunta": "A task or piece of work given to students by the teacher (starts with 'a'):",
+      "respuesta": [
+        "assignment",
+        "an assignment"
+      ],
+      "pista": "Tarea, trabajo asignado.",
+      "explicacion": "'Assignment' = task given by a teacher."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra de educación correcta",
+      "frase": "After four years at university, my whole family came to my [graduation] ceremony.",
+      "pista": "Graduación: cuando terminas los estudios.",
+      "explicacion": "'Graduation' = completion of studies."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra que significa «sostenible»",
+      "frase": "[Sustainable] farming protects the land for future generations.",
+      "pista": "Que puede continuar mucho tiempo sin dañar el medio ambiente.",
+      "explicacion": "'Sustainable' se refiere a prácticas que no agotan los recursos naturales."
+    }
+  ],
+  "orden": 17
+}

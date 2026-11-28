@@ -1,0 +1,636 @@
+[
+  {
+    "en": "hello",
+    "es": [
+      "hola"
+    ],
+    "categoria": "Vida diaria",
+    "ejemplo": "Hello! Nice to meet you."
+  },
+  {
+    "en": "advice",
+    "es": [
+      "consejo",
+      "consejos"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "appointment",
+    "es": [
+      "cita",
+      "consulta"
+    ],
+    "categoria": "Vida diaria",
+    "ejemplo": "I have a doctor's appointment at five."
+  },
+  {
+    "en": "luggage",
+    "es": [
+      "equipaje",
+      "maletas"
+    ],
+    "categoria": "Vida diaria",
+    "ejemplo": "The airline lost our luggage."
+  },
+  {
+    "en": "fellow",
+    "es": [
+      "compañero",
+      "colega"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "audience",
+    "es": [
+      "público",
+      "audiencia"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "recipient",
+    "es": [
+      "destinatario",
+      "receptor"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "sender",
+    "es": [
+      "remitente"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "customer",
+    "es": [
+      "cliente"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "healthy",
+    "es": [
+      "sano",
+      "saludable"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "breakfast",
+    "es": [
+      "desayuno"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "lunch",
+    "es": [
+      "almuerzo",
+      "comida"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "dinner",
+    "es": [
+      "cena"
+    ],
+    "categoria": "Vida diaria"
+  },
+  {
+    "en": "supermarket",
+    "es": [
+      "supermercado"
+    ],
+    "categoria": "Lugares",
+    "ejemplo": "I buy fruit at the supermarket."
+  },
+  {
+    "en": "pharmacy",
+    "es": [
+      "farmacia"
+    ],
+    "categoria": "Lugares",
+    "ejemplo": "Is there a pharmacy near here?"
+  },
+  {
+    "en": "library",
+    "es": [
+      "biblioteca"
+    ],
+    "categoria": "Lugares"
+  },
+  {
+    "en": "park",
+    "es": [
+      "parque"
+    ],
+    "categoria": "Lugares"
+  },
+  {
+    "en": "museum",
+    "es": [
+      "museo"
+    ],
+    "categoria": "Lugares"
+  },
+  {
+    "en": "chef",
+    "es": [
+      "chef",
+      "cocinero"
+    ],
+    "categoria": "Trabajo",
+    "ejemplo": "The chef cooked an amazing dinner."
+  },
+  {
+    "en": "make a living",
+    "es": [
+      "ganarse la vida"
+    ],
+    "categoria": "Trabajo",
+    "ejemplo": "He makes a living as a photographer."
+  },
+  {
+    "en": "do business",
+    "es": [
+      "hacer negocios"
+    ],
+    "categoria": "Trabajo",
+    "ejemplo": "We do business with companies in Canada."
+  },
+  {
+    "en": "research",
+    "es": [
+      "investigación"
+    ],
+    "categoria": "Trabajo",
+    "ejemplo": "Her research is about climate change."
+  },
+  {
+    "en": "do research",
+    "es": [
+      "investigar",
+      "hacer investigación"
+    ],
+    "categoria": "Trabajo",
+    "ejemplo": "Scientists do research to find new medicines."
+  },
+  {
+    "en": "achievement",
+    "es": [
+      "logro"
+    ],
+    "categoria": "Trabajo",
+    "ejemplo": "Finishing the marathon was a great achievement."
+  },
+  {
+    "en": "salary",
+    "es": [
+      "sueldo",
+      "salario"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "income",
+    "es": [
+      "ingresos"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "employment",
+    "es": [
+      "empleo"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "wages",
+    "es": [
+      "salario por horas",
+      "jornal",
+      "paga"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "management",
+    "es": [
+      "gestión",
+      "dirección",
+      "gerencia"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "manager",
+    "es": [
+      "gerente",
+      "director",
+      "jefe"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "teacher",
+    "es": [
+      "profesor",
+      "maestro"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "waiter",
+    "es": [
+      "mesero",
+      "camarero"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "librarian",
+    "es": [
+      "bibliotecario"
+    ],
+    "categoria": "Trabajo"
+  },
+  {
+    "en": "exhausted",
+    "es": [
+      "agotado",
+      "exhausto"
+    ],
+    "categoria": "Emociones"
+  },
+  {
+    "en": "delighted",
+    "es": [
+      "encantado"
+    ],
+    "categoria": "Emociones"
+  },
+  {
+    "en": "furious",
+    "es": [
+      "furioso"
+    ],
+    "categoria": "Emociones"
+  },
+  {
+    "en": "happy",
+    "es": [
+      "feliz",
+      "contento"
+    ],
+    "categoria": "Emociones"
+  },
+  {
+    "en": "sad",
+    "es": [
+      "triste"
+    ],
+    "categoria": "Emociones"
+  },
+  {
+    "en": "reliable",
+    "es": [
+      "confiable",
+      "fiable"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "My old car is still very reliable."
+  },
+  {
+    "en": "overwhelming",
+    "es": [
+      "abrumador",
+      "agobiante"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "The amount of work was overwhelming."
+  },
+  {
+    "en": "huge",
+    "es": [
+      "enorme"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "big",
+    "es": [
+      "grande"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "small",
+    "es": [
+      "pequeño"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "tiny",
+    "es": [
+      "diminuto",
+      "muy pequeño"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "hot",
+    "es": [
+      "caliente",
+      "caluroso"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "cold",
+    "es": [
+      "frío"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "boiling",
+    "es": [
+      "hirviendo",
+      "muy caluroso"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "freezing",
+    "es": [
+      "helado",
+      "congelado"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "fast",
+    "es": [
+      "rápido"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "slow",
+    "es": [
+      "lento"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "quiet",
+    "es": [
+      "silencioso",
+      "tranquilo"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "noisy",
+    "es": [
+      "ruidoso"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "cheap",
+    "es": [
+      "barato"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "expensive",
+    "es": [
+      "caro"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "absurd",
+    "es": [
+      "absurdo"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "ridiculous",
+    "es": [
+      "ridículo"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "fetid",
+    "es": [
+      "fétido",
+      "apestoso"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "flaw",
+    "es": [
+      "defecto",
+      "imperfección",
+      "fallo"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "defect",
+    "es": [
+      "defecto"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "mandatory",
+    "es": [
+      "obligatorio"
+    ],
+    "categoria": "Adjetivos"
+  },
+  {
+    "en": "develop",
+    "es": [
+      "desarrollar",
+      "crear"
+    ],
+    "categoria": "Verbos útiles",
+    "ejemplo": "The company developed a new app."
+  },
+  {
+    "en": "scrutinize",
+    "es": [
+      "examinar a fondo",
+      "escudriñar",
+      "analizar"
+    ],
+    "categoria": "Verbos útiles",
+    "ejemplo": "The teacher scrutinized every answer on the exam."
+  },
+  {
+    "en": "advocate",
+    "es": [
+      "abogar por",
+      "defender"
+    ],
+    "categoria": "Verbos útiles"
+  },
+  {
+    "en": "pollution",
+    "es": [
+      "contaminación"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Air pollution is a big problem in cities."
+  },
+  {
+    "en": "global warming",
+    "es": [
+      "calentamiento global"
+    ],
+    "categoria": "Medio ambiente"
+  },
+  {
+    "en": "deforestation",
+    "es": [
+      "deforestación"
+    ],
+    "categoria": "Medio ambiente"
+  },
+  {
+    "en": "extinction",
+    "es": [
+      "extinción"
+    ],
+    "categoria": "Medio ambiente"
+  },
+  {
+    "en": "sustainable",
+    "es": [
+      "sostenible",
+      "sustentable"
+    ],
+    "categoria": "Medio ambiente"
+  },
+  {
+    "en": "curriculum",
+    "es": [
+      "plan de estudios"
+    ],
+    "categoria": "Educación"
+  },
+  {
+    "en": "scholarship",
+    "es": [
+      "beca"
+    ],
+    "categoria": "Educación"
+  },
+  {
+    "en": "assignment",
+    "es": [
+      "tarea",
+      "trabajo"
+    ],
+    "categoria": "Educación"
+  },
+  {
+    "en": "graduation",
+    "es": [
+      "graduación"
+    ],
+    "categoria": "Educación"
+  },
+  {
+    "en": "drive someone up the wall",
+    "es": [
+      "volver loco a alguien",
+      "sacar de quicio a alguien"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "That noise drives me up the wall!"
+  },
+  {
+    "en": "have a whale of a time",
+    "es": [
+      "pasarlo en grande"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  },
+  {
+    "en": "get your teeth into something",
+    "es": [
+      "hincarle el diente a algo",
+      "meterse de lleno en algo"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  },
+  {
+    "en": "chill out",
+    "es": [
+      "relajarse",
+      "calmarse"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  },
+  {
+    "en": "hold on",
+    "es": [
+      "esperar un momento"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  },
+  {
+    "en": "work out",
+    "es": [
+      "hacer ejercicio",
+      "resolver"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  },
+  {
+    "en": "turn up",
+    "es": [
+      "subir (el volumen)"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  },
+  {
+    "en": "put up",
+    "es": [
+      "alojar",
+      "hospedar"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  },
+  {
+    "en": "give up",
+    "es": [
+      "rendirse",
+      "dejar de intentar"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  },
+  {
+    "en": "look up",
+    "es": [
+      "buscar (información)"
+    ],
+    "categoria": "Expresiones y phrasal verbs"
+  }
+]

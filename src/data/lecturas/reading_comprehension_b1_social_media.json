@@ -1,0 +1,112 @@
+{
+  "id": "reading_comprehension_b1_social_media",
+  "titulo": null,
+  "enunciado": "Read the following text about social media's impact on communication and answer the questions:",
+  "texto": [
+    "Social media platforms have revolutionized the way we communicate, creating both unprecedented opportunities and significant challenges for human interaction. What began as simple networking tools have evolved into complex ecosystems that influence everything from personal relationships to global politics.",
+    "On the positive side, social media has democratized communication, allowing people from different backgrounds and geographical locations to connect instantly. Families separated by continents can maintain close relationships through video calls and instant messaging. Small businesses can reach global audiences without massive advertising budgets, and social movements can organize and spread awareness more effectively than ever before.",
+    "However, this digital revolution has also created new problems. The constant stream of information can be overwhelming, leading to what psychologists call 'information overload.' Many users report feeling anxious or depressed after spending time on social media, particularly when comparing their lives to the carefully curated content others share. Furthermore, the speed and anonymity of online communication sometimes encourage impulsive or aggressive behavior that people would never exhibit in face-to-face interactions.",
+    "Perhaps most concerning is the rise of 'echo chambers' - environments where people only encounter information and opinions that reinforce their existing beliefs. Social media algorithms, designed to keep users engaged, often show content similar to what users have previously liked or shared. This can lead to increased polarization and make it difficult for people to understand different perspectives or engage in constructive dialogue.",
+    "Despite these challenges, social media isn't inherently good or bad. Like any powerful tool, its impact depends on how we use it. Digital literacy education, better platform design, and conscious user behavior could help maximize the benefits while minimizing the negative effects. The key is finding a balance that allows us to stay connected without losing our ability to think critically and communicate meaningfully."
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "According to the text, what is the main transformation social media has brought to communication?",
+      "formato": "elegir",
+      "opciones": [
+        "It has made communication slower but more thoughtful",
+        "It has created both opportunities and challenges for human interaction",
+        "It has only benefited large corporations",
+        "It has completely replaced face-to-face communication"
+      ],
+      "respuesta": "It has created both opportunities and challenges for human interaction"
+    },
+    {
+      "id": "2",
+      "pregunta": "What psychological condition is mentioned in relation to excessive information consumption?",
+      "formato": "responder",
+      "respuesta": [
+        "information overload",
+        "information overload syndrome",
+        "overload",
+        "info overload"
+      ]
+    },
+    {
+      "id": "3",
+      "pregunta": "What are 'echo chambers' as described in the text?",
+      "formato": "elegir",
+      "opciones": [
+        "Environments where people only encounter reinforcing information and opinions",
+        "Physical spaces designed for social media use",
+        "Advanced audio features in social platforms",
+        "Groups of people who don't use social media"
+      ],
+      "respuesta": "Environments where people only encounter reinforcing information and opinions"
+    },
+    {
+      "id": "4",
+      "pregunta": "The text suggests that social media is inherently negative for society.",
+      "formato": "verdadero",
+      "respuesta": false,
+      "explicacion": "The text explicitly states that social media 'isn't inherently good or bad' and that its impact depends on how we use it."
+    },
+    {
+      "id": "5",
+      "pregunta": "According to the passage, what can help maximize social media benefits while minimizing negative effects?",
+      "formato": "responder",
+      "respuesta": [
+        "Digital literacy education, better platform design, and conscious user behavior",
+        "digital literacy education",
+        "better platform design",
+        "conscious user behavior",
+        "education and better design"
+      ]
+    },
+    {
+      "id": "6",
+      "pregunta": "Why might people behave more aggressively online than in person?",
+      "formato": "elegir",
+      "opciones": [
+        "Because social media platforms encourage it",
+        "Because of the speed and anonymity of online communication",
+        "Because they have more time to think online",
+        "Because online communication is more formal"
+      ],
+      "respuesta": "Because of the speed and anonymity of online communication"
+    },
+    {
+      "id": "7",
+      "pregunta": "Social media algorithms are designed to show users diverse viewpoints to encourage debate.",
+      "formato": "verdadero",
+      "respuesta": false,
+      "explicacion": "The text states that algorithms are designed to keep users engaged by showing content similar to what they've previously liked, which can create echo chambers rather than diverse viewpoints."
+    },
+    {
+      "id": "8",
+      "pregunta": "What positive example does the text give about families using social media?",
+      "formato": "responder",
+      "respuesta": [
+        "Families separated by continents can maintain close relationships",
+        "maintaining close relationships",
+        "staying connected across continents",
+        "video calls and messaging"
+      ]
+    },
+    {
+      "id": "9",
+      "pregunta": "What does the author suggest is the key to using social media effectively?",
+      "formato": "elegir",
+      "opciones": [
+        "Avoiding it completely",
+        "Using it only for business purposes",
+        "Finding a balance between staying connected and thinking critically",
+        "Spending more time on platforms to understand them better"
+      ],
+      "respuesta": "Finding a balance between staying connected and thinking critically"
+    }
+  ],
+  "nivel": "B1",
+  "fuente": "Reading Comprehension B1: The Impact of Social Media on Modern Communication"
+}

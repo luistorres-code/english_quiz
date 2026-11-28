@@ -1,0 +1,23 @@
+{
+  "id": "multi_fill_simple",
+  "titulo": "Multi Fill in the Blanks - Simple Example",
+  "descripcion": "A simple example to test the multi fill in the blanks functionality with basic sentences.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Complete the sentences with the correct words:",
+      "frase": "My name [is|'s] John. I [live|stay|reside] in New York. I [work|am working] as a teacher.",
+      "pistas": [
+        "verb to be",
+        "verb",
+        "verb"
+      ],
+      "explicacion": "This exercise practices basic present simple verbs: 'is' for identity, 'live' for residence, and 'work' for occupation.",
+      "pista": "Use present simple tense for general facts and habits."
+    }
+  ],
+  "orden": 27
+}

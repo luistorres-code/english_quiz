@@ -1,0 +1,278 @@
+{
+  "id": "mixed_grammar_vocab_set1",
+  "titulo": "Set de Ejercicios Mixtos 1 - Gramática y Vocabulario",
+  "descripcion": "Ejercicios variados que combinan gramática (obligación, preferencias, make/do, deducciones) y vocabulario (adjetivos descriptivos, phrasal verbs, palabras confusas, vocabulario laboral).",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con el modal correcto: deducción fuerte",
+      "frase": "She [must] be at home - her car is in the driveway.",
+      "errores": [
+        "might",
+        "can't"
+      ],
+      "explicacion": "'Must' expresa deducción lógica basada en evidencia clara.",
+      "pista": "La evidencia es muy clara, ¿qué modal expresa alta certeza?"
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete with the correct phrasal verb:",
+      "frase": "I need to [catch up on|catch up with] my work after being sick for a week.",
+      "pistas": [
+        "ponerse al día"
+      ],
+      "pista": "'Catch up with' significa ponerse al día o alcanzar algo que se había atrasado."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa con make o do:",
+      "frase": "I need to [make] a decision about my career.",
+      "errores": [
+        "do",
+        "take"
+      ],
+      "explicacion": "'Make a decision' es la expresión correcta con 'make'.",
+      "pista": "¿Qué verbo se usa con 'decision'?"
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Complete with the correct word:",
+      "frase": "Can you give me some [advice] about finding a job?",
+      "pistas": [
+        "consejo"
+      ],
+      "pista": "'Advice' es incontable. 'Information' también es incontable pero no encaja en el contexto."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Complete the sentence:",
+      "frase": "You'd better [hurry up|hurry] or you'll miss the train.",
+      "pistas": [
+        "darse prisa"
+      ],
+      "pista": "'Had better' (you'd better) se usa para dar consejos fuertes o advertencias."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa con el adjetivo que expresa hambre extrema:",
+      "frase": "I'm [starving]! I haven't eaten all day.",
+      "errores": [
+        "hungry",
+        "full"
+      ],
+      "explicacion": "'Starving' expresa hambre extrema, mucho más fuerte que 'hungry'.",
+      "pista": "¿Qué adjetivo expresa el grado más extremo de hambre?"
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa con la deducción negativa correcta:",
+      "frase": "That [can't|couldn't] be John - he's in London this week.",
+      "errores": [
+        "mustn't",
+        "might not"
+      ],
+      "explicacion": "'Can't' expresa deducción negativa con alta certeza.",
+      "pista": "¿Qué modal expresa imposibilidad o deducción negativa fuerte?"
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Complete with the work-related noun:",
+      "frase": "The [management] decided to hire new employees.",
+      "pistas": [
+        "gerencia"
+      ],
+      "pista": "¿Cuál es el sustantivo derivado del verbo 'manage'?"
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Express preference:",
+      "frase": "I'd rather [work] from home than commute to the office.",
+      "pistas": [
+        "trabajar"
+      ],
+      "pista": "Después de 'would rather' se usa el infinitivo sin 'to'."
+    },
+    {
+      "id": "10",
+      "formato": "responder",
+      "pregunta": "What's the noun form of the verb 'develop'?",
+      "respuesta": [
+        "development"
+      ],
+      "explicacion": "'Development' es el sustantivo derivado de 'develop', muy usado en contextos profesionales."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Completa con la estructura de consejo fuerte o advertencia:",
+      "frase": "You [had better] see a doctor about that cough.",
+      "errores": [
+        "would rather",
+        "might better"
+      ],
+      "explicacion": "'Had better' expresa consejo fuerte o advertencia sobre salud.",
+      "pista": "¿Qué estructura se usa para dar consejos fuertes sobre salud?",
+      "pistas": [
+        "más vale que"
+      ]
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Complete the deduction:",
+      "frase": "The lights are off and no one answers - they [must have] gone out.",
+      "pistas": [
+        "deben haber"
+      ],
+      "pista": "Usa 'must have' + participio pasado para deducciones sobre el pasado."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "Students [have to|must] do their homework every night.",
+      "errores": [
+        "would rather",
+        "had better"
+      ],
+      "explicacion": "'Have to' expresa obligación externa (regla escolar).",
+      "pista": "¿Qué modal expresa obligación impuesta por reglas externas?",
+      "pistas": [
+        "obligación (regla del colegio)"
+      ]
+    },
+    {
+      "id": "14",
+      "formato": "ordenar",
+      "enunciado": "Put the words in the correct order:",
+      "palabras": [
+        "some",
+        "make",
+        "I",
+        "tea",
+        "should"
+      ],
+      "respuesta": [
+        "I should make some tea"
+      ],
+      "explicacion": "La estructura correcta es: Subject + modal + make + object. 'Make tea' es la expresión correcta."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Completa: preferencia fuerte entre dos opciones",
+      "frase": "I'd [rather] stay home tonight [than] go out.",
+      "pistas": [
+        "preferiría",
+        "que"
+      ],
+      "explicacion": "'Would rather' expresa preferencia fuerte entre dos opciones: would rather + verbo + than + verbo.",
+      "pista": "Busca la estructura que compare dos opciones."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Completa con el adjetivo extremo:",
+      "frase": "I'm not just a bit tired, I'm [exhausted] - I've been working for fourteen hours.",
+      "pistas": [
+        "agotado"
+      ],
+      "explicacion": "'Exhausted' significa extremadamente cansado, no ligeramente cansado. Para 'slightly tired' usaríamos 'a bit tired' o simplemente 'tired'."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Completa con salary o income:",
+      "frase": "My [salary] is paid by my company every month, but my total [income] also includes the rent from my flat.",
+      "pistas": [
+        "sueldo",
+        "ingresos"
+      ],
+      "explicacion": "Salary es el pago fijo de un trabajo; income incluye todas las fuentes de dinero.",
+      "pista": "Piensa en cuál es más específico y cuál es más general."
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Completa: obligación",
+      "frase": "You [must|have to] wear a helmet when riding a motorcycle.",
+      "pistas": [
+        "obligación"
+      ],
+      "explicacion": "'Must' aquí expresa obligación legal o regulatoria, especialmente en contextos de seguridad."
+    },
+    {
+      "id": "19",
+      "formato": "completar",
+      "enunciado": "Completa con un phrasal verb (relajarse):",
+      "frase": "You're too stressed. Just [chill out] and enjoy the weekend.",
+      "pistas": [
+        "chill…"
+      ],
+      "explicacion": "'Chill out' = relax, calm down."
+    },
+    {
+      "id": "20",
+      "formato": "completar",
+      "enunciado": "Completa con un phrasal verb (esperar un momento):",
+      "frase": "[Hold on|Hang on] a moment, I'll get my keys.",
+      "pistas": [
+        "hold…"
+      ],
+      "explicacion": "'Hold on' = wait a moment."
+    },
+    {
+      "id": "21",
+      "formato": "completar",
+      "enunciado": "Completa con un phrasal verb (hacer ejercicio / resolver):",
+      "frase": "I go to the gym to [work out] three times a week, and I always [work out] my problems while I run.",
+      "pistas": [
+        "work…",
+        "work…"
+      ],
+      "explicacion": "'Work out' = exercise, or solve a problem."
+    },
+    {
+      "id": "22",
+      "formato": "completar",
+      "enunciado": "Completa con un adjetivo más fuerte que happy:",
+      "frase": "I was [delighted|thrilled|overjoyed] when they offered me the job!",
+      "pistas": [
+        "encantado"
+      ],
+      "explicacion": "'Delighted' expresa gran placer o satisfacción, es más intenso que 'happy'. Es similar a 'thrilled' o 'overjoyed'."
+    },
+    {
+      "id": "23",
+      "formato": "completar",
+      "enunciado": "Completa: expresión de la cara",
+      "frase": "She had a confused [look|expression] on her face.",
+      "pistas": [
+        "expresión"
+      ],
+      "explicacion": "'Look' se refiere a la expresión facial de una persona; 'expression' también es correcto, pero 'look' es más común en este contexto."
+    },
+    {
+      "id": "24",
+      "formato": "completar",
+      "enunciado": "Completa con un adjetivo más fuerte que big:",
+      "frase": "Their new house isn't just big, it's [huge|enormous|gigantic|massive]!",
+      "pistas": [
+        "enorme"
+      ],
+      "explicacion": "'Huge' expresa un tamaño mucho mayor que 'big'. Es similar a 'enormous' o 'gigantic'."
+    }
+  ],
+  "orden": 39
+}

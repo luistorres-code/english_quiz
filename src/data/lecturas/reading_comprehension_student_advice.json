@@ -1,0 +1,163 @@
+{
+  "id": "reading_comprehension_student_advice",
+  "titulo": null,
+  "enunciado": "Read the following advice column for students and answer the questions:",
+  "texto": [
+    "Dear Student Success Coach,",
+    "I'm writing because I'm having huge problems with my studies. I'm absolutely starving for information about effective study techniques, but I don't know where to start. My grades are terrible, and I look confused most of the time in class. My expression must show how lost I feel!",
+    "I'd rather study alone than in groups because I find group work distracting. However, my study advisor says I must join study groups to improve my understanding. She also told me I'd better make a study schedule or I'll fall behind even more. But honestly, I can't concentrate for more than 30 minutes at a time.",
+    "I need to do something about my situation urgently. My parents are furious about my poor performance, and they might withdraw their financial support. The thought of losing their help is absolutely terrifying! I must find a way to turn things around quickly.",
+    "What advice can you give me? I need some guidance on time management and study strategies. Should I hold on to my preference for studying alone, or should I force myself to join groups? I'm desperate for any information that might help.",
+    "Sincerely, Struggling Student",
+    "Dear Struggling Student,",
+    "Your situation sounds challenging, but you needn't panic - there are many ways to improve your academic performance. First, you don't have to choose between solo and group study. You could try both methods and see what works best for different subjects.",
+    "You'd better start with small, manageable goals. Instead of studying for hours, you might break your sessions into 25-minute chunks with short breaks. This technique could help you maintain concentration. You must also make sure you're getting enough sleep - tired students can't learn effectively.",
+    "Regarding your parents' concerns, you should have an honest conversation with them. They must understand that improvement takes time. Your expression of worry shows you care about your education, which is a positive sign. You just need to chill out and develop better study habits gradually.",
+    "Remember, asking for help isn't a sign of weakness - it shows wisdom. Your teachers and advisors are there to support you, so don't hesitate to reach out when you need assistance.",
+    "Best wishes for your academic success!"
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "What does the student mean by being 'starving for information'?",
+      "formato": "elegir",
+      "opciones": [
+        "Desperately needing information",
+        "Being literally hungry while studying",
+        "Having too much information to process"
+      ],
+      "respuesta": "Desperately needing information"
+    },
+    {
+      "id": "2",
+      "pregunta": "The student prefers group study over individual study.",
+      "formato": "verdadero",
+      "respuesta": false
+    },
+    {
+      "id": "3",
+      "pregunta": "What extreme adjective describes the student's study problems?",
+      "formato": "responder",
+      "respuesta": [
+        "huge",
+        "terrible",
+        "massive"
+      ]
+    },
+    {
+      "id": "4",
+      "pregunta": "What does 'You'd better make a study schedule' express?",
+      "formato": "elegir",
+      "opciones": [
+        "Strong advice or warning",
+        "A casual suggestion",
+        "A personal preference"
+      ],
+      "respuesta": "Strong advice or warning"
+    },
+    {
+      "id": "5",
+      "pregunta": "The student's parents are _____ about the poor performance.",
+      "formato": "responder",
+      "respuesta": [
+        "furious",
+        "angry",
+        "mad"
+      ]
+    },
+    {
+      "id": "6",
+      "pregunta": "What does 'hold on to' mean in this context?",
+      "formato": "elegir",
+      "opciones": [
+        "Keep or maintain",
+        "Wait for someone",
+        "Grab something physically"
+      ],
+      "respuesta": "Keep or maintain"
+    },
+    {
+      "id": "7",
+      "pregunta": "The coach recommends panicking about the situation.",
+      "formato": "verdadero",
+      "respuesta": false
+    },
+    {
+      "id": "8",
+      "pregunta": "What's the difference between 'advice' and 'information' in this context?",
+      "formato": "elegir",
+      "opciones": [
+        "Advice gives recommendations; information provides facts",
+        "They mean exactly the same thing",
+        "Information is more personal than advice"
+      ],
+      "respuesta": "Advice gives recommendations; information provides facts"
+    },
+    {
+      "id": "9",
+      "pregunta": "What phrasal verb means 'to relax' in the coach's response?",
+      "formato": "responder",
+      "respuesta": [
+        "chill out",
+        "relax",
+        "calm down"
+      ]
+    },
+    {
+      "id": "10",
+      "pregunta": "When the coach says 'you needn't panic', this means:",
+      "formato": "elegir",
+      "opciones": [
+        "It's not necessary to panic",
+        "You must not panic",
+        "You should panic"
+      ],
+      "respuesta": "It's not necessary to panic"
+    },
+    {
+      "id": "11",
+      "pregunta": "The coach suggests using both solo and group study methods.",
+      "formato": "verdadero",
+      "respuesta": true
+    },
+    {
+      "id": "12",
+      "pregunta": "What type of deduction is 'tired students can't learn effectively'?",
+      "formato": "elegir",
+      "opciones": [
+        "A general rule based on evidence",
+        "A personal opinion",
+        "A specific case study"
+      ],
+      "respuesta": "A general rule based on evidence"
+    },
+    {
+      "id": "13",
+      "pregunta": "The coach recommends studying in ___-minute chunks.",
+      "formato": "responder",
+      "respuesta": [
+        "25",
+        "twenty-five"
+      ]
+    },
+    {
+      "id": "14",
+      "pregunta": "What does the coach mean by 'Your expression of worry shows you care'?",
+      "formato": "elegir",
+      "opciones": [
+        "Showing concern demonstrates commitment to education",
+        "Worrying is always a bad thing",
+        "Facial expressions don't matter in education"
+      ],
+      "respuesta": "Showing concern demonstrates commitment to education"
+    },
+    {
+      "id": "15",
+      "pregunta": "According to the coach, asking for help shows weakness.",
+      "formato": "verdadero",
+      "respuesta": false
+    }
+  ],
+  "nivel": "Mixto",
+  "fuente": "Comprensión de Lectura 2 - Consejos para Estudiantes"
+}

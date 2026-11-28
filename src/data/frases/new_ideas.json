@@ -1,0 +1,201 @@
+{
+  "id": "new_ideas",
+  "titulo": "Explorando Nuevas Ideas",
+  "descripcion": "¡Vamos a expandir tus habilidades! Usa el pasado para contar historias, compara cosas y exprésate sobre planes futuros de manera más completa.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado simple:",
+      "frase": "She [bought] a new car last week.",
+      "errores": [
+        "buy",
+        "buys"
+      ],
+      "explicacion": "'Buy' es un verbo irregular. Su pasado es 'bought', no 'buyed'. Los verbos irregulares deben memorizarse.",
+      "pistas": [
+        "buy"
+      ]
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa con el comparativo:",
+      "frase": "London is [bigger] than Paris.",
+      "explicacion": "Para adjetivos cortos (una sílaba) como 'big', añadimos '-er' para el comparativo: big → bigger.",
+      "pistas": [
+        "big"
+      ]
+    },
+    {
+      "id": "3",
+      "formato": "responder",
+      "pregunta": "Completa la oración: 'She is ______ the piano now.'",
+      "respuesta": [
+        "playing"
+      ],
+      "explicacion": "Se usa el presente continuo (-ing) con el verbo 'play' para acciones en progreso."
+    },
+    {
+      "id": "4",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una pregunta coherente en pasado simple.",
+      "palabras": [
+        "you",
+        "did",
+        "where",
+        "go",
+        "yesterday?"
+      ],
+      "respuesta": [
+        "where did you go yesterday?"
+      ],
+      "explicacion": "La pregunta correcta es 'Where did you go yesterday?' siguiendo la estructura: Question word + auxiliary + subject + main verb + complement + ?"
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Completa con el superlativo (interesting):",
+      "frase": "This is the most [interesting] book I have ever read.",
+      "errores": [
+        "interestinger",
+        "more interesting"
+      ],
+      "explicacion": "Para adjetivos largos (3+ sílabas), el superlativo se forma con 'the most + adjective': most interesting."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa la oración:",
+      "frase": "We have [some] homework to do.",
+      "explicacion": "Con sustantivos incontables como 'homework' usamos 'some' en oraciones afirmativas, no 'a' ni 'many'.",
+      "pistas": [
+        "algo de"
+      ]
+    },
+    {
+      "id": "7",
+      "formato": "responder",
+      "pregunta": "Completa la oración: 'I think it ______ rain tomorrow.'",
+      "respuesta": [
+        "will"
+      ],
+      "explicacion": "Se usa el modal 'will' para hacer predicciones sobre el futuro."
+    },
+    {
+      "id": "8",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una oración lógica con 'sometimes'.",
+      "palabras": [
+        "eats",
+        "She",
+        "sometimes",
+        "out"
+      ],
+      "respuesta": [
+        "She sometimes eats out"
+      ],
+      "explicacion": "El adverbio de frecuencia 'sometimes' va antes del verbo principal: 'She sometimes eats out'."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Completa la pregunta con some o any:",
+      "frase": "Are there [any] students in the class?",
+      "errores": [
+        "some",
+        "an"
+      ],
+      "explicacion": "En preguntas y oraciones negativas usamos 'any' con sustantivos contables e incontables. 'Some' se usa en afirmaciones."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa con un adjetivo comparativo:",
+      "frase": "A mountain is [higher|taller] than a hill.",
+      "explicacion": "Para adjetivos de una sílaba como 'high', el comparativo se forma añadiendo '-er': high → higher.",
+      "pistas": [
+        "high"
+      ]
+    },
+    {
+      "id": "11",
+      "formato": "responder",
+      "pregunta": "Responde la pregunta en pasado: 'Did you see the movie yesterday?' (Sí)",
+      "respuesta": [
+        "Yes, I did.",
+        "Yes, I did",
+        "Yes I did"
+      ],
+      "explicacion": "Para respuestas cortas afirmativas en pasado simple se usa 'Yes, I did' con el auxiliar 'did'."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Completa: 'can' expresa habilidad",
+      "frase": "My little brother is only five, but he [can] swim very well.",
+      "pistas": [
+        "habilidad"
+      ],
+      "explicacion": "'Can' se usa para expresar una habilidad ('I can swim' = sé nadar), no un permiso. Para permiso se usaría 'may' o 'can' en un contexto de pregunta."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Completa con el opuesto de fast:",
+      "frase": "This car isn't fast, it's very [slow].",
+      "pistas": [
+        "lento"
+      ],
+      "explicacion": "fast/slow (rápido/lento)"
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Completa con el opuesto de quiet:",
+      "frase": "The library is quiet, but the street outside is very [noisy|loud].",
+      "pistas": [
+        "ruidoso"
+      ],
+      "explicacion": "quiet/noisy (silencioso/ruidoso)"
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Completa con el opuesto de cheap:",
+      "frase": "This phone is cheap, but that one is very [expensive].",
+      "pistas": [
+        "caro"
+      ],
+      "explicacion": "cheap/expensive (barato/caro)"
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Completa con 'going to': plan ya decidido",
+      "frase": "I've already decided: I [am going to visit] my friends this weekend.",
+      "pistas": [
+        "visit"
+      ],
+      "errores": [
+        "will visit"
+      ],
+      "explicacion": "'Going to' se usa para expresar planes ya decididos, no decisiones espontáneas (para eso usamos 'will')."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Completa con el lugar:",
+      "frase": "I go to the [library] to read books, to the [park] to play sports and to the [museum] to see paintings.",
+      "pistas": [
+        "biblioteca",
+        "parque",
+        "museo"
+      ],
+      "explicacion": "library (biblioteca) para leer, park (parque) para deportes, museum (museo) para ver arte."
+    }
+  ],
+  "orden": 24
+}

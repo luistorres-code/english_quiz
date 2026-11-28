@@ -1,0 +1,33 @@
+{
+  "id": "either_neither_so_b1",
+  "titulo": null,
+  "enunciado": "Read the conversation and answer the questions:",
+  "texto": [
+    "A: 'I love traveling to new places.' B: 'So do I! I've been to either Europe or Asia every summer.'",
+    "A: 'I haven't been to Africa yet.' B: 'Neither have I, but I'd love to go.'",
+    "A: 'I can't decide between Thailand or Vietnam for my next trip.' B: 'Either choice would be amazing. I visited neither country last year, but both are on my list.'"
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "How does person B agree with 'I love traveling'?",
+      "formato": "elegir",
+      "opciones": [
+        "Neither do I",
+        "So do I",
+        "Either do I"
+      ],
+      "respuesta": "So do I"
+    },
+    {
+      "id": "2",
+      "pregunta": "What word is used to agree with the negative statement about Africa?",
+      "formato": "responder",
+      "respuesta": [
+        "Neither"
+      ]
+    }
+  ],
+  "nivel": "B1",
+  "fuente": "Either, Neither, So - Agreement and Alternatives B1"
+}

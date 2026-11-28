@@ -1,0 +1,454 @@
+{
+  "id": "may_might_could_b1",
+  "titulo": "May, Might, Could - Modal Verbs B1",
+  "descripcion": "Domina los verbos modales MAY, MIGHT y COULD. Aprende a expresar posibilidad, probabilidad, permisos y peticiones corteses en diferentes contextos.",
+  "nivel": "B1",
+  "punto": "may_might_could",
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa: expresa posibilidad",
+      "frase": "It [may|might|could] rain tomorrow.",
+      "errores": [
+        "must",
+        "should"
+      ],
+      "explicacion": "'May' expresses possibility without certainty. 'Must' expresses strong certainty, and 'should' expresses expectation or advice.",
+      "pista": "Think about which modal expresses something that is possible but not certain."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete with the appropriate modal verb:",
+      "frase": "You [could|might] try calling him later.",
+      "pistas": [
+        "modal for ability/suggestion"
+      ],
+      "explicacion": "'Could' is used here to make a polite suggestion. It's softer than 'should' and expresses a possible option."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa: la forma más formal de pedir permiso",
+      "frase": "[May] I use your phone?",
+      "errores": [
+        "Can",
+        "Will"
+      ],
+      "explicacion": "'May I' is the most formal and polite way to ask for permission. 'Can I' is more casual, and 'Will I' is not used for permission.",
+      "pista": "Consider which modal is traditionally considered most formal and polite."
+    },
+    {
+      "id": "4",
+      "formato": "responder",
+      "pregunta": "What modal verb expresses past ability? (e.g., When I was young, I _____ run very fast.)",
+      "respuesta": [
+        "could"
+      ],
+      "explicacion": "'Could' is the past form of 'can' and expresses past ability. Example: 'When I was young, I could run very fast.'"
+    },
+    {
+      "id": "5",
+      "formato": "ordenar",
+      "enunciado": "Arrange these words to form a polite request:",
+      "palabras": [
+        "you",
+        "could",
+        "me",
+        "help",
+        "please",
+        "?"
+      ],
+      "respuesta": [
+        "Could you help me please ?"
+      ],
+      "explicacion": "Polite requests with 'could' follow the pattern: Could + subject + main verb + object + please + ?"
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Express weak possibility:",
+      "frase": "She [might|may|could] be at home, but I'm not sure.",
+      "pistas": [
+        "weak possibility"
+      ],
+      "explicacion": "'Might' expresses weak possibility - something that could happen but is uncertain or unlikely."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa con el modal de posibilidad más fuerte (may, might o could)",
+      "frase": "He [may] come to the party.",
+      "errores": [
+        "might",
+        "could"
+      ],
+      "explicacion": "'May' expresses stronger possibility than 'might' or 'could'. The order from strongest to weakest is: may > might/could.",
+      "pista": "Compare the strength of possibility between these three modals."
+    },
+    {
+      "id": "8",
+      "formato": "responder",
+      "pregunta": "Complete: '_____ I borrow your pen?' (most formal)",
+      "respuesta": [
+        "may"
+      ],
+      "explicacion": "'May I' is the most formal way to ask for permission, more formal than 'can I' or 'could I'."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Express a polite suggestion:",
+      "frase": "You [could|might] ask your teacher for help.",
+      "pistas": [
+        "polite suggestion"
+      ],
+      "explicacion": "'Could' is used to make polite suggestions. It's gentler than 'should' and presents an option rather than advice."
+    },
+    {
+      "id": "10",
+      "formato": "ordenar",
+      "enunciado": "Create a sentence expressing formal permission:",
+      "palabras": [
+        "students",
+        "may",
+        "the",
+        "library",
+        "use",
+        "after",
+        "hours"
+      ],
+      "respuesta": [
+        "Students may use the library after hours"
+      ],
+      "explicacion": "When giving formal permission: Subject + may + main verb + object/complement."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Express past ability:",
+      "frase": "When I lived in France, I [could] speak French fluently.",
+      "pistas": [
+        "past ability"
+      ],
+      "explicacion": "'Could' expresses past ability - something you were able to do in the past but may not be able to do now."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Completa: la forma más formal (entrevista de trabajo)",
+      "frase": "[May] I ask about the salary?",
+      "errores": [
+        "Can",
+        "Might"
+      ],
+      "explicacion": "'May I' is the most formal and appropriate for professional situations like job interviews.",
+      "pista": "Consider which modal sounds most professional and formal."
+    },
+    {
+      "id": "13",
+      "formato": "responder",
+      "pregunta": "Which is more polite for requests: 'can' or 'could'?",
+      "respuesta": [
+        "could",
+        "could is more polite"
+      ],
+      "explicacion": "'Could' is more polite than 'can' for requests. 'Could you help me?' sounds more polite than 'Can you help me?'"
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Express uncertainty about the future:",
+      "frase": "The weather [might|may|could] be better tomorrow.",
+      "pistas": [
+        "uncertainty/weak possibility"
+      ],
+      "explicacion": "'Might' expresses uncertainty about future events - something that could possibly happen but you're not confident about it."
+    },
+    {
+      "id": "15",
+      "formato": "ordenar",
+      "enunciado": "Form a sentence expressing past ability:",
+      "palabras": [
+        "years",
+        "could",
+        "ago",
+        "play",
+        "piano",
+        "I",
+        "the"
+      ],
+      "respuesta": [
+        "I could play the piano years ago"
+      ],
+      "explicacion": "Past ability with 'could': Subject + could + main verb + object + time expression."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Make a polite request:",
+      "frase": "[Could|Would] you please turn down the music?",
+      "pistas": [
+        "polite request"
+      ],
+      "explicacion": "'Could you please' is a very polite way to make requests. It's more formal than 'can you' and shows respect for the other person."
+    },
+    {
+      "id": "17",
+      "formato": "responder",
+      "pregunta": "Which modal is best for expressing something that is possible but not very likely?",
+      "respuesta": [
+        "might"
+      ],
+      "explicacion": "'Might' expresses weak possibility - something that could happen but probably won't, or something you're not confident about."
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Completa: regla formal (prohibición)",
+      "frase": "Students [may] not use mobile phones during exams.",
+      "errores": [
+        "could",
+        "might"
+      ],
+      "explicacion": "'May not' is used for formal prohibitions and rules. It's more formal than 'cannot' or 'must not' in official contexts.",
+      "pista": "Think about which modal is used for formal rules and regulations."
+    },
+    {
+      "id": "19",
+      "formato": "completar",
+      "enunciado": "Completa: prohibición formal",
+      "frase": "You [may] not smoke in this building.",
+      "errores": [
+        "might",
+        "could"
+      ],
+      "explicacion": "'May not' is used for formal prohibitions and official rules. 'Might not' expresses weak negative possibility, and 'could not' expresses impossibility or past inability.",
+      "pista": "Think about which modal is used for official rules and prohibitions."
+    },
+    {
+      "id": "20",
+      "formato": "completar",
+      "enunciado": "Express that something is unlikely to happen:",
+      "frase": "She [might not|may not] come to the meeting today.",
+      "pistas": [
+        "weak negative possibility"
+      ],
+      "explicacion": "'Might not' expresses weak negative possibility - it's unlikely but not impossible that she will come."
+    },
+    {
+      "id": "21",
+      "formato": "responder",
+      "pregunta": "What's the contraction of 'could not'?",
+      "respuesta": [
+        "couldn't"
+      ],
+      "explicacion": "'Could not' contracts to 'couldn't'. This is commonly used to express past inability or present impossibility."
+    },
+    {
+      "id": "22",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "I [couldn't] find my keys anywhere yesterday.",
+      "errores": [
+        "may not",
+        "might not"
+      ],
+      "explicacion": "'Couldn't' expresses past inability. 'May not' and 'might not' don't work with past time expressions like 'yesterday'.",
+      "pista": "This is about past inability to do something."
+    },
+    {
+      "id": "23",
+      "formato": "ordenar",
+      "enunciado": "Create a sentence about past inability:",
+      "palabras": [
+        "couldn't",
+        "I",
+        "the",
+        "answer",
+        "find",
+        "to",
+        "problem",
+        "the"
+      ],
+      "respuesta": [
+        "I couldn't find the answer to the problem"
+      ],
+      "explicacion": "Past inability with 'couldn't': Subject + couldn't + main verb + object/complement."
+    },
+    {
+      "id": "24",
+      "formato": "completar",
+      "enunciado": "Express a formal rule (prohibition):",
+      "frase": "Visitors [may not] enter this area without permission.",
+      "pistas": [
+        "formal prohibition"
+      ],
+      "explicacion": "'May not' is used for formal prohibitions, especially in official contexts like rules, regulations, and signs."
+    },
+    {
+      "id": "25",
+      "formato": "completar",
+      "enunciado": "Completa: la posibilidad negativa más fuerte",
+      "frase": "He [may] not come.",
+      "errores": [
+        "might",
+        "could"
+      ],
+      "explicacion": "'May not' expresses stronger negative possibility than 'might not'. 'Could not' in this context would mean impossibility, not just possibility.",
+      "pista": "Compare the strength of negative possibility between these modals."
+    },
+    {
+      "id": "26",
+      "formato": "responder",
+      "pregunta": "Which negative modal expresses the weakest possibility that something won't happen?",
+      "respuesta": [
+        "might not"
+      ],
+      "explicacion": "'Might not' expresses the weakest negative possibility - there's a small chance it won't happen, but it's not very confident."
+    },
+    {
+      "id": "27",
+      "formato": "completar",
+      "enunciado": "Express present impossibility:",
+      "frase": "This [couldn't|can't] be the right address - the building doesn't exist.",
+      "pistas": [
+        "impossibility"
+      ],
+      "explicacion": "'Couldn't' can express present impossibility or strong disbelief about something that seems impossible."
+    },
+    {
+      "id": "28",
+      "formato": "completar",
+      "enunciado": "Completa con el modal de posibilidad débil (no 'may')",
+      "frase": "It's very unlikely, but she [might|could] call tonight.",
+      "explicacion": "'Might' expresa una posibilidad MÁS DÉBIL que 'may', no más fuerte. Ambos expresan posibilidad, pero 'might' sugiere que es menos probable.",
+      "pista": "Posibilidad pequeña."
+    },
+    {
+      "id": "29",
+      "formato": "traducir",
+      "es": "¿Puedo abrir la ventana? (muy formal)",
+      "respuesta": [
+        "May I open the window?"
+      ],
+      "explicacion": "May: permiso formal y posibilidad. Es el modal más formal para pedir permiso.",
+      "pista": "El modal más formal para pedir permiso."
+    },
+    {
+      "id": "30",
+      "formato": "completar",
+      "enunciado": "Completa: habilidad en el pasado",
+      "frase": "My grandfather [could] speak four languages when he was young.",
+      "explicacion": "Could: habilidad en el pasado y peticiones corteses."
+    },
+    {
+      "id": "31",
+      "formato": "completar",
+      "enunciado": "Completa: sugerencia (presente/futuro, no pasado)",
+      "frase": "We [could] go to the cinema tonight if you like.",
+      "explicacion": "'Could' no solo habla del pasado: también sirve para peticiones corteses, sugerencias y situaciones hipotéticas."
+    },
+    {
+      "id": "32",
+      "formato": "traducir",
+      "es": "¿Podrías abrir la ventana?",
+      "respuesta": [
+        "Could you open the window?",
+        "Could you open the window, please?"
+      ],
+      "explicacion": "Petición cortés: Could you + verbo…?"
+    },
+    {
+      "id": "33",
+      "formato": "traducir",
+      "es": "Puede que sea caro.",
+      "respuesta": [
+        "It may be expensive.",
+        "It might be expensive.",
+        "It could be expensive."
+      ],
+      "explicacion": "Posibilidad: may / might / could + verbo base."
+    },
+    {
+      "id": "34",
+      "formato": "traducir",
+      "es": "Sabía nadar cuando tenía cinco años.",
+      "respuesta": [
+        "I could swim when I was five.",
+        "I could swim when I was 5.",
+        "I was able to swim when I was five.",
+        "I was able to swim when I was 5.",
+        "I knew how to swim when I was five.",
+        "I knew how to swim when I was 5."
+      ],
+      "explicacion": "Habilidad en el pasado: could + verbo base.",
+      "pista": "Usa could."
+    },
+    {
+      "id": "35",
+      "formato": "traducir",
+      "es": "Quizás quieras revisarlo. (sugerencia suave)",
+      "respuesta": [
+        "You might want to check it.",
+        "You may want to check it.",
+        "You might want to check."
+      ],
+      "explicacion": "'You might want to…' es una sugerencia suave y educada.",
+      "pista": "You might want to…"
+    },
+    {
+      "id": "36",
+      "formato": "corregir",
+      "enunciado": "Corrige la petición",
+      "incorrecta": "May you help me?",
+      "respuesta": [
+        "Could you help me?",
+        "Can you help me?",
+        "Would you help me?"
+      ],
+      "explicacion": "'May' no se usa para pedirle algo a otra persona ('May you…?'). Usa 'Could you help me?' o 'Can you help me?'. 'May I…?' es para pedir permiso."
+    },
+    {
+      "id": "37",
+      "formato": "completar",
+      "enunciado": "Completa: dar permiso (aquí 'might' no sirve)",
+      "frase": "Students [may|can] leave early on Fridays.",
+      "explicacion": "'May' y 'might' no siempre son intercambiables: para permiso se usa 'may', no 'might'. Además 'may' es más fuerte y formal."
+    },
+    {
+      "id": "38",
+      "formato": "completar",
+      "enunciado": "Completa: sugerencia suave",
+      "frase": "If you're bored, you [could] read a book.",
+      "explicacion": "Para hacer una sugerencia suave: You could + verbo base."
+    },
+    {
+      "id": "39",
+      "formato": "completar",
+      "enunciado": "Completa: primero una prohibición formal, luego una posibilidad negativa débil",
+      "frase": "Passengers [may not|must not] smoke on the plane. The flight [might not|may not] leave on time because of the fog.",
+      "pistas": [
+        "prohibición formal",
+        "quizás no"
+      ],
+      "explicacion": "'May not' puede significar prohibición o posibilidad negativa. 'Might not' solo expresa posibilidad negativa débil (poco probable). No significan siempre lo mismo."
+    },
+    {
+      "id": "40",
+      "formato": "completar",
+      "enunciado": "Completa: incapacidad en el pasado",
+      "frase": "I [couldn't] sleep last night because of the noise.",
+      "explicacion": "May not: prohibición formal; Might not: posibilidad negativa débil; Could not: incapacidad pasada o imposibilidad."
+    },
+    {
+      "id": "41",
+      "formato": "completar",
+      "enunciado": "Completa: imposibilidad en el presente",
+      "frase": "This meal is delicious, but I [couldn't] eat another bite!",
+      "explicacion": "'Couldn't' no es solo pasado: puede expresar incapacidad pasada ('I couldn't swim when I was young') o imposibilidad presente ('I couldn't eat another bite')."
+    }
+  ],
+  "orden": 12
+}

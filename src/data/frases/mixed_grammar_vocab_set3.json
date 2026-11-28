@@ -1,0 +1,333 @@
+{
+  "id": "mixed_grammar_vocab_set3",
+  "titulo": "Set de Ejercicios Mixtos 3 - Gramática y Vocabulario",
+  "descripcion": "Tercera colección de ejercicios variados que consolida todos los temas: obligación, preferencias, make/do, deducciones modales, adjetivos descriptivos, phrasal verbs, palabras confusas y vocabulario laboral.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Complete the conversation with the correct words:",
+      "frase": "A: You [look|seem] worried. What's wrong? B: I [have to] finish this project tonight, but I'm [exhausted]. A: You [should] take a break. It [can't] be that urgent.",
+      "pistas": [
+        "expresión facial",
+        "obligación externa",
+        "muy cansado",
+        "consejo",
+        "imposibilidad"
+      ],
+      "explicacion": "Esta conversación combina expresiones faciales, obligación, adjetivos descriptivos, consejos y deducciones.",
+      "pista": "Piensa en el contexto de cada parte de la conversación."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete with the work-related noun:",
+      "frase": "The company offers excellent training and [development] opportunities for its employees.",
+      "pistas": [
+        "desarrollo profesional"
+      ],
+      "pista": "¿Cuál es el sustantivo derivado de 'develop'?"
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa con la deducción negativa más fuerte:",
+      "frase": "That [can't|couldn't] be right - I just checked the data.",
+      "errores": [
+        "might not",
+        "shouldn't"
+      ],
+      "explicacion": "'Can't' expresa impossibilidad o deducción negativa muy fuerte.",
+      "pista": "¿Qué modal expresa que algo es imposible?"
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa con make o do (crear algo):",
+      "frase": "Let's [make] a plan for the weekend.",
+      "errores": [
+        "do",
+        "take"
+      ],
+      "explicacion": "'Make' se usa para crear o producir planes, decisiones, etc.",
+      "pista": "¿Qué verbo usamos para crear o producir algo?"
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Express strong preference:",
+      "frase": "I'd [rather] work part-time than full-time.",
+      "pistas": [
+        "preferencia"
+      ],
+      "pista": "'Would rather' expresa preferencia fuerte entre dos opciones."
+    },
+    {
+      "id": "6",
+      "formato": "responder",
+      "pregunta": "What phrasal verb means 'to become friends again after an argument'?",
+      "respuesta": [
+        "make up",
+        "make up with each other"
+      ],
+      "explicacion": "'Make up' significa reconciliarse o volver a ser amigos después de una pelea."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "You [should|ought to] exercise regularly if you want to stay healthy.",
+      "errores": [
+        "would rather",
+        "had better"
+      ],
+      "explicacion": "'Should' expresa recomendación para la salud.",
+      "pista": "¿Qué modal se usa para dar consejos generales sobre salud?"
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Complete the deduction about ability:",
+      "frase": "She speaks perfect French - she [must have] lived in France.",
+      "pistas": [
+        "deducción pasada"
+      ],
+      "pista": "Usa 'must have' + participio para deducciones sobre experiencias pasadas."
+    },
+    {
+      "id": "9",
+      "formato": "ordenar",
+      "enunciado": "Arrange the words to form a strong recommendation:",
+      "palabras": [
+        "better",
+        "you",
+        "had",
+        "that",
+        "medicine",
+        "take"
+      ],
+      "respuesta": [
+        "you had better take that medicine"
+      ],
+      "explicacion": "La estructura es: You had better + infinitive (sin 'to')."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Complete with the extreme adjective for size:",
+      "frase": "Their new house is [huge] - it has eight bedrooms!",
+      "pistas": [
+        "enorme"
+      ],
+      "pista": "'Huge' expresa un tamaño mucho mayor que 'big'."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Completa con make o do:",
+      "frase": "I need to [do] some homework tonight.",
+      "errores": [
+        "make",
+        "take"
+      ],
+      "explicacion": "'Do homework' es la expresión correcta con 'do'.",
+      "pista": "¿Qué verbo va con actividades como homework, exercises, work?"
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Complete the possibility:",
+      "frase": "It's cloudy - it [may|might|could] rain later.",
+      "pistas": [
+        "posibilidad"
+      ],
+      "pista": "'May' expresa posibilidad moderada basada en evidencia visible."
+    },
+    {
+      "id": "13",
+      "formato": "responder",
+      "pregunta": "What phrasal verb means 'to tolerate or endure something difficult'?",
+      "respuesta": [
+        "put up with",
+        "tolerate",
+        "endure"
+      ],
+      "explicacion": "'Put up with' significa tolerar algo molesto o difícil de soportar."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "Students [must] not use their phones during the exam.",
+      "errores": [
+        "don't have to",
+        "needn't"
+      ],
+      "explicacion": "'Must not' expresa prohibición estricta en reglas de examen.",
+      "pista": "¿Qué expresa prohibición completa en reglas de examen?"
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Express work-related success:",
+      "frase": "Her [promotion] to manager was well-deserved.",
+      "pistas": [
+        "ascenso"
+      ],
+      "pista": "¿Cuál es el sustantivo derivado de 'promote'?"
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "The exam was really difficult. I [might have|may have|could have] failed.",
+      "errores": [
+        "must have",
+        "can't have"
+      ],
+      "explicacion": "'Might have' expresa posibilidad sobre resultado pasado incierto.",
+      "pista": "El hablante no está seguro del resultado. ¿Qué modal expresa incertidumbre sobre el pasado?",
+      "pistas": [
+        "posibilidad en el pasado"
+      ]
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Completa con 'could': habilidad en el pasado",
+      "frase": "When I was five, I [could] already swim.",
+      "pistas": [
+        "podía"
+      ],
+      "errores": [
+        "can",
+        "might"
+      ],
+      "explicacion": "'Could' expresa habilidad pasada ('I could swim when I was 5') y posibilidad presente ('It could rain today')."
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Completa: posibilidad en el presente",
+      "frase": "Take an umbrella - it [could|might|may] rain today.",
+      "pistas": [
+        "posibilidad"
+      ],
+      "explicacion": "'Could' también expresa posibilidad presente o futura ('It could rain today'), igual que 'might' y 'may'."
+    },
+    {
+      "id": "19",
+      "formato": "completar",
+      "enunciado": "Completa con un adjetivo extremo (angry):",
+      "frase": "When he saw the broken window, he was absolutely [furious].",
+      "pistas": [
+        "furioso"
+      ],
+      "explicacion": "'Furious' es la forma extrema de 'angry'. Con adjetivos extremos usamos 'absolutely', no 'very'."
+    },
+    {
+      "id": "20",
+      "formato": "completar",
+      "enunciado": "Completa con un adjetivo extremo (small):",
+      "frase": "My flat is [tiny] - there is only one room.",
+      "pistas": [
+        "diminuto"
+      ],
+      "explicacion": "'Tiny' es la forma extrema de 'small'."
+    },
+    {
+      "id": "21",
+      "formato": "completar",
+      "enunciado": "Completa con un adjetivo extremo (hot):",
+      "frase": "Open the window, it's [boiling] in here!",
+      "pistas": [
+        "hirviendo"
+      ],
+      "explicacion": "'Boiling' es la forma extrema de 'hot' cuando hablamos de temperatura."
+    },
+    {
+      "id": "22",
+      "formato": "completar",
+      "enunciado": "Completa con un adjetivo extremo (cold):",
+      "frase": "Put your coat on, it's [freezing] outside!",
+      "pistas": [
+        "helado"
+      ],
+      "explicacion": "'Freezing' es la forma extrema de 'cold'."
+    },
+    {
+      "id": "23",
+      "formato": "corregir",
+      "enunciado": "Corrige el error ('advice' es incontable):",
+      "incorrecta": "Can you give me an advice?",
+      "respuesta": [
+        "Can you give me some advice?",
+        "Can you give me a piece of advice?",
+        "Can you give me advice?"
+      ],
+      "explicacion": "Como es incontable, decimos 'some advice' o 'a piece of advice', pero no 'an advice'."
+    },
+    {
+      "id": "24",
+      "formato": "corregir",
+      "enunciado": "Corrige el error ('information' es incontable):",
+      "incorrecta": "I need an information about the train times.",
+      "respuesta": [
+        "I need some information about the train times.",
+        "I need information about the train times.",
+        "I need a piece of information about the train times."
+      ],
+      "explicacion": "Como es incontable, decimos 'some information' pero no 'an information' ni 'informations'."
+    },
+    {
+      "id": "25",
+      "formato": "completar",
+      "enunciado": "Completa con la persona y la actividad (manage):",
+      "frase": "The hotel [manager] is responsible for the [management] of fifty employees.",
+      "pistas": [
+        "la persona que dirige",
+        "la actividad de dirigir"
+      ],
+      "explicacion": "'Management' es el sustantivo que describe la actividad de dirigir; 'manager' es la persona que dirige."
+    },
+    {
+      "id": "26",
+      "formato": "completar",
+      "enunciado": "Completa con un adjetivo de entusiasmo:",
+      "frase": "I'm [delighted|pleased|glad] to meet you.",
+      "pistas": [
+        "encantado"
+      ],
+      "explicacion": "'I'm delighted to meet you' y 'I'm pleased to meet you' son correctas, pero 'delighted' expresa más entusiasmo que 'pleased'."
+    },
+    {
+      "id": "27",
+      "formato": "completar",
+      "enunciado": "Completa con salary o wages:",
+      "frase": "Factory workers get weekly [wages] based on the hours they work, while managers get a fixed monthly [salary].",
+      "pistas": [
+        "paga por horas",
+        "sueldo fijo"
+      ],
+      "explicacion": "Salary es pago fijo mensual o anual; wages se calculan por horas o días trabajados.",
+      "pista": "Piensa en cómo se calcula cada tipo de pago."
+    },
+    {
+      "id": "28",
+      "formato": "completar",
+      "enunciado": "Completa: 'would rather' + pasado para hablar de otra persona",
+      "frase": "I'd rather you [didn't smoke] in the house.",
+      "pistas": [
+        "not smoke"
+      ],
+      "errores": [
+        "don't smoke",
+        "not smoke"
+      ],
+      "explicacion": "Con 'would rather' + otra persona usamos pasado: 'I'd rather you didn't smoke here'."
+    }
+  ],
+  "orden": 41
+}

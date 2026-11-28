@@ -1,0 +1,183 @@
+{
+  "id": "conversation_domination",
+  "titulo": "Dominando la Conversación",
+  "descripcion": "¡Hora de pulir tus habilidades! Practica la voz pasiva y los pronombres relativos para sonar más natural. También revisaremos frases comunes y vocabulario interesante.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa en voz pasiva con 'take'",
+      "frase": "The photo [was taken] in 1990.",
+      "errores": [
+        "took",
+        "is taken"
+      ],
+      "pista": "Recuerda la estructura de la voz pasiva en pasado (objeto + 'was/were' + participio pasado)."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa la oración con 'who' o 'which'.",
+      "frase": "This is the book [which|that] I told you about.",
+      "pista": "Usa 'which' para referirte a objetos."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "pista": "El modal se usa para expresar una prohibición u obligación fuerte.",
+      "enunciado": "Completa con un verbo modal de prohibición",
+      "frase": "I'm sorry, but you [must|may|can] not park here."
+    },
+    {
+      "id": "4",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una oración correcta en voz pasiva.",
+      "palabras": [
+        "The building",
+        "was damaged",
+        "last month",
+        "by the tsunami."
+      ],
+      "respuesta": [
+        "The building was damaged by the tsunami last month"
+      ],
+      "explicacion": "En voz pasiva, la estructura típica es: Sujeto + was/were + participio pasado + by + agente + tiempo."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Elige el pronombre relativo correcto",
+      "frase": "That’s the building [where] we work.",
+      "errores": [
+        "who",
+        "which"
+      ],
+      "pista": "La palabra que buscas se refiere a un lugar ('the building')."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa con 'too' o 'enough'",
+      "frase": "He is not fast [enough] to win the race.",
+      "pista": "Usa 'enough' después del adjetivo para indicar que algo es suficiente."
+    },
+    {
+      "id": "7",
+      "formato": "responder",
+      "pregunta": "Completa la oración: 'The letter was ____________ by the postman.' (verbo 'deliver' en voz pasiva)",
+      "respuesta": [
+        "delivered"
+      ],
+      "pista": "El verbo en voz pasiva va en participio pasado."
+    },
+    {
+      "id": "8",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una pregunta coherente",
+      "palabras": [
+        "What",
+        "do",
+        "you",
+        "like",
+        "to",
+        "do",
+        "?"
+      ],
+      "respuesta": [
+        "What do you like to do ?"
+      ],
+      "explicacion": "La pregunta correcta es 'What do you like to do?' siguiendo la estructura: Question word + auxiliary + subject + main verb + complement + ?"
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Elige la mejor opción",
+      "frase": "He is a technician [who|that] fixes computers.",
+      "errores": [
+        "where",
+        "which"
+      ],
+      "pista": "'Who' se usa para referirse a personas."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa con la expresión que significa 'tan pronto como'",
+      "frase": "I will call you [as soon as] I arrive home.",
+      "pista": "Esta frase significa 'tan pronto como' y se usa para unir dos acciones en el futuro."
+    },
+    {
+      "id": "11",
+      "formato": "responder",
+      "pregunta": "A synonym of 'ridiculous' (starts with 'a'):",
+      "respuesta": [
+        "absurd"
+      ],
+      "explicacion": "ridiculous = absurd: muy tonto o ilógico."
+    },
+    {
+      "id": "12",
+      "formato": "responder",
+      "pregunta": "A synonym of 'flaw' (starts with 'd'):",
+      "respuesta": [
+        "defect",
+        "a defect"
+      ],
+      "explicacion": "flaw = defect: un defecto o imperfección."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Completa con un sinónimo de 'examine'",
+      "frase": "Before signing, the lawyers will [scrutinize|scrutinise] every page of the contract.",
+      "pista": "Examinar a fondo (empieza por 's').",
+      "explicacion": "scrutinize = examine carefully."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Da un consejo fuerte (hay consecuencias si no lo sigues)",
+      "frase": "The storm is coming. You [had better] leave now, or you'll get wet.",
+      "pista": "Más fuerte que should: «más te vale».",
+      "explicacion": "'Had better' implica que hay consecuencias si no se sigue el consejo, por lo que es más fuerte que 'should'."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Completa la expresión (poner mucho esfuerzo y entusiasmo en algo)",
+      "frase": "I love this new project. I can really get my [teeth] into it.",
+      "pista": "Dientes.",
+      "explicacion": "'Get your teeth into something' significa poner mucho esfuerzo y entusiasmo en algo, no falta de interés."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Completa la expresión (me molesta / me saca de quicio)",
+      "frase": "The noise from my neighbours drives me up the [wall].",
+      "pista": "Pared.",
+      "explicacion": "'Drive me up the wall' = annoy or irritate me."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Completa la expresión (pasarlo en grande)",
+      "frase": "We had a [whale] of a time at the party!",
+      "pista": "Un animal muy grande del mar.",
+      "explicacion": "'Have a whale of a time' = have a great time."
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Completa con quien recibe y quien envía",
+      "frase": "The [recipient] of a letter is the person who receives it, and the [sender] is the person who sends it.",
+      "pistas": [
+        "destinatario",
+        "remitente"
+      ],
+      "explicacion": "El 'recipient' es la persona que recibe algo; el 'sender' es quien lo envía."
+    }
+  ],
+  "orden": 23
+}

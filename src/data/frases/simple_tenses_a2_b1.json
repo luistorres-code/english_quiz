@@ -1,0 +1,343 @@
+{
+  "id": "simple_tenses_a2_b1",
+  "titulo": "Simple Tenses - Present, Past & Future A2/B1",
+  "descripcion": "Domina los tres tiempos simples fundamentales del inglés: Presente Simple, Pasado Simple y Futuro Simple. Aprende estructuras, usos y diferencias entre estos tiempos básicos.",
+  "nivel": "A2-B1",
+  "punto": "simple_tenses",
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa en presente simple",
+      "frase": "She [works] every day.",
+      "errores": [
+        "is working",
+        "will work"
+      ],
+      "explicacion": "'She works every day' is present simple, showing a habit. 'Is working' is present continuous, 'will work' is future simple.",
+      "pista": "Present simple expresses habits and general truths.",
+      "pistas": [
+        "work"
+      ]
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete with present simple:",
+      "frase": "The sun [rises] in the east every morning.",
+      "pistas": [
+        "present simple 3rd person"
+      ],
+      "explicacion": "Present simple with 3rd person singular (the sun) adds 's': rise → rises. This expresses a general truth."
+    },
+    {
+      "id": "3",
+      "formato": "responder",
+      "pregunta": "What auxiliary verb do we use for future simple?",
+      "respuesta": [
+        "will"
+      ],
+      "explicacion": "Future simple uses 'will' + base verb: I will go, she will study, they will arrive."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Complete with past simple:",
+      "frase": "Yesterday, I [visited] my grandmother.",
+      "pistas": [
+        "past simple regular verb"
+      ],
+      "explicacion": "Past simple of regular verb 'visit' is 'visited' (visit + ed). Past simple shows completed actions in the past."
+    },
+    {
+      "id": "5",
+      "formato": "ordenar",
+      "enunciado": "Form a negative sentence in present simple:",
+      "palabras": [
+        "don't",
+        "I",
+        "like",
+        "coffee"
+      ],
+      "respuesta": [
+        "I don't like coffee"
+      ],
+      "explicacion": "Present simple negative: I/you/we/they + don't + base verb. He/she/it + doesn't + base verb."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa en futuro simple",
+      "frase": "I will [go] tomorrow.",
+      "errores": [
+        "going",
+        "to go"
+      ],
+      "explicacion": "Future simple: will + base verb (go, not going or to go). 'I will go tomorrow' is correct.",
+      "pista": "Future simple: will + base form of verb."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Complete the question in past simple:",
+      "frase": "[Did] you see the movie last night?",
+      "pistas": [
+        "past simple auxiliary"
+      ],
+      "explicacion": "Past simple questions use 'Did' + subject + base verb. 'Did you see' not 'Did you saw.'"
+    },
+    {
+      "id": "8",
+      "formato": "responder",
+      "pregunta": "What's the negative form of 'She will come'?",
+      "respuesta": [
+        "She will not come",
+        "She won't come"
+      ],
+      "explicacion": "Future simple negative: will not (won't) + base verb. 'She will not come' or 'She won't come.'"
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "He [goes] to school every day.",
+      "errores": [
+        "go",
+        "going"
+      ],
+      "explicacion": "Present simple 3rd person singular: he/she/it + verb + s/es. 'He goes' (go + es).",
+      "pista": "Present simple with he/she/it adds 's' or 'es'."
+    },
+    {
+      "id": "10",
+      "formato": "ordenar",
+      "enunciado": "Make a question in future simple:",
+      "palabras": [
+        "Will",
+        "you",
+        "help",
+        "me",
+        "?"
+      ],
+      "respuesta": [
+        "Will you help me ?"
+      ],
+      "explicacion": "Future simple question: Will + subject + base verb + complement + ?"
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Express a general truth:",
+      "frase": "Water [boils] at 100 degrees Celsius.",
+      "pistas": [
+        "general truth"
+      ],
+      "explicacion": "Present simple expresses general truths and scientific facts. 'Water boils' (3rd person singular + s)."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Completa en pasado simple (write)",
+      "frase": "I [wrote] a letter yesterday.",
+      "errores": [
+        "write",
+        "will write"
+      ],
+      "explicacion": "'I wrote a letter' (past simple) shows a completed past action. Present and future don't show completion in the past.",
+      "pista": "Past simple shows completed past actions."
+    },
+    {
+      "id": "13",
+      "formato": "responder",
+      "pregunta": "What's the base form of 'bought'?",
+      "respuesta": [
+        "buy"
+      ],
+      "explicacion": "'Buy' is the base form. Past simple: bought (irregular). Future: will buy. Present: buy/buys."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Complete with future simple:",
+      "frase": "Next year, we [will travel] to Europe.",
+      "pistas": [
+        "future simple"
+      ],
+      "explicacion": "Future simple: will + base verb. 'Will travel' expresses a future plan or intention."
+    },
+    {
+      "id": "15",
+      "formato": "ordenar",
+      "enunciado": "Form a negative in past simple:",
+      "palabras": [
+        "didn't",
+        "They",
+        "arrive",
+        "on",
+        "time"
+      ],
+      "respuesta": [
+        "They didn't arrive on time"
+      ],
+      "explicacion": "Past simple negative: Subject + didn't + base verb. 'They didn't arrive' (not 'didn't arrived')."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "Last summer, they [went] to the beach every weekend.",
+      "errores": [
+        "go",
+        "will go"
+      ],
+      "explicacion": "'Last summer' requires past simple. 'Went' is the past form of 'go.' Even repeated past actions use past simple.",
+      "pista": "'Last summer' indicates past time."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Express a future prediction:",
+      "frase": "I think it [will rain] tomorrow.",
+      "pistas": [
+        "future prediction"
+      ],
+      "explicacion": "Future simple with 'will' expresses predictions and opinions about the future. 'Will rain' shows a prediction."
+    },
+    {
+      "id": "18",
+      "formato": "responder",
+      "pregunta": "What auxiliary do we use for present simple questions with 'I/you/we/they'?",
+      "respuesta": [
+        "do"
+      ],
+      "explicacion": "Present simple questions: Do (I/you/we/they) or Does (he/she/it) + subject + base verb."
+    },
+    {
+      "id": "19",
+      "formato": "completar",
+      "enunciado": "Complete the present simple negative:",
+      "frase": "She [doesn't like] spicy food.",
+      "pistas": [
+        "3rd person negative"
+      ],
+      "explicacion": "Present simple negative 3rd person: doesn't + base verb. 'She doesn't like' (not 'don't like')."
+    },
+    {
+      "id": "20",
+      "formato": "completar",
+      "enunciado": "Completa en futuro simple (predicción o decisión)",
+      "frase": "I [will] probably study tonight.",
+      "explicacion": "'Will probably study' shows a future intention/prediction. 'Going to' would show a planned intention, present simple shows habit.",
+      "pista": "Future simple with 'will' often shows spontaneous decisions or predictions."
+    },
+    {
+      "id": "21",
+      "formato": "corregir",
+      "enunciado": "Corrige el verbo",
+      "incorrecta": "Yesterday I seed my friends at the park.",
+      "respuesta": [
+        "Yesterday I saw my friends at the park."
+      ],
+      "explicacion": "El pasado simple no siempre termina en -ed: hay verbos regulares (walk → walked) e irregulares (go → went, see → saw)."
+    },
+    {
+      "id": "22",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado de 'go'",
+      "frase": "We [went] to Paris last year.",
+      "errores": [
+        "goed",
+        "gone"
+      ],
+      "explicacion": "'Go' es irregular: go → went (pasado simple), gone (participio). 'Goed' no existe.",
+      "pista": "'Go' es irregular."
+    },
+    {
+      "id": "23",
+      "formato": "completar",
+      "enunciado": "Completa con el tiempo que pide la expresión temporal",
+      "frase": "My brother [plays] tennis every Saturday.",
+      "pistas": [
+        "play"
+      ],
+      "explicacion": "Presente simple: every day, usually, always…"
+    },
+    {
+      "id": "24",
+      "formato": "completar",
+      "enunciado": "Completa con el tiempo que pide la expresión temporal",
+      "frase": "We [visited] our grandparents last week.",
+      "pistas": [
+        "visit"
+      ],
+      "explicacion": "Pasado simple: yesterday, last week, ago…"
+    },
+    {
+      "id": "25",
+      "formato": "completar",
+      "enunciado": "Completa con el tiempo que pide la expresión temporal",
+      "frase": "I think they [will win] the match tomorrow.",
+      "pistas": [
+        "win"
+      ],
+      "explicacion": "Futuro simple: tomorrow, next year…"
+    },
+    {
+      "id": "26",
+      "formato": "completar",
+      "enunciado": "Completa en presente simple (horario programado)",
+      "frase": "Hurry up! The train [leaves] at 8 PM.",
+      "pistas": [
+        "leave"
+      ],
+      "explicacion": "El presente simple puede expresar futuro para eventos programados: 'The train leaves at 8 PM', 'The movie starts at 7:30'."
+    },
+    {
+      "id": "27",
+      "formato": "completar",
+      "enunciado": "Completa en pasado simple negativo",
+      "frase": "I [didn't] go to work yesterday because I was sick.",
+      "pistas": [
+        "did not"
+      ],
+      "explicacion": "'Didn't' es la contracción de 'did not': 'I didn't go' = 'I did not go'."
+    },
+    {
+      "id": "28",
+      "formato": "completar",
+      "enunciado": "Completa con 'eat' en el tiempo indicado",
+      "frase": "Every day I [eat] breakfast at 7 AM. Yesterday I [ate] it at 8. Tomorrow I [will eat] at 9, and right now I [am eating] a snack.",
+      "pistas": [
+        "presente simple",
+        "pasado simple",
+        "futuro simple",
+        "presente continuo"
+      ],
+      "explicacion": "Cada tiempo tiene su forma y sus expresiones temporales."
+    },
+    {
+      "id": "29",
+      "formato": "completar",
+      "enunciado": "Completa en presente simple (hábito)",
+      "frase": "My dad [drinks] coffee every morning.",
+      "pistas": [
+        "drink"
+      ],
+      "explicacion": "El presente simple expresa hábitos y rutinas: 'I drink coffee every morning.'"
+    },
+    {
+      "id": "30",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado simple (verbos irregulares)",
+      "frase": "Yesterday I [made] a cake, [took] some photos, [broke] a glass and [spoke] to my aunt.",
+      "pistas": [
+        "make",
+        "take",
+        "break",
+        "speak"
+      ],
+      "explicacion": "Los verbos irregulares no siguen el patrón -ed: make→made, take→took, break→broke, speak→spoke."
+    }
+  ],
+  "orden": 9
+}

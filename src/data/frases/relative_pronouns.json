@@ -1,0 +1,140 @@
+{
+  "id": "relative_pronouns",
+  "titulo": "Quiz: Pronombres Relativos",
+  "descripcion": "Esta prueba se centra en los pronombres relativos (who, which, that, where), que te ayudan a unir ideas y dar más información en tus oraciones.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "My cousin is a person [who] gets upset very easily.",
+      "errores": [
+        "which",
+        "where",
+        "that"
+      ],
+      "explicacion": "El pronombre 'who' se usa para referirse a personas, en este caso, 'my cousin'.",
+      "pista": "Piensa en si la palabra que buscas se refiere a una persona, un objeto o un lugar."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Elige el pronombre relativo correcto para la frase",
+      "frase": "This is the digital photo frame [which] I bought from the internet.",
+      "errores": [
+        "where",
+        "who",
+        "whose"
+      ],
+      "explicacion": "'Which' se usa para referirse a objetos o cosas, en este caso, 'the digital photo frame'.",
+      "pista": "La frase 'the digital photo frame' es un objeto. ¿Qué pronombre relativo se usa para objetos?"
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "That's the waiter [who] gave me the wrong change.",
+      "errores": [
+        "which",
+        "where",
+        "whose"
+      ],
+      "explicacion": "El pronombre 'who' se usa para referirse a una persona, en este caso, 'the waiter'.",
+      "pista": "Elige el pronombre que se refiere a 'the waiter', una persona."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Selecciona la opción correcta",
+      "frase": "Madison Square Garden is the stadium [where] the Knicks play.",
+      "errores": [
+        "which",
+        "what",
+        "who"
+      ],
+      "explicacion": "'Where' se usa para referirse a un lugar, en este caso, 'the stadium'.",
+      "pista": "La frase 'the stadium' es un lugar. Piensa en el pronombre que se usa para lugares."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "That's the cleaner [who] does a great job.",
+      "errores": [
+        "which",
+        "what",
+        "where"
+      ],
+      "explicacion": "El pronombre 'who' se usa para referirse a 'the cleaner', una persona.",
+      "pista": "La palabra clave es 'cleaner', una persona que realiza una acción."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Selecciona el pronombre relativo apropiado",
+      "frase": "I don't know the exact year [when] the first airplane was invented.",
+      "errores": [
+        "which",
+        "where",
+        "that"
+      ],
+      "explicacion": "'When' se usa como pronombre relativo para referirse a un momento o un período de tiempo, como en este caso 'the year'.",
+      "pista": "La palabra 'year' te da una pista sobre el pronombre a elegir. ¿Qué pronombre se usa para el tiempo?"
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "The new museum, [which] opened last month, is very popular.",
+      "errores": [
+        "where",
+        "who",
+        "that"
+      ],
+      "explicacion": "'Which' es el pronombre correcto para referirse a 'the new museum', que es un objeto o lugar. En este caso, la coma indica que es una cláusula no restrictiva, por lo que 'that' no sería la opción correcta.",
+      "pista": "La coma es una pista importante. Piensa en qué pronombre se usa para objetos en cláusulas no restrictivas."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Elige la opción correcta",
+      "frase": "This is the book [that] I was telling you about.",
+      "errores": [
+        "who",
+        "where",
+        "what"
+      ],
+      "explicacion": "'That' es el pronombre relativo más común para referirse a objetos en oraciones restrictivas (sin comas). 'Which' también sería correcto, pero 'that' es una opción sólida.",
+      "pista": "La oración se refiere a 'the book', un objeto."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Selecciona la opción que completa correctamente la frase",
+      "frase": "Is this the coffee shop [where] lots of college students socialize?",
+      "errores": [
+        "which",
+        "who",
+        "when"
+      ],
+      "explicacion": "'Where' es el pronombre apropiado para referirse al lugar ('the coffee shop') donde tiene lugar la acción ('socialize').",
+      "pista": "La acción del verbo ('socialize') ocurre en un lugar. ¿Qué pronombre se usa para lugares?"
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "The person [who] I admire most is my mother.",
+      "errores": [
+        "which",
+        "that",
+        "whose"
+      ],
+      "explicacion": "El pronombre 'who' se refiere a la persona ('The person') que recibe la acción del verbo 'admire'.",
+      "pista": "El pronombre relativo debe referirse a 'The person'."
+    }
+  ],
+  "orden": 33
+}

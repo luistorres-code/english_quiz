@@ -1,0 +1,99 @@
+{
+  "id": "reading_comprehension_a2_gardening",
+  "titulo": null,
+  "enunciado": "Read the following text about Emma's new hobby and answer the questions:",
+  "texto": [
+    "Emma is a 28-year-old teacher who lives in Manchester. Last spring, she decided to start a new hobby because she felt stressed from work and wanted to relax in her free time.",
+    "She chose gardening because her grandmother had a beautiful garden when Emma was a child. Emma bought some basic tools: a shovel, gloves, and a watering can. She also purchased seeds for tomatoes, carrots, and flowers.",
+    "At first, gardening was very difficult for Emma. She didn't know when to water the plants or how much sunlight they needed. Some of her first plants died because she gave them too much water. However, she didn't give up and decided to read books about gardening.",
+    "Now, six months later, Emma has a lovely small garden behind her house. She grows fresh vegetables that she uses for cooking. Her tomatoes are red and delicious, and her flowers make her garden colorful and beautiful. Emma says gardening helps her feel calm and happy after a long day at school.",
+    "Emma's friends are impressed with her garden. They often visit her on weekends to see her plants and eat fresh salads made with her vegetables. Emma is already planning to expand her garden next year and grow even more varieties of plants."
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "Why did Emma decide to start gardening?",
+      "formato": "elegir",
+      "opciones": [
+        "Because she wanted to save money on food",
+        "Because she felt stressed and wanted to relax",
+        "Because her friends recommended it",
+        "Because she had too much free time"
+      ],
+      "respuesta": "Because she felt stressed and wanted to relax"
+    },
+    {
+      "id": "2",
+      "pregunta": "What is Emma's job?",
+      "formato": "responder",
+      "respuesta": [
+        "teacher",
+        "she is a teacher",
+        "Emma is a teacher",
+        "a teacher"
+      ]
+    },
+    {
+      "id": "3",
+      "pregunta": "What tools did Emma buy for gardening?",
+      "formato": "elegir",
+      "opciones": [
+        "A shovel, gloves, and a watering can",
+        "Seeds, books, and a basket",
+        "A ladder, rope, and scissors",
+        "Pots, soil, and fertilizer"
+      ],
+      "respuesta": "A shovel, gloves, and a watering can"
+    },
+    {
+      "id": "4",
+      "pregunta": "Emma was immediately successful with her first plants.",
+      "formato": "verdadero",
+      "respuesta": false,
+      "explicacion": "The text states that some of her first plants died because she gave them too much water, showing she wasn't immediately successful."
+    },
+    {
+      "id": "5",
+      "pregunta": "How long has Emma been gardening now?",
+      "formato": "responder",
+      "respuesta": [
+        "six months",
+        "6 months",
+        "six months later",
+        "half a year"
+      ]
+    },
+    {
+      "id": "6",
+      "pregunta": "What vegetables does Emma grow?",
+      "formato": "elegir",
+      "opciones": [
+        "Potatoes and onions",
+        "Tomatoes and carrots",
+        "Lettuce and cucumbers",
+        "Beans and peppers"
+      ],
+      "respuesta": "Tomatoes and carrots"
+    },
+    {
+      "id": "7",
+      "pregunta": "Emma plans to make her garden smaller next year.",
+      "formato": "verdadero",
+      "respuesta": false,
+      "explicacion": "Emma is planning to expand her garden next year, not make it smaller."
+    },
+    {
+      "id": "8",
+      "pregunta": "Who inspired Emma to start gardening?",
+      "formato": "responder",
+      "respuesta": [
+        "her grandmother",
+        "grandmother",
+        "her grandma",
+        "grandma"
+      ]
+    }
+  ],
+  "nivel": "A2",
+  "fuente": "Reading Comprehension A2: Emma's New Hobby"
+}

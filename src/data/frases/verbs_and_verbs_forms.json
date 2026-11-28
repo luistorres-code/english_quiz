@@ -1,0 +1,156 @@
+{
+  "id": "verbs_and_verbs_forms",
+  "titulo": "Quiz: Verbos y Formas Verbales",
+  "descripcion": "Esta prueba pondrá a prueba tu conocimiento sobre el uso de verbos en su forma correcta y el uso de verbos modales.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con el auxiliar correcto:",
+      "frase": "You promised you wouldn't be rude to your family and friends, but you [were].",
+      "errores": [
+        "did",
+        "are",
+        "have"
+      ],
+      "explicacion": "En la respuesta corta repetimos el auxiliar del verbo 'be' en pasado: 'you were (rude)'. No usamos 'did' con 'be'.",
+      "pista": "La segunda parte contrasta con la promesa: la acción (be rude) sí ocurrió, en pasado."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa con la forma correcta del verbo:",
+      "frase": "I can't lie down on our couch for a while because it has been [peed] on by my dog.",
+      "errores": [
+        "pee",
+        "peeing",
+        "peeded"
+      ],
+      "explicacion": "El verbo 'pee' en pasado y participio pasado es 'peed'. Esta forma verbal se usa para completar la voz pasiva de la oración.",
+      "pista": "La oración está en voz pasiva con un verbo regular. Piensa en la forma del participio pasado.",
+      "pistas": [
+        "pee"
+      ]
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "You look really tired. You [should|ought to] take a holiday with your family.",
+      "errores": [
+        "can",
+        "would"
+      ],
+      "explicacion": "El verbo modal 'should' se utiliza para dar un consejo o hacer una recomendación.",
+      "pista": "El modal correcto es el que se usa para dar un consejo amistoso."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa la oración:",
+      "frase": "He's driving me up the wall because I [can't make him] stop talking.",
+      "errores": [
+        "can make him",
+        "have to make him",
+        "will make him"
+      ],
+      "explicacion": "Esta opción significa 'no puedo hacer que él se calle' y encaja con la idea de que la otra persona está volviendo loco al narrador.",
+      "pista": "La frase 'driving me up the wall' implica frustración e incapacidad de detener a la otra persona."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Completa la oración con la forma correcta del verbo",
+      "frase": "I am sorry, but I [will have to make|have to make] a call when I get home.",
+      "errores": [
+        "will make",
+        "make",
+        "am making"
+      ],
+      "explicacion": "La oración se refiere a una obligación futura ('when I get home'), por lo que 'will have to make' (tendré que hacer) es la opción correcta.",
+      "pista": "La frase 'I am sorry...' sugiere una obligación o una necesidad futura."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa con la forma verbal correcta:",
+      "frase": "The doctor will [examine] the child first.",
+      "errores": [
+        "examines",
+        "examining",
+        "examined"
+      ],
+      "explicacion": "Después del verbo modal 'will', siempre se utiliza la forma base del verbo ('examine').",
+      "pista": "Cuando usas un verbo modal como 'will', el verbo principal siempre va en su forma base.",
+      "pistas": [
+        "examine"
+      ]
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa la oración:",
+      "frase": "I'm not leaving until I [get] it back.",
+      "errores": [
+        "will get",
+        "am getting",
+        "got"
+      ],
+      "explicacion": "En oraciones con 'until' que se refieren al futuro, se usa el presente simple ('get') en la cláusula de tiempo.",
+      "pista": "Las oraciones con conjunciones de tiempo como 'until', 'when', y 'if' suelen usar el presente simple para referirse a eventos futuros.",
+      "pistas": [
+        "get"
+      ]
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Completa la oración:",
+      "frase": "I suggest [telling] the truth.",
+      "errores": [
+        "to tell",
+        "tell",
+        "tells"
+      ],
+      "explicacion": "Después del verbo 'suggest', se usa la forma de gerundio ('telling') del verbo siguiente.",
+      "pista": "Hay una regla específica para los verbos que siguen a 'suggest'. Piensa en la forma '-ing'.",
+      "pistas": [
+        "tell"
+      ]
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Completa con la expresión de consejo fuerte:",
+      "frase": "You [had better] visit a doctor before you get worse.",
+      "errores": [
+        "should better",
+        "will better",
+        "could better"
+      ],
+      "explicacion": "'Had better' se usa para dar un consejo fuerte o una advertencia, lo que se ajusta perfectamente al contexto de la oración.",
+      "pista": "Esta es una frase idiomática para dar un consejo enfático. Se forma con 'had' y 'better'.",
+      "pistas": [
+        "más vale que"
+      ]
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa con la forma correcta del verbo:",
+      "frase": "I'm sorry, but I'm too tired [to go] anywhere right now.",
+      "pistas": [
+        "go"
+      ],
+      "errores": [
+        "go",
+        "going"
+      ],
+      "explicacion": "La estructura 'too + adjetivo + to + verbo' se usa para expresar que algo es excesivo para realizar una acción.",
+      "pista": "Piensa en el 'to' para el infinitivo."
+    }
+  ],
+  "orden": 35
+}

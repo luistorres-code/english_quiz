@@ -1,0 +1,124 @@
+{
+  "id": "vocabulary_a2",
+  "titulo": "Vocabulario A2 - Vida Cotidiana",
+  "descripcion": "Amplía tu vocabulario con palabras esenciales para el nivel A2. Incluye temas como trabajo, tiempo libre, salud y viajes.",
+  "nivel": "A2",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra correcta sobre el tiempo",
+      "frase": "It's [raining] outside. Take an umbrella.",
+      "pistas": [
+        "present continuous"
+      ],
+      "explicacion": "Usamos el present continuous para describir el clima en este momento."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa sobre actividades de tiempo libre",
+      "frase": "I enjoy [reading] books in my free time.",
+      "pistas": [
+        "gerund"
+      ],
+      "explicacion": "Después de 'enjoy' usamos gerundio (-ing form)."
+    },
+    {
+      "id": "3",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una oración sobre transporte: 'by / go / I / work / to / bus'.",
+      "palabras": [
+        "I",
+        "go",
+        "to",
+        "work",
+        "by",
+        "bus"
+      ],
+      "respuesta": [
+        "I go to work by bus"
+      ],
+      "explicacion": "La estructura correcta es 'I go to work by bus'."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa sobre el clima",
+      "frase": "The weather is [sunny] today. Perfect for a picnic!",
+      "pistas": [
+        "adjective"
+      ],
+      "explicacion": "'Sunny' describe un día con mucho sol."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "¿Dónde trabaja cada persona?",
+      "frase": "A teacher works in a [school], a doctor works in a [hospital], a waiter works in a [restaurant] and a librarian works in a [library].",
+      "pistas": [
+        "escuela",
+        "hospital",
+        "restaurante",
+        "biblioteca"
+      ],
+      "explicacion": "Profesiones y sus lugares de trabajo."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "¿Quién trabaja en cada lugar?",
+      "frase": "At the library, the [librarian] helps you find books. In a restaurant, the [waiter|waitress] brings your food.",
+      "pistas": [
+        "bibliotecario",
+        "mesero"
+      ],
+      "explicacion": "'Librarian' trabaja en la 'library' (¡no es 'librería'!); 'waiter/waitress' en el restaurante."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa con «caro» y «barato»",
+      "frase": "This hotel is too [expensive]. Let's find a [cheap|cheaper] one.",
+      "pistas": [
+        "caro",
+        "barato"
+      ],
+      "explicacion": "'Expensive' significa 'caro', no 'barato'. Lo contrario de 'expensive' es 'cheap'."
+    },
+    {
+      "id": "8",
+      "formato": "responder",
+      "pregunta": "What is the opposite of 'healthy'?",
+      "respuesta": [
+        "unhealthy",
+        "sick",
+        "ill"
+      ],
+      "pista": "Cuando no te sientes bien físicamente.",
+      "explicacion": "Lo contrario de 'healthy' es 'unhealthy' (comida, hábitos) o 'sick/ill' (personas)."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Completa con las comidas del día",
+      "frase": "I have [breakfast] in the morning, [lunch] at midday and [dinner|supper] in the evening.",
+      "pistas": [
+        "desayuno",
+        "almuerzo",
+        "cena"
+      ],
+      "explicacion": "Breakfast (mañana), lunch (mediodía/tarde), dinner (noche)."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra que significa «cliente»",
+      "frase": "The shop assistant helped the [customer|client] find a new jacket.",
+      "pista": "La persona que compra productos o servicios.",
+      "explicacion": "'Customer' es la persona que compra en una tienda."
+    }
+  ],
+  "orden": 8
+}

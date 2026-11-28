@@ -1,0 +1,113 @@
+{
+  "id": "comunications_common_phrases",
+  "titulo": "Quiz: Comunicación y Frases Comunes",
+  "descripcion": "Este último quiz se enfoca en las habilidades de comunicación y las frases idiomáticas que se revisaron en clase, incluyendo la sección de 'Communication' y 'Speaking'.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "traducir",
+      "explicacion": "Esta es una de las frases usadas en la sección de 'Role Play' para describir un incidente de emergencia.",
+      "pista": "Respuesta a «What happened?» en el role play de emergencias.",
+      "es": "Hemos tenido un incendio.",
+      "respuesta": [
+        "We've had a fire",
+        "We had a fire",
+        "There's been a fire",
+        "There was a fire"
+      ]
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa el diálogo",
+      "frase": "A: Did you really meet Brad Pitt at the restaurant last night? B: No, I was just [kidding|joking].",
+      "explicacion": "La respuesta 'I was just kidding' es una forma de admitir que la historia no era real, lo que se ajusta al contexto del diálogo en el libro.",
+      "pista": "Recuerda que en el diálogo original la persona estaba bromeando."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa la respuesta mostrando que estás de acuerdo",
+      "frase": "A: It's a good idea to work out three times a week. B: I [agree]. Exercise is really important.",
+      "errores": [
+        "disagree",
+        "don't know"
+      ],
+      "explicacion": "La frase 'I agree' se usa para expresar que estás de acuerdo con una opinión o sugerencia.",
+      "pista": "La respuesta debe ser una expresión de consentimiento."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa el diálogo",
+      "frase": "I am sorry, but I [have] a headache.",
+      "errores": [
+        "am",
+        "get",
+        "make"
+      ],
+      "explicacion": "El verbo 'have' se usa comúnmente para expresar que uno tiene una enfermedad o un malestar físico.",
+      "pista": "El verbo que buscas es un auxiliar que expresa posesión o tenencia en un sentido de malestar físico."
+    },
+    {
+      "id": "5",
+      "formato": "traducir",
+      "es": "Sé lo que estoy haciendo.",
+      "respuesta": [
+        "I know what I'm doing"
+      ],
+      "pista": "Una respuesta segura a 'Are you sure about this?'.",
+      "explicacion": "'I know what I'm doing' transmite confianza. 'I think so' o 'I don't know' mostrarían duda."
+    },
+    {
+      "id": "6",
+      "formato": "traducir",
+      "es": "¡Allá vamos!",
+      "respuesta": [
+        "Here we go"
+      ],
+      "pista": "Se dice justo antes de empezar algo emocionante o inesperado.",
+      "explicacion": "'Here we go!' se usa al comenzar una actividad o una situación inesperada; una reacción típica es 'You're crazy!'."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Da un consejo",
+      "frase": "You look really tired. You [should|ought to|had better] go to bed early tonight.",
+      "pista": "Modal que se usa para dar recomendaciones.",
+      "explicacion": "El modal 'should' se utiliza para dar un consejo o una sugerencia."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Completa con la expresión que significa «ventajas y desventajas»",
+      "frase": "Before you buy a robot vacuum, think about the [positive and negative aspects|pros and cons|advantages and disadvantages].",
+      "pista": "Los puntos a favor y en contra de algo.",
+      "explicacion": "'Positive and negative aspects' (la frase del libro) y 'pros and cons' describen los puntos a favor y en contra. 'Ups and downs' son altibajos, no ventajas y desventajas."
+    },
+    {
+      "id": "9",
+      "formato": "responder",
+      "pregunta": "You didn't hear what someone said. What short, polite word do you say to ask them to repeat it?",
+      "respuesta": [
+        "Pardon",
+        "Pardon me",
+        "Sorry",
+        "Excuse me"
+      ],
+      "pista": "Una palabra corta y educada.",
+      "explicacion": "'Pardon?' es una forma corta y cortés de pedir que repitan algo. 'What?' puede sonar descortés."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Haz una sugerencia cortés",
+      "frase": "[How about|What about] going to the cinema tonight?",
+      "pista": "¿Qué tal si…? (va seguido de -ing)",
+      "explicacion": "'How about...?' es una forma común y cortés de hacer una sugerencia: 'How about going…?' o 'How about we go…?'."
+    }
+  ],
+  "orden": 31
+}

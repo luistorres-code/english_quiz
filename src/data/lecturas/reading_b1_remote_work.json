@@ -1,0 +1,81 @@
+{
+  "id": "reading_b1_remote_work",
+  "titulo": null,
+  "enunciado": "Read the following text about remote work and answer the questions:",
+  "texto": [
+    "The COVID-19 pandemic fundamentally changed how we think about work. Before 2020, remote work was considered a luxury available to only a few professionals. However, when lockdowns forced millions of employees to work from home, companies quickly discovered that productivity didn't necessarily decrease when people worked remotely.",
+    "Recent surveys indicate that approximately 60% of employees now prefer a hybrid work model, combining both office and home-based work. This shift has prompted many organizations to reconsider their traditional office-centric policies. Companies are realizing that offering flexible work arrangements can help them attract and retain top talent, particularly among younger generations who prioritize work-life balance.",
+    "Nevertheless, remote work isn't without its challenges. Communication can become more difficult when team members are scattered across different locations. Some employees struggle with isolation and miss the social aspects of office life. Additionally, not all jobs are suitable for remote work - healthcare workers, teachers, and manufacturing employees often need to be physically present to perform their duties effectively.",
+    "Looking ahead, experts predict that the future workplace will be more flexible than ever before. Technology will continue to evolve, making virtual collaboration even more seamless. However, the most successful companies will likely be those that can balance the benefits of remote work with the advantages of in-person collaboration, creating a work environment that serves both business needs and employee preferences."
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "What was the main catalyst for the widespread adoption of remote work?",
+      "formato": "elegir",
+      "opciones": [
+        "Companies wanted to save money on office space",
+        "Employees demanded more flexible schedules",
+        "The COVID-19 pandemic forced lockdowns",
+        "Technology finally became advanced enough"
+      ],
+      "respuesta": "The COVID-19 pandemic forced lockdowns"
+    },
+    {
+      "id": "2",
+      "pregunta": "What percentage of employees prefer a hybrid work model according to the surveys mentioned?",
+      "formato": "responder",
+      "respuesta": [
+        "60%",
+        "60 percent",
+        "sixty percent",
+        "approximately 60%"
+      ]
+    },
+    {
+      "id": "3",
+      "pregunta": "Which of the following is NOT mentioned as a challenge of remote work?",
+      "formato": "elegir",
+      "opciones": [
+        "Communication difficulties",
+        "Employee isolation",
+        "Higher operational costs",
+        "Missing social aspects of office life"
+      ],
+      "respuesta": "Higher operational costs"
+    },
+    {
+      "id": "4",
+      "pregunta": "According to the text, all types of jobs can be performed remotely with equal effectiveness.",
+      "formato": "verdadero",
+      "respuesta": false,
+      "explicacion": "The text explicitly mentions that healthcare workers, teachers, and manufacturing employees often need to be physically present, indicating that not all jobs are suitable for remote work."
+    },
+    {
+      "id": "5",
+      "pregunta": "What do companies use flexible work arrangements for, according to the passage?",
+      "formato": "responder",
+      "respuesta": [
+        "To attract and retain top talent",
+        "attract and retain talent",
+        "attract talent",
+        "retain employees",
+        "hiring and keeping employees"
+      ]
+    },
+    {
+      "id": "6",
+      "pregunta": "What does the text suggest about the most successful companies in the future?",
+      "formato": "elegir",
+      "opciones": [
+        "They will work entirely remotely",
+        "They will return to traditional office-only models",
+        "They will balance remote work with in-person collaboration",
+        "They will focus only on technology improvements"
+      ],
+      "respuesta": "They will balance remote work with in-person collaboration"
+    }
+  ],
+  "nivel": "B1",
+  "fuente": "Reading Comprehension B1: The Future of Remote Work"
+}

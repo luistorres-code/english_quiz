@@ -1,0 +1,300 @@
+{
+  "id": "get",
+  "title": "El Verbo Get",
+  "subtitle": "Become, Obtain, Passive, Causative & Phrasal Verbs",
+  "level": "B1-B2",
+  "icon": "🎁",
+  "description": "Domina los múltiples usos de 'get': become/obtener/llegar, voz pasiva, causativo (get something done) y los phrasal verbs más comunes.",
+  "sections": [
+    {
+      "title": "Explicado de Manera Sencilla",
+      "description": "Si \"get\" te sigue pareciendo confuso, olvida las reglas por un momento. Aquí está explicado de la forma más simple posible, sin tecnicismos, para que te quede claro de una vez.",
+      "uses": [
+        {
+          "use": "1. Get = Conseguir / obtener",
+          "example": "I get a coffee.",
+          "translation": "Consigo un café.",
+          "note": "Es la idea más básica: cuando obtienes, compras o recibes algo, usa get."
+        },
+        {
+          "use": "2. Get = Ponerte de cierta forma",
+          "example": "I get tired.",
+          "translation": "Me pongo cansado.",
+          "note": "Cuando algo cambia en ti o en una cosa (antes no, ahora sí), usa get + esa palabra."
+        },
+        {
+          "use": "3. Get = Llegar a un lugar",
+          "example": "I get home at 6.",
+          "translation": "Llego a casa a las 6.",
+          "note": "Get + lugar significa llegar ahí. Sin \"to\" cuando el lugar es \"home\"."
+        },
+        {
+          "use": "4. Get = Que algo te pase",
+          "example": "I get hurt.",
+          "translation": "Me lastimo / me pasa algo malo.",
+          "note": "Get + una palabra terminada en -ed casi siempre significa que algo te sucede a ti."
+        },
+        {
+          "use": "5. El truco final",
+          "example": "Get = comprar, ponerte, llegar, recibir, que te pase algo... ¡todo junto!",
+          "translation": "Get es la palabra \"comodín\" del inglés hablado.",
+          "note": "Si no sabes qué palabra usar en una conversación informal, prueba con get. Casi siempre funciona."
+        }
+      ]
+    },
+    {
+      "title": "Get = Become / Obtain / Arrive",
+      "description": "'Get' es uno de los verbos más versátiles del inglés. Sus tres significados más básicos son: convertirse en (become), obtener/recibir (obtain/receive) y llegar (arrive).",
+      "structure": "Subject + get + adjective/noun/adverb of place",
+      "uses": [
+        {
+          "use": "Become - Cambio de estado (+ adjetivo)",
+          "example": "It's getting dark outside.",
+          "translation": "Está oscureciendo afuera.",
+          "note": "Get + adjetivo describe un cambio gradual o repentino de estado, más informal que 'become'"
+        },
+        {
+          "use": "Become - Emociones y condiciones",
+          "example": "I get nervous before exams.",
+          "translation": "Me pongo nervioso antes de los exámenes.",
+          "note": "Muy común con adjetivos de emoción: get angry, get tired, get bored, get excited"
+        },
+        {
+          "use": "Obtain/Receive - Obtener o recibir algo",
+          "example": "She got a new job last week.",
+          "translation": "Ella consiguió un nuevo trabajo la semana pasada.",
+          "note": "Get + sustantivo = obtener, conseguir o recibir"
+        },
+        {
+          "use": "Arrive - Llegar a un lugar",
+          "example": "What time did you get home?",
+          "translation": "¿A qué hora llegaste a casa?",
+          "note": "Get home / get to + lugar = llegar. Con 'home' no se usa preposición: get home (no 'get to home')"
+        },
+        {
+          "use": "Buy - Comprar (uso informal)",
+          "example": "Can you get some milk on your way home?",
+          "translation": "¿Puedes comprar leche de camino a casa?",
+          "note": "Muy usado en peticiones informales en lugar de 'buy'"
+        }
+      ],
+      "forms": {
+        "affirmative": {
+          "structure": "Subject + get(s)/got + adjective/noun",
+          "examples": [
+            "I get bored easily",
+            "She gets good grades",
+            "We got home late",
+            "They got a puppy"
+          ]
+        },
+        "negative": {
+          "structure": "Subject + don't/doesn't/didn't + get + adjective/noun",
+          "examples": [
+            "I don't get tired",
+            "He doesn't get much sleep",
+            "We didn't get there on time"
+          ]
+        },
+        "interrogative": {
+          "structure": "Do/Does/Did + subject + get + adjective/noun?",
+          "examples": [
+            "Do you get nervous?",
+            "Did she get the job?",
+            "What time did you get home?"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Get + Participio Pasado - Pasiva y Reflexivo",
+      "description": "'Get' + participio pasado forma una pasiva informal y dinámica, muy usada en el habla cotidiana en lugar de 'be' + participio, especialmente para acciones repentinas, accidentales o que afectan directamente al sujeto.",
+      "structure": "Subject + get + past participle",
+      "uses": [
+        {
+          "use": "Pasiva informal/dinámica",
+          "example": "My phone got stolen on the bus.",
+          "translation": "Me robaron el teléfono en el autobús.",
+          "note": "Más informal y enfatiza el proceso/cambio más que 'My phone was stolen'"
+        },
+        {
+          "use": "Eventos con connotación reflexiva",
+          "example": "They got married in June.",
+          "translation": "Se casaron en junio.",
+          "note": "Expresiones fijas: get married, get divorced, get engaged"
+        },
+        {
+          "use": "Rutinas diarias (sentido reflexivo)",
+          "example": "I get dressed before breakfast.",
+          "translation": "Me visto antes del desayuno.",
+          "note": "Get dressed, get washed, get changed - acciones que uno hace a sí mismo"
+        },
+        {
+          "use": "Accidentes o situaciones inesperadas",
+          "example": "He got hurt playing football.",
+          "translation": "Se lastimó jugando fútbol.",
+          "note": "Get hurt, get lost, get stuck - situaciones repentinas o accidentales"
+        }
+      ],
+      "forms": {
+        "affirmative": {
+          "structure": "Subject + get(s)/got + past participle",
+          "examples": [
+            "I get confused",
+            "She got promoted",
+            "We got invited",
+            "They got engaged"
+          ]
+        },
+        "negative": {
+          "structure": "Subject + don't/doesn't/didn't + get + past participle",
+          "examples": [
+            "I don't get confused",
+            "He didn't get hurt",
+            "We didn't get invited"
+          ]
+        },
+        "interrogative": {
+          "structure": "Do/Does/Did + subject + get + past participle?",
+          "examples": [
+            "Did you get hurt?",
+            "Does she get stressed?",
+            "Did they get married?"
+          ],
+          "note": "Compara: 'be married' (estado, ya casado) vs 'get married' (acción, el proceso de casarse)"
+        }
+      }
+    },
+    {
+      "title": "Have/Get Something Done - Causativo",
+      "description": "Se usa cuando alguien más hace algo por nosotros (normalmente un profesional o servicio), en lugar de hacerlo nosotros mismos.",
+      "structure": "Subject + have/get + object + past participle",
+      "uses": [
+        {
+          "use": "Servicios que pagamos o pedimos",
+          "example": "I got my car washed yesterday.",
+          "translation": "Hice lavar mi carro ayer (lo mandé a lavar).",
+          "note": "No lavé el carro yo mismo, alguien lo hizo por mí"
+        },
+        {
+          "use": "Get es más informal que have",
+          "example": "She's getting her hair cut this afternoon.",
+          "translation": "Se va a cortar el cabello esta tarde.",
+          "note": "'Have something done' es la forma más neutra/formal del causativo"
+        },
+        {
+          "use": "Situaciones negativas o accidentales",
+          "example": "We got our windows broken during the storm.",
+          "translation": "Se nos rompieron las ventanas durante la tormenta.",
+          "note": "También se usa para cosas que nos suceden, no siempre algo que pedimos"
+        },
+        {
+          "use": "Preguntar por servicios",
+          "example": "Where did you get your phone fixed?",
+          "translation": "¿Dónde arreglaste tu teléfono? (¿dónde lo mandaste a arreglar?)",
+          "note": "Estructura muy común para hablar de reparaciones y servicios"
+        }
+      ],
+      "forms": {
+        "affirmative": {
+          "structure": "Subject + get(s)/got + object + past participle",
+          "examples": [
+            "I get my teeth checked every year",
+            "He got his suit cleaned",
+            "We got the roof repaired"
+          ]
+        },
+        "negative": {
+          "structure": "Subject + don't/doesn't/didn't + get + object + past participle",
+          "examples": [
+            "I didn't get my car serviced",
+            "She doesn't get her nails done often"
+          ]
+        },
+        "interrogative": {
+          "structure": "Do/Does/Did + subject + get + object + past participle?",
+          "examples": [
+            "Did you get your resume checked?",
+            "Does he get his hair cut regularly?"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Phrasal Verbs con Get",
+      "description": "'Get' forma muchísimos phrasal verbs de uso diario. Aquí están los más comunes y útiles para la comunicación cotidiana.",
+      "structure": "Get + adverbio/preposición",
+      "uses": [
+        {
+          "use": "Get up - Levantarse",
+          "example": "I get up at 6 am every day.",
+          "translation": "Me levanto a las 6 am todos los días.",
+          "note": "Levantarse de la cama, no confundir con 'wake up' (despertarse)"
+        },
+        {
+          "use": "Get on (with) - Llevarse bien / progresar",
+          "example": "She gets on really well with her sister.",
+          "translation": "Ella se lleva muy bien con su hermana.",
+          "note": "También significa 'avanzar/progresar en algo': How are you getting on with the project?"
+        },
+        {
+          "use": "Get along (with) - Llevarse bien",
+          "example": "My roommates and I get along great.",
+          "translation": "Mis compañeros de cuarto y yo nos llevamos genial.",
+          "note": "Sinónimo de 'get on with', muy usado en inglés americano"
+        },
+        {
+          "use": "Get over - Superar algo",
+          "example": "It took her months to get over the breakup.",
+          "translation": "Le tomó meses superar la ruptura.",
+          "note": "Superar una enfermedad, una pérdida o una mala experiencia"
+        },
+        {
+          "use": "Get through - Terminar algo difícil / comunicarse",
+          "example": "I don't know how I'll get through this week.",
+          "translation": "No sé cómo voy a sobrellevar esta semana.",
+          "note": "También significa lograr comunicarse por teléfono: I couldn't get through to him"
+        },
+        {
+          "use": "Get away - Escapar / irse de vacaciones",
+          "example": "We need to get away for the weekend.",
+          "translation": "Necesitamos escaparnos el fin de semana.",
+          "note": "Get away with something = salirse con la suya al hacer algo indebido"
+        },
+        {
+          "use": "Get by - Sobrevivir / arreglárselas",
+          "example": "We don't earn much, but we get by.",
+          "translation": "No ganamos mucho, pero nos las arreglamos.",
+          "note": "Tener lo justo y necesario para vivir, sin lujos"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "title": "Get vs Become",
+      "content": "Get y become significan lo mismo (convertirse en), pero 'get' es más informal y común en el habla, mientras 'become' se usa más en contextos formales o escritos.",
+      "example": "Informal: 'It's getting cold' | Formal: 'It is becoming increasingly cold'"
+    },
+    {
+      "title": "Get married vs Be married",
+      "content": "Get + participio = la acción/proceso de cambio. Be + participio = el estado resultante, ya establecido.",
+      "example": "They got married in 2020 (acción/evento) vs They are married (estado actual)"
+    },
+    {
+      "title": "Get used to vs Get to",
+      "content": "Get used to + gerundio = acostumbrarse a algo. Get to + verbo base = tener la oportunidad de hacer algo.",
+      "example": "I'm getting used to living here (acostumbrándome) vs I got to meet the president (tuve la oportunidad)"
+    },
+    {
+      "title": "Have something done vs Get something done",
+      "content": "Ambas formas son intercambiables en la mayoría de los casos, pero 'get' es más informal y a veces implica más esfuerzo o dificultad para conseguir el servicio.",
+      "example": "I had my car repaired (neutro) vs I finally got my car repaired (con esfuerzo/dificultad)"
+    },
+    {
+      "title": "Phrasal verbs separables vs inseparables",
+      "content": "Algunos phrasal verbs con get son inseparables (get over something, get through something) - el objeto siempre va después de la preposición completa, nunca en medio.",
+      "example": "Correcto: 'I need to get over it' | Incorrecto: 'I need to get it over' (a menos que sea la expresión fija 'get it over with')"
+    }
+  ]
+}

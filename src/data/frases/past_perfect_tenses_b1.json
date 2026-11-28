@@ -1,0 +1,407 @@
+{
+  "id": "past_perfect_tenses_b1",
+  "titulo": "Past Perfect Simple & Progressive - Advanced Tenses B1",
+  "descripcion": "Domina el Pasado Perfecto Simple (had + past participle) y el Pasado Perfecto Progresivo (had been + -ing). Aprende a expresar acciones anteriores a otras acciones en el pasado.",
+  "nivel": "B1",
+  "punto": "perfect_tenses",
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con el past perfect simple:",
+      "frase": "I [had] finished my homework before dinner.",
+      "errores": [
+        "have"
+      ],
+      "explicacion": "'Had finished' (past perfect) shows the homework was completed before the dinner (both in the past). Simple past would just show sequence, not the 'before' relationship.",
+      "pista": "Past perfect shows an action completed before another past action."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete with past perfect simple:",
+      "frase": "When I arrived, they [had already left|had left] the party.",
+      "pistas": [
+        "leave"
+      ],
+      "explicacion": "Past perfect simple: had + past participle. The leaving happened before the arriving, both in the past."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "She was tired because she [had been working] all night.",
+      "errores": [
+        "had worked",
+        "was working"
+      ],
+      "explicacion": "'Had been working' (past perfect progressive) emphasizes she was working continuously all night, causing her tiredness.",
+      "pista": "Which form emphasizes the continuous nature and duration of the work?",
+      "pistas": [
+        "work"
+      ]
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "explicacion": "Past perfect simple: had + past participle (had eaten, had gone, had seen). She went to bed before I called.",
+      "enunciado": "Completa con el past perfect simple (had + participio):",
+      "frase": "When I called her, she [had gone|had already gone] to bed.",
+      "pistas": [
+        "go"
+      ]
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Complete with past perfect progressive:",
+      "frase": "It [had been raining] for hours when the sun finally came out.",
+      "pistas": [
+        "rain"
+      ],
+      "explicacion": "Past perfect progressive: had been + -ing. Shows the rain was ongoing for a period before the sun came out."
+    },
+    {
+      "id": "6",
+      "formato": "ordenar",
+      "enunciado": "Arrange to form past perfect simple:",
+      "palabras": [
+        "had",
+        "seen",
+        "I",
+        "the",
+        "movie",
+        "before"
+      ],
+      "respuesta": [
+        "I had seen the movie before"
+      ],
+      "explicacion": "Past perfect simple: Subject + had + past participle + complement. 'Before' indicates the sequence."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa: la acción que ocurrió primero va en past perfect",
+      "frase": "I didn't recognize him because he [had changed] so much.",
+      "errores": [
+        "has changed",
+        "changes"
+      ],
+      "explicacion": "Past perfect tenses show the relationship between past events, especially which happened first. He changed first; then I saw him and didn't recognize him.",
+      "pista": "Past perfect helps establish which past action happened first.",
+      "pistas": [
+        "change"
+      ]
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Complete the sequence of events:",
+      "frase": "By the time the police arrived, the thief [had escaped].",
+      "pistas": [
+        "escape"
+      ],
+      "explicacion": "Past perfect simple shows the escape happened before the police arrival. 'By the time' signals this sequence."
+    },
+    {
+      "id": "9",
+      "formato": "responder",
+      "pregunta": "What's the negative form of 'had been studying'?",
+      "respuesta": [
+        "had not been studying",
+        "hadn't been studying"
+      ],
+      "explicacion": "Negative past perfect progressive: had not been + -ing (or hadn't been + -ing)."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa con la forma correcta (walk):",
+      "frase": "We [had been walking] for two hours when it started raining.",
+      "errores": [
+        "had walked",
+        "were walking"
+      ],
+      "explicacion": "'Had been walking' emphasizes the duration of walking before the rain started. The progressive form highlights the ongoing activity.",
+      "pista": "The sentence emphasizes duration ('for two hours')."
+    },
+    {
+      "id": "11",
+      "formato": "ordenar",
+      "enunciado": "Form a past perfect progressive question:",
+      "palabras": [
+        "How",
+        "long",
+        "had",
+        "you",
+        "been",
+        "waiting",
+        "?"
+      ],
+      "respuesta": [
+        "How long had you been waiting ?"
+      ],
+      "explicacion": "Past perfect progressive question: Question word + had + subject + been + verb-ing + ?"
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Express a completed action before another past event:",
+      "frase": "She [had finished] her work before the meeting started.",
+      "pistas": [
+        "finish"
+      ],
+      "explicacion": "Past perfect simple 'had finished' shows the work was completed before the meeting began."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Completa: acción continua hasta un momento del pasado (live)",
+      "frase": "He [had been living] there for 10 years.",
+      "errores": [
+        "had lived",
+        "lived"
+      ],
+      "explicacion": "'Had been living' (progressive) emphasizes the ongoing, continuous nature of living there, while 'had lived' focuses on the completed fact.",
+      "pista": "Which form emphasizes the ongoing, continuous nature?"
+    },
+    {
+      "id": "14",
+      "formato": "responder",
+      "pregunta": "Complete: 'After I _____ the book, I watched TV.' (read - past perfect)",
+      "respuesta": [
+        "had read"
+      ],
+      "explicacion": "Past perfect simple: 'had read'. The reading was completed before watching TV."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Show cause and effect with past perfect:",
+      "frase": "The garden was wet because it [had been raining] all morning.",
+      "pistas": [
+        "rain"
+      ],
+      "explicacion": "'Had been raining' explains the cause of the wet garden. The progressive form emphasizes the duration of rain."
+    },
+    {
+      "id": "16",
+      "formato": "ordenar",
+      "enunciado": "Create a sentence with 'by the time':",
+      "palabras": [
+        "By",
+        "the",
+        "time",
+        "I",
+        "arrived",
+        "had",
+        "they",
+        "left"
+      ],
+      "respuesta": [
+        "By the time I arrived they had left"
+      ],
+      "explicacion": "'By the time' + simple past, + past perfect. Shows one action was completed before another past moment."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "I was exhausted because I [had been studying] for the exam all week.",
+      "errores": [
+        "studied",
+        "had studied"
+      ],
+      "explicacion": "'Had been studying' shows continuous studying over the week, explaining the exhaustion.",
+      "pista": "Which form shows continuous studying over a period?",
+      "pistas": [
+        "study"
+      ]
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Use past perfect with 'never' before:",
+      "frase": "I [had never seen] such a beautiful sunset before that day.",
+      "pistas": [
+        "never + see"
+      ],
+      "explicacion": "'Had never seen' shows this was the first time seeing such a sunset up to that past moment."
+    },
+    {
+      "id": "19",
+      "formato": "responder",
+      "pregunta": "What auxiliary verb is used in all past perfect tenses?",
+      "respuesta": [
+        "had"
+      ],
+      "explicacion": "'Had' is the auxiliary verb for both past perfect simple (had + pp) and progressive (had been + -ing)."
+    },
+    {
+      "id": "20",
+      "formato": "completar",
+      "enunciado": "Express a repeated action before a past moment:",
+      "frase": "She [had been calling] him all day, but he didn't answer.",
+      "pistas": [
+        "call"
+      ],
+      "explicacion": "'Had been calling' shows repeated, ongoing attempts to call throughout the day before the past reference point."
+    },
+    {
+      "id": "21",
+      "formato": "completar",
+      "enunciado": "Completa con past perfect: acciones en secuencia",
+      "frase": "After I [had eaten] dinner, I watched TV.",
+      "errores": [
+        "have eaten"
+      ],
+      "explicacion": "'After I had eaten dinner, I watched TV' correctly shows eating happened first (past perfect), then watching (simple past).",
+      "pista": "Which action happened first?",
+      "pistas": [
+        "eat"
+      ]
+    },
+    {
+      "id": "22",
+      "formato": "completar",
+      "enunciado": "Completa con past perfect progressive: enfatiza la duración",
+      "frase": "I was angry when the bus finally came because I [had been waiting] for over an hour.",
+      "pistas": [
+        "wait"
+      ],
+      "explicacion": "Past perfect progressive (had been + -ing) emphasizes the duration or ongoing nature of an action that was happening before another past action."
+    },
+    {
+      "id": "23",
+      "formato": "completar",
+      "enunciado": "Completa: acción completada antes de otra acción pasada",
+      "frase": "She was very happy because she [had passed] all her exams.",
+      "pistas": [
+        "pass"
+      ],
+      "explicacion": "Past Perfect Simple: completed action before another past action."
+    },
+    {
+      "id": "24",
+      "formato": "completar",
+      "enunciado": "Completa: acción en curso antes de otra acción pasada",
+      "frase": "Her eyes were red because she [had been crying].",
+      "pistas": [
+        "cry"
+      ],
+      "explicacion": "Past Perfect Progressive: ongoing action before another past action."
+    },
+    {
+      "id": "25",
+      "formato": "completar",
+      "enunciado": "Completa: acción terminada en un momento concreto del pasado",
+      "frase": "We [moved] to Madrid in 2015.",
+      "pistas": [
+        "move"
+      ],
+      "errores": [
+        "had moved",
+        "have moved"
+      ],
+      "explicacion": "Simple Past: completed action at a specific past time (in 2015). No other past action is involved."
+    },
+    {
+      "id": "26",
+      "formato": "completar",
+      "enunciado": "Completa con past perfect progressive:",
+      "frase": "They [had been living] in Rome for five years when their first child was born.",
+      "pistas": [
+        "live"
+      ],
+      "explicacion": "'Had been living' follows the past perfect progressive structure: had been + verb-ing."
+    },
+    {
+      "id": "27",
+      "formato": "completar",
+      "enunciado": "Completa con past perfect (expresión de tiempo 'before'):",
+      "frase": "The train [had left|had already left] before we arrived at the station.",
+      "pistas": [
+        "leave"
+      ],
+      "explicacion": "Past perfect often appears with time expressions that show sequence: before, after, by the time, when, already, just."
+    },
+    {
+      "id": "28",
+      "formato": "completar",
+      "enunciado": "Completa con past perfect simple:",
+      "frase": "I couldn't get into the house because I [had lost] my keys.",
+      "pistas": [
+        "lose"
+      ],
+      "explicacion": "Past perfect uses 'had' + past participle: the keys were lost before I tried to get in."
+    },
+    {
+      "id": "29",
+      "formato": "completar",
+      "enunciado": "Completa con past continuous (acción en progreso interrumpida):",
+      "frase": "I [was eating] when you called, so I didn't answer.",
+      "pistas": [
+        "eat"
+      ],
+      "errores": [
+        "had eaten"
+      ],
+      "explicacion": "Past continuous (was/were + -ing) shows an action in progress when another action happened. Compare: 'I had eaten before you called' (finished before the call)."
+    },
+    {
+      "id": "30",
+      "formato": "completar",
+      "enunciado": "Completa con past perfect + 'just':",
+      "frase": "When I got to the party, Tom [had just left].",
+      "pistas": [
+        "just + leave"
+      ],
+      "explicacion": "'Already' and 'just' are common with past perfect: 'I had already eaten' or 'I had just arrived'."
+    },
+    {
+      "id": "31",
+      "formato": "completar",
+      "enunciado": "Completa con past perfect + 'already':",
+      "frase": "I wasn't hungry at the restaurant because I [had already eaten].",
+      "pistas": [
+        "already + eat"
+      ],
+      "explicacion": "'Already' goes between 'had' and the past participle: had already eaten."
+    },
+    {
+      "id": "32",
+      "formato": "completar",
+      "enunciado": "Completa: 'for' + duración antes de un momento pasado",
+      "frase": "She [had been working|had worked] at the bank for ten years before she got promoted.",
+      "pistas": [
+        "work"
+      ],
+      "explicacion": "'For + duration' before a past moment typically goes with past perfect progressive ('had been working'); 'had worked' is also possible."
+    },
+    {
+      "id": "33",
+      "formato": "completar",
+      "enunciado": "Completa: con 'yesterday' usamos el pasado simple",
+      "frase": "Yesterday I [went] to the dentist.",
+      "pistas": [
+        "go"
+      ],
+      "errores": [
+        "had gone",
+        "have gone"
+      ],
+      "explicacion": "Specific past time expressions like 'yesterday' go with the simple past."
+    },
+    {
+      "id": "34",
+      "formato": "completar",
+      "enunciado": "Completa con past perfect progressive (sin expresión de duración):",
+      "frase": "His clothes were dirty because he [had been playing] in the garden.",
+      "pistas": [
+        "play"
+      ],
+      "explicacion": "Past perfect progressive often uses 'for' or 'since', but it doesn't always need them. It can show an ongoing action (and its visible result) without a specific duration."
+    }
+  ],
+  "orden": 13
+}

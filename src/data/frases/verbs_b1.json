@@ -1,0 +1,198 @@
+{
+  "id": "verbs_b1",
+  "titulo": "Verbos B1 - Tiempos Complejos",
+  "descripcion": "Perfecciona tu uso de los tiempos verbales del nivel B1. Incluye presente perfecto, pasado continuo, futuro y condicionales.",
+  "nivel": "B1",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con pasado continuo",
+      "frase": "While I [was studying], my friend called me.",
+      "pistas": [
+        "study"
+      ],
+      "explicacion": "Pasado continuo: was/were + verb + ing. Usamos 'was' con 'I'."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa con el futuro 'will':",
+      "frase": "Tomorrow it [will] rain.",
+      "errores": [
+        "will be",
+        "will to"
+      ],
+      "explicacion": "Después de 'will' usamos el infinitivo SIN 'to': will + infinitivo base. 'It will rain' es correcto."
+    },
+    {
+      "id": "3",
+      "formato": "responder",
+      "pregunta": "¿Cuál es el participio pasado de 'write'?",
+      "respuesta": [
+        "written"
+      ],
+      "explicacion": "Write - wrote - written. Es un verbo irregular."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa con el presente perfecto",
+      "frase": "She [has lived|has been living] in London for five years.",
+      "pistas": [
+        "live"
+      ],
+      "explicacion": "Present perfect con 'she': has + past participle. Usamos 'for' con períodos de tiempo."
+    },
+    {
+      "id": "5",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una pregunta en presente perfecto: 'Have / ever / you / been / to / Paris / ?'",
+      "palabras": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "to",
+        "Paris",
+        "?"
+      ],
+      "respuesta": [
+        "Have you ever been to Paris ?"
+      ],
+      "explicacion": "Pregunta en presente perfecto: Have + pronoun + ever + past participle + complement?"
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa con 'going to' future",
+      "frase": "Look at those clouds! It [is going to] rain.",
+      "pistas": [
+        "going to future"
+      ],
+      "explicacion": "Usamos 'going to' para predicciones basadas en evidencia presente."
+    },
+    {
+      "id": "7",
+      "formato": "responder",
+      "pregunta": "¿Cuál es el participio pasado de 'break'?",
+      "respuesta": [
+        "broken"
+      ],
+      "explicacion": "Break - broke - broken. Es un verbo irregular."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Completa con el condicional",
+      "frase": "If I won the lottery, I [would travel] around the world.",
+      "pistas": [
+        "travel"
+      ],
+      "explicacion": "Second conditional: If + past simple, would + infinitive (without 'to')."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Completa con el futuro perfecto:",
+      "frase": "By 2030, I [will have finished] my studies.",
+      "errores": [
+        "will finish",
+        "will be finishing"
+      ],
+      "explicacion": "Futuro perfecto: will + have + participio pasado. Se usa para acciones que estarán completadas en un momento futuro específico.",
+      "pistas": [
+        "finish"
+      ]
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa con el presente perfecto (be):",
+      "frase": "I [have] never [been] to Japan.",
+      "explicacion": "Presente perfecto: have/has + participio pasado. Con 'I' usamos 'have' y el participio de 'be' es 'been'."
+    },
+    {
+      "id": "11",
+      "formato": "corregir",
+      "enunciado": "Corrige el error con 'would':",
+      "incorrecta": "If I had more time, I would to learn Japanese.",
+      "respuesta": [
+        "If I had more time, I would learn Japanese."
+      ],
+      "explicacion": "Después de 'would' usamos infinitivo SIN 'to': I would go, not 'I would to go'."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado perfecto (leave):",
+      "frase": "When I arrived, they [had] already [left].",
+      "explicacion": "Pasado perfecto: had + participio pasado. Se usa para acciones que ocurrieron antes que otra acción en el pasado."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Completa con since o for:",
+      "frase": "She has studied English [since] 2020, and she has lived in Canada [for] three years.",
+      "explicacion": "Usamos 'since' para el momento específico cuando comenzó la acción (since 2020) y 'for' para la duración (for 3 years)."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Completa con present perfect: experiencia en la vida",
+      "frase": "I [have visited] Paris three times in my life.",
+      "pistas": [
+        "visit"
+      ],
+      "errores": [
+        "visited"
+      ],
+      "explicacion": "Present Perfect para experiencias de la vida (sin momento concreto)."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Completa con past continuous: acción en progreso en el pasado",
+      "frase": "At eight o'clock last night I [was watching] TV.",
+      "pistas": [
+        "watch"
+      ],
+      "explicacion": "Past Continuous para acciones en progreso en un momento del pasado."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Completa con 'will': decisión espontánea",
+      "frase": "'The phone is ringing.' - 'I [will answer] it.'",
+      "pistas": [
+        "answer"
+      ],
+      "errores": [
+        "am going to answer"
+      ],
+      "explicacion": "Will para decisiones espontáneas, tomadas en el momento de hablar."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Completa con 'would': situación hipotética",
+      "frase": "If I had wings, I [would fly] over the mountains.",
+      "pistas": [
+        "fly"
+      ],
+      "explicacion": "Would para situaciones hipotéticas o imaginarias."
+    },
+    {
+      "id": "18",
+      "formato": "corregir",
+      "enunciado": "Corrige el error de presente perfecto:",
+      "incorrecta": "He have finished his homework.",
+      "respuesta": [
+        "He has finished his homework."
+      ],
+      "explicacion": "Con 'he', 'she', 'it' usamos 'has' en presente perfecto."
+    }
+  ],
+  "orden": 16
+}

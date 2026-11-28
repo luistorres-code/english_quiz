@@ -1,0 +1,352 @@
+{
+  "id": "either_neither_so_b1",
+  "titulo": "Either, Neither, So - Agreement and Alternatives B1",
+  "descripcion": "Domina el uso de 'either', 'neither' y 'so' para expresar acuerdo, desacuerdo, alternativas y respuestas cortas en inglés.",
+  "nivel": "B1",
+  "punto": "either_neither_so",
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "'I don't like coffee.' - '[Neither|Nor] do I.'",
+      "errores": [
+        "So",
+        "Either"
+      ],
+      "explicacion": "'Neither do I' is used to agree with a negative statement. 'So' is for positive statements, and 'either' is used differently.",
+      "pista": "When agreeing with a negative statement, which word do we use?"
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Express agreement with a positive statement:",
+      "frase": "'I love pizza.' - '[So] do I.'",
+      "pistas": [
+        "agreement with positive"
+      ],
+      "explicacion": "'So do I' is used to agree with a positive statement. The structure is: So + auxiliary verb + subject."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Responde de acuerdo a: 'I can't swim.'",
+      "frase": "[Neither|Nor] can I.",
+      "errores": [
+        "So",
+        "Either"
+      ],
+      "explicacion": "'Neither can I' agrees with the negative statement 'I can't swim.' We use the same auxiliary verb (can) in the response.",
+      "pista": "The original statement is negative and uses 'can't'."
+    },
+    {
+      "id": "4",
+      "formato": "responder",
+      "pregunta": "Complete the agreement: 'She has been to Paris.' - '_____ have I.'",
+      "respuesta": [
+        "So"
+      ],
+      "explicacion": "'So have I' agrees with the positive statement. We use 'so' + auxiliary verb 'have' + subject."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Complete with either/or:",
+      "frase": "You can choose [either] tea or coffee.",
+      "pistas": [
+        "choice between two"
+      ],
+      "explicacion": "'Either...or' is used to present two alternatives or choices. Either comes before the first option."
+    },
+    {
+      "id": "6",
+      "formato": "ordenar",
+      "enunciado": "Responde de acuerdo a: 'I don't like spicy food.'",
+      "palabras": [
+        "do",
+        "Neither",
+        "I"
+      ],
+      "respuesta": [
+        "Neither do I"
+      ],
+      "explicacion": "For agreeing with negative statements: Neither + auxiliary verb + subject."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "'I haven't finished my homework.' - '[Neither|Nor] have I.'",
+      "errores": [
+        "So",
+        "Either"
+      ],
+      "explicacion": "'Neither have I' agrees with the negative statement. We use 'neither' + the same auxiliary verb (have).",
+      "pista": "The original statement is negative (haven't)."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Express that you don't want either option:",
+      "frase": "I don't want [either] tea or coffee.",
+      "pistas": [
+        "negative choice"
+      ],
+      "explicacion": "In negative sentences, 'either' is used with 'or' to mean 'not this one or that one.'"
+    },
+    {
+      "id": "9",
+      "formato": "responder",
+      "pregunta": "What's the correct response to 'I will be there'?",
+      "respuesta": [
+        "So will I",
+        "Me too"
+      ],
+      "explicacion": "'So will I' agrees with the positive future statement. We use 'so' + auxiliary 'will' + subject."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "I don't like [either] tea or coffee.",
+      "errores": [
+        "so",
+        "neither"
+      ],
+      "explicacion": "In negative sentences, we use 'either...or' to mean 'not this or that.' 'I don't like either tea or coffee.'",
+      "pista": "This is a negative sentence presenting two options."
+    },
+    {
+      "id": "11",
+      "formato": "ordenar",
+      "enunciado": "Form a sentence with either/or:",
+      "palabras": [
+        "can",
+        "either",
+        "walk",
+        "or",
+        "take",
+        "the",
+        "bus",
+        "We"
+      ],
+      "respuesta": [
+        "We can either walk or take the bus"
+      ],
+      "explicacion": "Either...or structure: Subject + verb + either + option 1 + or + option 2."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Complete the neither/nor structure:",
+      "frase": "[Neither] John nor Mary likes vegetables.",
+      "pistas": [
+        "negative choice"
+      ],
+      "explicacion": "'Neither...nor' means 'not this one and not that one either.' It's a negative structure affecting both options."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Responde de acuerdo a: 'I don't have any money.'",
+      "frase": "[Neither|Nor] do I.",
+      "errores": [
+        "So",
+        "Either"
+      ],
+      "explicacion": "'Neither do I' agrees with the negative statement. We use 'neither' + auxiliary 'do' + subject.",
+      "pista": "The statement is negative ('don't have')."
+    },
+    {
+      "id": "14",
+      "formato": "responder",
+      "pregunta": "Complete: 'I wasn't at the party.' - '_____ was I.'",
+      "respuesta": [
+        "Neither",
+        "Nor"
+      ],
+      "explicacion": "'Neither was I' agrees with the negative past statement. We use 'neither' + was + subject."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Offer two alternatives:",
+      "frase": "You can [either] call me or send an email.",
+      "pistas": [
+        "first alternative"
+      ],
+      "explicacion": "'Either...or' presents two possible choices or alternatives. Either introduces the first option."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Complete",
+      "frase": "[Neither] my brother nor my sister likes sports.",
+      "errores": [
+        "So",
+        "Either"
+      ],
+      "explicacion": "'Neither...nor' means both options are negative. 'Neither my brother nor my sister likes sports' = both don't like sports.",
+      "pista": "This is a negative statement about both people."
+    },
+    {
+      "id": "17",
+      "formato": "ordenar",
+      "enunciado": "Form agreement with: 'I have never been to Japan.'",
+      "palabras": [
+        "Neither",
+        "have",
+        "I"
+      ],
+      "respuesta": [
+        "Neither have I"
+      ],
+      "explicacion": "Agreement with negative present perfect: Neither + have + subject. 'Never' makes the original statement negative."
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Complete the negative agreement:",
+      "frase": "'I don't speak French.' - '[Neither|Nor] do I.'",
+      "pistas": [
+        "negative agreement"
+      ],
+      "explicacion": "'Neither do I' agrees with the negative statement 'I don't speak French.' We use the same auxiliary verb 'do'."
+    },
+    {
+      "id": "19",
+      "formato": "completar",
+      "explicacion": "'Neither...nor' is used to express that you don't like either of two options. It's a negative structure for both choices.",
+      "enunciado": "Completa: no te gusta ninguna de las dos opciones",
+      "frase": "I like [neither] the red one [nor] the blue one.",
+      "pistas": [
+        "ni…",
+        "…ni"
+      ]
+    },
+    {
+      "id": "20",
+      "formato": "corregir",
+      "enunciado": "Corrige la respuesta a: 'I don't like horror films.'",
+      "incorrecta": "Either do I.",
+      "respuesta": [
+        "Neither do I.",
+        "Nor do I.",
+        "I don't either.",
+        "Me neither."
+      ],
+      "explicacion": "'Either' is not used to agree at the start of a reply. 'Neither' agrees with negative statements ('so' with positive ones); 'either' goes at the end: 'I don't either.'"
+    },
+    {
+      "id": "21",
+      "formato": "completar",
+      "enunciado": "Completa con so, neither o either:",
+      "frase": "A: I love jazz. B: [So] do I. A: My sister doesn't like it. B: [Neither|Nor] does my brother. We can listen to [either] jazz or rock tonight.",
+      "pistas": [
+        "acuerdo con afirmación",
+        "acuerdo con negación",
+        "alternativas"
+      ],
+      "explicacion": "So: agreement with positive; Neither: agreement with negative; Either: alternatives/choices (with or)."
+    },
+    {
+      "id": "22",
+      "formato": "completar",
+      "enunciado": "Responde de acuerdo a: 'I am tired.'",
+      "frase": "So [am] I.",
+      "pistas": [
+        "auxiliar"
+      ],
+      "errores": [
+        "do"
+      ],
+      "explicacion": "'So am I' correctly agrees with the positive statement 'I am tired.' We use 'so' + be verb 'am' + subject."
+    },
+    {
+      "id": "23",
+      "formato": "completar",
+      "enunciado": "Reescribe con neither…nor (mismo significado):",
+      "frase": "I don't like either tea or coffee. = I like [neither] tea [nor] coffee.",
+      "pistas": [
+        "ni…",
+        "…ni"
+      ],
+      "explicacion": "'Neither...nor' is used instead of 'not either...or': 'I like neither tea nor coffee' = 'I don't like either tea or coffee.'"
+    },
+    {
+      "id": "24",
+      "formato": "responder",
+      "pregunta": "Agree with: 'I'm hungry.'",
+      "respuesta": [
+        "So am I",
+        "Me too"
+      ],
+      "explicacion": "Positive statement with 'be' → So + am + I."
+    },
+    {
+      "id": "25",
+      "formato": "responder",
+      "pregunta": "Agree with: 'I can't drive.'",
+      "respuesta": [
+        "Neither can I",
+        "Nor can I",
+        "Me neither"
+      ],
+      "explicacion": "Negative statement with 'can' → Neither + can + I."
+    },
+    {
+      "id": "26",
+      "formato": "responder",
+      "pregunta": "Agree with: 'I have a car.'",
+      "respuesta": [
+        "So do I",
+        "Me too"
+      ],
+      "explicacion": "'Have' as a main verb (present simple) → So + do + I."
+    },
+    {
+      "id": "27",
+      "formato": "responder",
+      "pregunta": "Agree with: 'I won't go.'",
+      "respuesta": [
+        "Neither will I",
+        "Nor will I",
+        "Me neither"
+      ],
+      "explicacion": "Negative future with 'won't' → Neither + will + I."
+    },
+    {
+      "id": "28",
+      "formato": "completar",
+      "enunciado": "Completa con el auxiliar correcto:",
+      "frase": "A: I like pizza. B: So [do] I. A: I went to Rome last year. B: So [did] I.",
+      "pistas": [
+        "auxiliar presente",
+        "auxiliar pasado"
+      ],
+      "explicacion": "The auxiliary verb in the agreement must match the original statement. 'I like pizza' → 'So do I'; 'I went' → 'So did I'."
+    },
+    {
+      "id": "29",
+      "formato": "traducir",
+      "es": "Ni Ana ni Pedro vinieron a la fiesta.",
+      "respuesta": [
+        "Neither Ana nor Pedro came to the party.",
+        "Neither Ana nor Pedro went to the party."
+      ],
+      "explicacion": "Neither...nor: negative about both options. The verb is affirmative."
+    },
+    {
+      "id": "30",
+      "formato": "completar",
+      "enunciado": "Completa: presentar dos opciones",
+      "frase": "You can pay [either] in cash [or] by card.",
+      "pistas": [
+        "o…",
+        "…o"
+      ],
+      "explicacion": "Either...or presents two choices."
+    }
+  ],
+  "orden": 10
+}

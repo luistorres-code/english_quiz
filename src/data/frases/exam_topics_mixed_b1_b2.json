@@ -1,0 +1,406 @@
+{
+  "id": "exam_topics_mixed_b1_b2",
+  "titulo": "Examen de Gramática - Temas del Examen B1-B2",
+  "descripcion": "Examen completo que cubre todos los temas: Negative Questions, Tag Questions, Exclamatory Sentences, Clauses of Result, Reflexive Pronouns, y Past Perfect Simple. Prepárate para tu examen con 32 reactivos variados.",
+  "nivel": "B1-B2",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa la pregunta negativa",
+      "frase": "[Don't you] like pizza?",
+      "errores": [
+        "Do you don't",
+        "You don't"
+      ],
+      "explicacion": "Correct formation: auxiliary negative + subject + main verb.",
+      "pista": "Remember: auxiliary negative + subject + main verb + ?"
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete the tag question:",
+      "frase": "She works here, [doesn't she]?",
+      "pistas": [
+        "tag question"
+      ],
+      "explicacion": "Main clause is positive ('works'), so the tag is negative ('doesn't'). Third person singular uses 'doesn't'."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa la exclamación",
+      "frase": "[What a] beautiful day!",
+      "errores": [
+        "How a",
+        "What"
+      ],
+      "explicacion": "Correct structure: What + a + adjective + singular countable noun + !",
+      "pista": "What is used with nouns, How is used with adjectives/adverbs."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Complete the exclamatory sentence:",
+      "frase": "[How] difficult this exam is!",
+      "pistas": [
+        "exclamatory word"
+      ],
+      "explicacion": "'How' is used before adjectives. 'How difficult!' focuses on the degree of difficulty."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Completa con so o such",
+      "frase": "The exam was [so] easy that I finished quickly.",
+      "errores": [
+        "such",
+        "such an"
+      ],
+      "explicacion": "Correct structure: so + adjective + that + result clause.",
+      "pista": "So + adjective/adverb + that, Such + noun + that"
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Complete with the correct reflexive pronoun:",
+      "frase": "I taught [myself] to play guitar.",
+      "pistas": [
+        "reflexive pronoun"
+      ],
+      "explicacion": "'Myself' is the reflexive pronoun for 'I'. It shows that the subject (I) performed the action on himself."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa en past perfect",
+      "frase": "When I arrived, they [had] already left.",
+      "errores": [
+        "have"
+      ],
+      "explicacion": "Past perfect (had left) shows an action completed before another past action (arrived).",
+      "pista": "Past perfect shows an action completed before another past action."
+    },
+    {
+      "id": "8",
+      "formato": "ordenar",
+      "enunciado": "Arrange these words to form a correct negative question:",
+      "palabras": [
+        "you",
+        "don't",
+        "coffee",
+        "like",
+        "?"
+      ],
+      "respuesta": [
+        "don't you like coffee ?"
+      ],
+      "explicacion": "Negative questions follow: auxiliary negative + subject + main verb + object + ?"
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Completa con such",
+      "frase": "It was [such a] difficult exam that many students failed.",
+      "pistas": [
+        "such + article"
+      ],
+      "explicacion": "'Such' is used with nouns. With singular countable nouns, we need 'such a/an + adjective + noun'."
+    },
+    {
+      "id": "10",
+      "formato": "responder",
+      "pregunta": "What is the reflexive pronoun for 'they'?",
+      "respuesta": [
+        "themselves"
+      ],
+      "explicacion": "'Themselves' is the reflexive pronoun for the subject 'they'."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Complete with the correct structure:",
+      "frase": "He drives [so] slowly [that] everyone overtakes him.",
+      "pistas": [
+        "so/such",
+        "conector"
+      ],
+      "explicacion": "'So + adverb + that' structure. 'Slowly' is an adverb describing how he drives."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Completa con el pronombre reflexivo",
+      "frase": "We enjoyed [ourselves] at the party.",
+      "explicacion": "Correct - the subject 'we' performed the action on themselves.",
+      "pista": "Reflexive pronouns are used when the subject does something to/for themselves."
+    },
+    {
+      "id": "13",
+      "formato": "ordenar",
+      "enunciado": "Arrange to form a correct past perfect sentence:",
+      "palabras": [
+        "I",
+        "had",
+        "finished",
+        "homework",
+        "my",
+        "dinner",
+        "before"
+      ],
+      "respuesta": [
+        "I had finished my homework before dinner"
+      ],
+      "explicacion": "Past perfect structure: Subject + had + past participle + object + time expression."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Complete the tag question for 'I am right':",
+      "frase": "I am right, [aren't I]?",
+      "pistas": [
+        "special tag"
+      ],
+      "explicacion": "Special case: with 'I am', the tag question is 'aren't I?' (not 'amn't I?' which doesn't exist)."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Completa la exclamación (énfasis en el adjetivo)",
+      "frase": "[How] expensive these cars are!",
+      "errores": [
+        "What",
+        "So"
+      ],
+      "explicacion": "'How' focuses on the adjective 'expensive' without mentioning the noun.",
+      "pista": "'How' emphasizes the quality/adjective, 'What' emphasizes the noun."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Complete the clause of result:",
+      "frase": "There was [such] heavy traffic [that] we were two hours late.",
+      "pistas": [
+        "so/such",
+        "conector"
+      ],
+      "explicacion": "'Such + adjective + uncountable noun + that'. 'Traffic' is uncountable, so no article is needed."
+    },
+    {
+      "id": "17",
+      "formato": "responder",
+      "pregunta": "Transform to exclamatory: 'The weather is very bad.' (using 'What')",
+      "respuesta": [
+        "What terrible weather!",
+        "What bad weather!",
+        "What awful weather!"
+      ],
+      "explicacion": "Structure: What + adjective + uncountable noun + ! (no article with uncountable nouns)."
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Completa la pregunta negativa",
+      "frase": "[Isn't she|Is she not] coming to the party?",
+      "errores": [
+        "She isn't",
+        "Doesn't she"
+      ],
+      "explicacion": "Correct present continuous negative question structure.",
+      "pista": "Use contracted forms in negative questions for natural speech."
+    },
+    {
+      "id": "19",
+      "formato": "completar",
+      "enunciado": "Complete the past perfect sentence:",
+      "frase": "She was tired because she [had been working] all night.",
+      "pistas": [
+        "past perfect progressive"
+      ],
+      "explicacion": "Past perfect progressive (had been + -ing) shows duration of an action before another past action."
+    },
+    {
+      "id": "20",
+      "formato": "completar",
+      "enunciado": "Complete the exclamatory sentence:",
+      "frase": "[What] lovely children they are!",
+      "pistas": [
+        "exclamatory word"
+      ],
+      "explicacion": "'What' is used with nouns (children). The structure is: What + adjective + plural noun + subject + verb!"
+    },
+    {
+      "id": "21",
+      "formato": "completar",
+      "enunciado": "Completa con so o such",
+      "frase": "He is [such a] good teacher that everyone loves him.",
+      "errores": [
+        "so a",
+        "such"
+      ],
+      "explicacion": "Correct: such + a + adjective + singular countable noun + that + result.",
+      "pista": "Such + a/an + adjective + singular countable noun + that"
+    },
+    {
+      "id": "22",
+      "formato": "ordenar",
+      "enunciado": "Arrange to form a correct exclamatory sentence:",
+      "palabras": [
+        "fast",
+        "how",
+        "he",
+        "runs",
+        "!"
+      ],
+      "respuesta": [
+        "how fast he runs !"
+      ],
+      "explicacion": "Structure: How + adjective/adverb + subject + verb + !"
+    },
+    {
+      "id": "23",
+      "formato": "responder",
+      "pregunta": "What reflexive pronoun goes with 'he'?",
+      "respuesta": [
+        "himself"
+      ],
+      "explicacion": "'Himself' is the reflexive pronoun corresponding to the subject 'he'."
+    },
+    {
+      "id": "24",
+      "formato": "completar",
+      "enunciado": "Complete the tag question for negative statements:",
+      "frase": "They won't be late, [will they]?",
+      "pistas": [
+        "positive tag"
+      ],
+      "explicacion": "Negative statement ('won't') requires positive tag ('will'). Always use the same auxiliary verb."
+    },
+    {
+      "id": "25",
+      "formato": "completar",
+      "enunciado": "Completa la tag question",
+      "frase": "It's a beautiful day, [isn't it]?",
+      "explicacion": "Regla básica: afirmación positiva + tag negativa, afirmación negativa + tag positiva. Ejemplo: 'You are coming, aren't you?'"
+    },
+    {
+      "id": "26",
+      "formato": "corregir",
+      "enunciado": "Corrige el error",
+      "incorrecta": "She feels herself tired.",
+      "respuesta": [
+        "She feels tired."
+      ],
+      "explicacion": "El verbo 'feel' no lleva pronombre reflexivo en inglés (aunque en español sea 'sentirse'). Lo correcto es 'She feels tired.'"
+    },
+    {
+      "id": "27",
+      "formato": "completar",
+      "enunciado": "Completa la tag question",
+      "frase": "You are coming, [aren't you]?",
+      "pista": "Positiva + tag negativa."
+    },
+    {
+      "id": "28",
+      "formato": "completar",
+      "enunciado": "Completa la tag question",
+      "frase": "She doesn't work here, [does she]?",
+      "pista": "Negativa + tag positiva."
+    },
+    {
+      "id": "29",
+      "formato": "completar",
+      "enunciado": "Completa la tag question",
+      "frase": "They will help us, [won't they]?",
+      "pista": "Positiva + tag negativa."
+    },
+    {
+      "id": "30",
+      "formato": "completar",
+      "enunciado": "Responde según la realidad: SÍ tienes coche.",
+      "frase": "A: Don't you have a car? B: [Yes], I [do].",
+      "pistas": [
+        "sí/no",
+        "auxiliar"
+      ],
+      "explicacion": "Se responde según la realidad, no según la forma negativa de la pregunta: si tienes coche, 'Yes, I do'."
+    },
+    {
+      "id": "31",
+      "formato": "completar",
+      "enunciado": "Completa la exclamación",
+      "frase": "[What] beautiful flowers!",
+      "errores": [
+        "What a",
+        "How"
+      ],
+      "explicacion": "Con sustantivos contables en plural: What + adjetivo + sustantivo plural + ! (sin artículo)."
+    },
+    {
+      "id": "32",
+      "formato": "completar",
+      "enunciado": "Completa: solo, sin ayuda de nadie",
+      "frase": "I painted the whole house [by myself|on my own|alone].",
+      "explicacion": "'By + pronombre reflexivo' enfatiza hacer algo de forma independiente, sin ayuda."
+    },
+    {
+      "id": "33",
+      "formato": "responder",
+      "pregunta": "Make it a negative question: 'You like ice cream.'",
+      "respuesta": [
+        "Don't you like ice cream?"
+      ],
+      "explicacion": "Pregunta negativa: auxiliar negativo + sujeto + verbo + ?"
+    },
+    {
+      "id": "34",
+      "formato": "completar",
+      "enunciado": "Añade la tag question",
+      "frase": "You like ice cream, [don't you]?",
+      "explicacion": "Tag question: afirmación + auxiliar + pronombre + ?"
+    },
+    {
+      "id": "35",
+      "formato": "responder",
+      "pregunta": "Make it exclamatory with 'How': 'This ice cream is very delicious.'",
+      "respuesta": [
+        "How delicious this ice cream is!",
+        "How delicious!"
+      ],
+      "explicacion": "Exclamativa: How + adjetivo + sujeto + verbo + !"
+    },
+    {
+      "id": "36",
+      "formato": "corregir",
+      "enunciado": "Corrige el error",
+      "incorrecta": "I get up myself at seven every day.",
+      "respuesta": [
+        "I get up at seven every day."
+      ],
+      "explicacion": "Muchos verbos reflexivos en español no lo son en inglés (levantarse → get up, sentirse → feel)."
+    },
+    {
+      "id": "37",
+      "formato": "traducir",
+      "es": "Me siento cansado.",
+      "respuesta": [
+        "I feel tired.",
+        "I am feeling tired."
+      ],
+      "explicacion": "'Sentirse' → 'feel', sin pronombre reflexivo."
+    },
+    {
+      "id": "38",
+      "formato": "completar",
+      "enunciado": "Responde según la realidad: NO viste la película.",
+      "frase": "A: Didn't you see the movie? B: [No], I [didn't].",
+      "pistas": [
+        "sí/no",
+        "auxiliar"
+      ],
+      "explicacion": "Se responde según la realidad: si no la viste, 'No, I didn't'."
+    }
+  ],
+  "orden": 18
+}

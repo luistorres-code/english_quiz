@@ -1,0 +1,149 @@
+{
+  "id": "first_steps_2",
+  "titulo": "A1: Primeros Pasos en Inglés",
+  "descripcion": "¡Vamos a construir las bases! Practica el verbo 'to be', los artículos y el vocabulario básico para hablar de ti mismo y de tu entorno.",
+  "nivel": "A1",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con el verbo 'to be':",
+      "frase": "I [am] a student.",
+      "errores": [
+        "is",
+        "are"
+      ],
+      "pista": "Con el pronombre 'I', usamos 'am'."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Completa la oración: 'They live in ______ big house.'",
+      "frase": "They live in [a] big house.",
+      "pista": "Usa un artículo indefinido antes de la palabra 'big'."
+    },
+    {
+      "id": "3",
+      "formato": "responder",
+      "pregunta": "¿Qué día viene después del miércoles?",
+      "respuesta": [
+        "Thursday"
+      ],
+      "pista": "Empieza por 'Th'."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa con el presente simple (go):",
+      "frase": "He [goes] to work by bus every day.",
+      "errores": [
+        "go",
+        "went"
+      ],
+      "pista": "Con 'he', 'she' o 'it', a los verbos se les añade 'es' o 's'."
+    },
+    {
+      "id": "5",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una oración: 'are / from / They / Italy'.",
+      "palabras": [
+        "They",
+        "are",
+        "from",
+        "Italy"
+      ],
+      "respuesta": [
+        "They are from Italy"
+      ],
+      "pista": "La oración completa es 'They are from Italy'."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa la oración: 'She has ______ old book.'",
+      "frase": "She has [an] old book.",
+      "pista": "La palabra 'old' comienza con sonido de vocal."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa con el pronombre correcto:",
+      "frase": "This is my sister. [She] is a doctor.",
+      "errores": [
+        "He",
+        "It"
+      ],
+      "pista": "La palabra 'sister' es femenina."
+    },
+    {
+      "id": "8",
+      "formato": "ordenar",
+      "enunciado": "Ordena las palabras para formar una pregunta: 'you / Are / tired / ?'.",
+      "palabras": [
+        "Are",
+        "you",
+        "tired",
+        "?"
+      ],
+      "respuesta": [
+        "Are you tired ?"
+      ],
+      "pista": "La pregunta correcta es 'Are you tired?'."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Completa con el adjetivo posesivo correcto: 'I love ______ dog.'",
+      "frase": "I love [my] dog.",
+      "pista": "El adjetivo posesivo para 'I' es 'my'."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Escribe el número 9 en letras:",
+      "frase": "It's [nine] o'clock.",
+      "errores": [
+        "ninet",
+        "ninty"
+      ],
+      "pista": "La pronunciación correcta de 9 es 'nine'."
+    },
+    {
+      "id": "11",
+      "formato": "corregir",
+      "enunciado": "Corrige el error del verbo 'to be':",
+      "incorrecta": "You is from Spain.",
+      "respuesta": [
+        "You are from Spain."
+      ],
+      "explicacion": "Con 'you', 'we' y 'they' usamos 'are'."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Completa con el opuesto:",
+      "frase": "An elephant is big, but a mouse is [small|little]. Summer is hot, but winter is [cold]. I was sad yesterday, but today I am [happy].",
+      "pistas": [
+        "pequeño",
+        "frío",
+        "feliz"
+      ],
+      "pista": "Piensa en los contrarios."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Completa con el plural de child:",
+      "frase": "I have one child, and my sister has three [children].",
+      "pistas": [
+        "niños"
+      ],
+      "errores": [
+        "childs"
+      ],
+      "explicacion": "'Children' es el plural irregular de 'child'."
+    }
+  ],
+  "orden": 1
+}

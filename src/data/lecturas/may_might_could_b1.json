@@ -1,0 +1,32 @@
+{
+  "id": "may_might_could_b1",
+  "titulo": null,
+  "enunciado": "Read the weather forecast and answer the questions:",
+  "texto": [
+    "Tomorrow's weather forecast shows mixed conditions across the region. In the morning, it may be sunny with temperatures around 20°C. However, clouds might develop by afternoon, and there could be some light rain in the evening.",
+    "The meteorologist explained: 'We may see a high-pressure system moving in, but it might not be strong enough to prevent the rain. People could experience both sunshine and showers throughout the day.'"
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "According to the forecast, what is most likely to happen in the morning?",
+      "formato": "elegir",
+      "opciones": [
+        "It will definitely be sunny",
+        "It may be sunny",
+        "It might rain"
+      ],
+      "respuesta": "It may be sunny"
+    },
+    {
+      "id": "2",
+      "pregunta": "What modal verb is used to express the weakest possibility in the text?",
+      "formato": "responder",
+      "respuesta": [
+        "might"
+      ]
+    }
+  ],
+  "nivel": "B1",
+  "fuente": "May, Might, Could - Modal Verbs B1"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "true_false_quiz",
+  "titulo": "True or False: English Grammar Basics",
+  "descripcion": "Test your knowledge of basic English grammar rules.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "corregir",
+      "enunciado": "Corrige el error",
+      "incorrecta": "She don't like pizza.",
+      "respuesta": [
+        "She doesn't like pizza."
+      ],
+      "explicacion": "Con 'she' (tercera persona singular) se usa 'doesn't'."
+    },
+    {
+      "id": "2",
+      "formato": "traducir",
+      "es": "Mi coche nuevo es rojo.",
+      "respuesta": [
+        "My new car is red."
+      ],
+      "explicacion": "Los adjetivos suelen ir antes del sustantivo ('new car'), pero también pueden ir después de verbos copulativos como 'be' ('is red')."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa con el pasado de 'go'",
+      "frase": "Last summer we [went] to the beach.",
+      "errores": [
+        "goed",
+        "gone"
+      ],
+      "explicacion": "'Went' es el pasado del verbo irregular 'go'."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa con a o an",
+      "frase": "I ate [an] apple and waited for [an] hour.",
+      "pistas": [
+        "a/an",
+        "a/an"
+      ],
+      "explicacion": "Se usa 'an' antes de sonido vocálico (an apple, an hour: la 'h' no se pronuncia)."
+    },
+    {
+      "id": "5",
+      "formato": "corregir",
+      "enunciado": "Corrige el error",
+      "incorrecta": "Can you give me an information about the trip?",
+      "respuesta": [
+        "Can you give me some information about the trip?",
+        "Can you give me information about the trip?",
+        "Can you give me a piece of information about the trip?"
+      ],
+      "explicacion": "'Information' es incontable: no se dice 'an information' ni 'informations'."
+    },
+    {
+      "id": "6",
+      "formato": "corregir",
+      "enunciado": "Corrige la doble negación",
+      "incorrecta": "I don't know nothing about it.",
+      "respuesta": [
+        "I don't know anything about it.",
+        "I know nothing about it."
+      ],
+      "explicacion": "En inglés estándar la doble negación es incorrecta: 'I don't know anything' o 'I know nothing'."
+    },
+    {
+      "id": "7",
+      "formato": "corregir",
+      "enunciado": "Corrige el tiempo verbal",
+      "incorrecta": "I have seen that film yesterday.",
+      "respuesta": [
+        "I saw that film yesterday."
+      ],
+      "explicacion": "El present perfect no se usa con un momento concreto del pasado ('yesterday'); ahí va el pasado simple."
+    },
+    {
+      "id": "8",
+      "formato": "corregir",
+      "enunciado": "Corrige el error",
+      "incorrecta": "She smiled at me friendly.",
+      "respuesta": [
+        "She smiled at me in a friendly way.",
+        "She smiled at me in a friendly manner."
+      ],
+      "explicacion": "No todas las palabras en '-ly' son adverbios: 'friendly', 'lonely' y 'lovely' son adjetivos. Por eso se dice 'in a friendly way'."
+    }
+  ],
+  "orden": 44
+}

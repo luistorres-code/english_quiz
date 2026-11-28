@@ -1,0 +1,91 @@
+{
+  "id": "general_vocabulary",
+  "titulo": "Quiz: Vocabulario General",
+  "descripcion": "Este quiz te ayudará a recordar las palabras y frases de vocabulario vistas en las páginas de tu libro de texto, incluyendo la sección 'Round-up'.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa la oración",
+      "frase": "I have a [sore] throat and a fever.",
+      "errores": [
+        "hurt",
+        "painful",
+        "ache"
+      ],
+      "explicacion": "'Sore' significa 'dolorido' y es la palabra correcta para describir una 'garganta dolorida'.",
+      "pista": "La palabra que buscas es un adjetivo que significa 'dolorido'."
+    },
+    {
+      "id": "2",
+      "formato": "traducir",
+      "explicacion": "'Make a specific decision' = tomar una decisión concreta y deliberada sobre un tema. En inglés se dice 'make a decision' (no 'do a decision').",
+      "pista": "Tomar una decisión = 'make a decision'.",
+      "es": "Tenemos que tomar una decisión concreta.",
+      "respuesta": [
+        "We have to make a specific decision",
+        "We need to make a specific decision",
+        "We must make a specific decision",
+        "We have to make a concrete decision",
+        "We need to make a concrete decision",
+        "We must make a concrete decision"
+      ]
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra que significa «compañero» (de estudio o trabajo)",
+      "frase": "I went to the party with some of my [fellow] students.",
+      "pista": "Se usa delante del sustantivo: 'my ___ students', 'my ___ workers'.",
+      "explicacion": "'Fellow' se usa para referirse a un compañero, alguien con quien se comparte una actividad: fellow students, fellow workers."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa con un sinónimo de 'ridiculous'",
+      "frase": "That's a ridiculous idea. = That's an [absurd] idea.",
+      "pista": "Muy tonto o sin sentido. Fíjate en el artículo 'an'.",
+      "explicacion": "'Absurd' es un sinónimo directo de 'ridiculous': algo muy tonto o ilógico."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra que significa «el público»",
+      "frase": "At the end of the play, the [audience] stood up and clapped.",
+      "pista": "El público de una obra de teatro o un concierto.",
+      "explicacion": "'Audience' es el grupo de espectadores u oyentes. 'Flock' y 'herd' son grupos de animales; 'mob' es una multitud desordenada."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa con el adjetivo que significa «fétido»",
+      "frase": "The water in the old pond had a [fetid|foul] smell.",
+      "pista": "Un olor fuerte y desagradable, como algo podrido.",
+      "explicacion": "'Fetid' describe un olor muy fuerte y desagradable. 'Fragrant' y 'aromatic' son olores agradables."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra que significa «defecto, imperfección»",
+      "frase": "The diamond looked perfect, but it had a small [flaw|defect].",
+      "pista": "Un fallo en algo, como en un diamante o en un plan.",
+      "explicacion": "Un 'flaw' es una marca, defecto o debilidad. Lo contrario sería una 'virtue' o un 'asset'."
+    },
+    {
+      "id": "8",
+      "formato": "responder",
+      "pregunta": "A person who receives something, like a gift or a letter:",
+      "respuesta": [
+        "recipient",
+        "a recipient",
+        "the recipient",
+        "receiver"
+      ],
+      "pista": "Empieza por 'r'. Lo contrario de 'sender'.",
+      "explicacion": "Un 'recipient' es la persona que recibe algo. Quien lo da es el 'donor' o 'giver', y quien lo envía, el 'sender'."
+    }
+  ],
+  "orden": 36
+}

@@ -1,0 +1,216 @@
+{
+  "id": "verb_tenses_reported_questions_mixed",
+  "titulo": "Tiempos Verbales y Discurso Indirecto - Práctica Mixta",
+  "descripcion": "Ejercicios completos para dominar past simple, present perfect y preguntas indirectas/reported questions.",
+  "nivel": "Mixto",
+  "punto": "reported_speech",
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Choose the correct tense",
+      "frase": "I [have been] to London three times this year.",
+      "errores": [
+        "went",
+        "was",
+        "have gone"
+      ],
+      "explicacion": "Present perfect se usa para experiencias hasta ahora. 'This year' indica un período que continúa hasta el presente.",
+      "pista": "Piensa si la acción tiene conexión con el presente o está completamente en el pasado."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete with the correct past simple form:",
+      "frase": "Yesterday, she [bought] a new dress for the party.",
+      "pistas": [
+        "past simple de 'buy'"
+      ],
+      "pista": "'Buy' es un verbo irregular: buy → bought → bought."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Complete with 'for' or 'since':",
+      "frase": "I have lived here [since] 2020.",
+      "errores": [
+        "for",
+        "in"
+      ],
+      "explicacion": "Present perfect con 'since' + punto de inicio (2020); 'for' + duración (five years).",
+      "pista": "Present perfect no se usa con expresiones de tiempo específico del pasado."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Complete the text with the correct tenses:",
+      "frase": "Last week, I [met] an old friend. We [hadn't seen|haven't seen] each other for five years. She [told] me she [had moved|has moved] to a new city.",
+      "pistas": [
+        "past simple de 'meet'",
+        "negative de 'see' (perfect)",
+        "past simple de 'tell'",
+        "perfect de 'move'"
+      ],
+      "explicacion": "Past simple para eventos específicos (met, told) y present perfect para períodos de tiempo hasta ahora (haven't seen) o resultados presentes (has moved).",
+      "pista": "Usa past simple para acciones específicas del pasado y present perfect para experiencias o acciones con relevancia presente."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Transform this direct question into an indirect question",
+      "frase": "'Where do you live?' → Could you tell me [where you live]?",
+      "errores": [
+        "where do you live",
+        "where you do live",
+        "where are you living"
+      ],
+      "explicacion": "En preguntas indirectas, usamos orden de afirmación (sujeto + verbo) y eliminamos el auxiliar 'do'.",
+      "pista": "En preguntas indirectas, usa orden de afirmación y elimina auxiliares como 'do/does'."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Complete the indirect question:",
+      "frase": "Do you know [what time|when] the meeting [starts]?",
+      "pistas": [
+        "palabra interrogativa",
+        "verbo en orden afirmativo"
+      ],
+      "pista": "Pregunta indirecta: 'Do you know + what time + sujeto + verbo'."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Complete the reported question",
+      "frase": "He asked me [if|whether] I had finished my homework.",
+      "errores": [
+        "that",
+        "what",
+        "where"
+      ],
+      "explicacion": "Para reportar preguntas sí/no, usamos 'if' o 'whether'. 'If' es más común en inglés hablado.",
+      "pista": "Para reportar preguntas sí/no (yes/no questions), usa 'if' o 'whether'."
+    },
+    {
+      "id": "8",
+      "formato": "ordenar",
+      "enunciado": "Arrange these words to form a correct indirect question:",
+      "palabras": [
+        "Could",
+        "you",
+        "tell",
+        "me",
+        "what",
+        "your",
+        "name",
+        "is",
+        "?"
+      ],
+      "respuesta": [
+        "Could you tell me what your name is ?"
+      ],
+      "explicacion": "Estructura de pregunta indirecta: Could you tell me + palabra interrogativa + sujeto + verbo + ?"
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Complete with 'already' + present perfect of 'finish':",
+      "frase": "I [have already finished] my work.",
+      "errores": [
+        "have finished already",
+        "already have finished",
+        "have yet finished"
+      ],
+      "explicacion": "'Already' se usa en afirmativas con present perfect para indicar que algo pasó antes de lo esperado.",
+      "pista": "'Already' se usa en afirmativas, 'yet' en preguntas y negativas con present perfect."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Transform this to reported speech:",
+      "frase": "'What time does the store close?' → She asked me [what time] the store [closed].",
+      "pistas": [
+        "palabra interrogativa",
+        "verbo en pasado"
+      ],
+      "pista": "En reported speech, los tiempos verbales retroceden: present simple → past simple."
+    },
+    {
+      "id": "11",
+      "formato": "responder",
+      "pregunta": "What word do we use to introduce indirect yes/no questions in reported speech?",
+      "respuesta": [
+        "if",
+        "whether"
+      ],
+      "explicacion": "Para reportar preguntas sí/no usamos 'if' o 'whether'. Ejemplo: 'Are you coming?' → He asked if I was coming."
+    },
+    {
+      "id": "12",
+      "formato": "completar",
+      "enunciado": "Complete this conversation with correct tenses and indirect questions:",
+      "frase": "A: I [have never been] to Japan. [Have you ever visited] Tokyo? B: Yes, I [went] there last year. Could you tell me [why you want] to go there?",
+      "pistas": [
+        "present perfect negative",
+        "present perfect question",
+        "past simple",
+        "indirect question de 'Why do you want…?'"
+      ],
+      "explicacion": "Present perfect para experiencias de vida, past simple para tiempo específico, e indirect questions con orden afirmativo.",
+      "pista": "Usa present perfect para experiencias, past simple para acciones específicas del pasado, y orden afirmativo en preguntas indirectas."
+    },
+    {
+      "id": "13",
+      "formato": "corregir",
+      "incorrecta": "I have seen that movie last night.",
+      "respuesta": [
+        "I saw that movie last night"
+      ],
+      "explicacion": "'Last night' es una expresión de tiempo específico del pasado, por lo que se debe usar past simple. Present perfect no se usa con expresiones de tiempo específico del pasado."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Past simple (tiempo específico) vs present perfect (hasta ahora):",
+      "frase": "I [lived] in Paris in 2015, but I [have lived|have been living] in Madrid since 2018.",
+      "pistas": [
+        "live (en 2015)",
+        "live (desde 2018 hasta hoy)"
+      ],
+      "explicacion": "Past simple para un periodo terminado con tiempo específico; present perfect para algo que continúa hasta el presente."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Transform into an indirect question:",
+      "frase": "'Where is the bank?' → Could you tell me [where the bank is]?",
+      "pista": "En preguntas indirectas se usa orden afirmativo (sujeto + verbo).",
+      "explicacion": "Where is the bank? → where the bank is."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Transform into an indirect question:",
+      "frase": "'What time is it?' → Do you know [what time it is]?",
+      "pista": "Orden afirmativo: sujeto + verbo.",
+      "explicacion": "What time is it? → what time it is."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Transform into an indirect question:",
+      "frase": "'Are you busy?' → Could you tell me [if you are|whether you are] busy?",
+      "pista": "Preguntas sí/no: if/whether + orden afirmativo.",
+      "explicacion": "Are you busy? → if you are busy."
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Transform into an indirect question:",
+      "frase": "'How much does it cost?' → Do you know [how much it costs]?",
+      "pista": "Se elimina 'does' y el verbo lleva -s.",
+      "explicacion": "How much does it cost? → how much it costs (sin auxiliar)."
+    }
+  ],
+  "orden": 43
+}

@@ -1,0 +1,272 @@
+{
+  "id": "mixed_grammar_vocab_set2",
+  "titulo": "Set de Ejercicios Mixtos 2 - Gramática y Vocabulario",
+  "descripcion": "Segunda colección de ejercicios variados que integran todos los temas: obligación, preferencias, make/do, deducciones modales, adjetivos descriptivos, phrasal verbs, palabras confusas y vocabulario laboral.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa con make o do",
+      "frase": "I need to [make] an appointment with the dentist.",
+      "errores": [
+        "do",
+        "take"
+      ],
+      "explicacion": "'Make an appointment' es la expresión correcta.",
+      "pista": "¿Qué verbo se usa para crear una cita médica?"
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete with the correct modal for possibility:",
+      "frase": "She [might|may|could] be late because of the traffic.",
+      "pistas": [
+        "posibilidad"
+      ],
+      "pista": "'Might' expresa posibilidad cuando no estamos seguros."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Complete with the phrasal verb:",
+      "frase": "Can you [hold on|hang on] a minute? I need to finish this call.",
+      "pistas": [
+        "esperar"
+      ],
+      "pista": "'Hold on' significa esperar un momento."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa: deducción lógica sobre el pasado (casi seguro)",
+      "frase": "They [must have left] early - the meeting room is empty.",
+      "errores": [
+        "had to leave",
+        "should have left"
+      ],
+      "explicacion": "'Must have' + participio expresa deducción lógica sobre el pasado.",
+      "pista": "¿Qué estructura expresa conclusión lógica sobre eventos pasados?"
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Complete the expression:",
+      "frase": "Let me [do] some research before making a decision.",
+      "pistas": [
+        "hacer"
+      ],
+      "pista": "Con 'research' como actividad, usamos 'do'."
+    },
+    {
+      "id": "6",
+      "formato": "responder",
+      "pregunta": "Complete: After working 12 hours, I'm absolutely _____.",
+      "respuesta": [
+        "exhausted",
+        "knackered",
+        "worn out"
+      ],
+      "explicacion": "'Exhausted' expresa cansancio extremo después de mucho trabajo físico o mental."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Completa con el modal de obligación más fuerte",
+      "frase": "You [must] submit the report by Friday.",
+      "errores": [
+        "should",
+        "need to"
+      ],
+      "explicacion": "'Must' expresa la obligación más fuerte, especialmente en contextos formales.",
+      "pista": "¿Qué modal suena más autoritativo y definitivo?"
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Complete the phrasal verb:",
+      "frase": "Just [chill out] and stop worrying about the exam.",
+      "pistas": [
+        "relajarse"
+      ],
+      "pista": "'Chill out' significa relajarse o calmarse."
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Completa: expresa imposibilidad (deducción negativa)",
+      "frase": "That [can't|couldn't] be the right answer - it doesn't make sense.",
+      "pistas": [
+        "no puede"
+      ],
+      "pista": "'Can't' expresa imposibilidad o deducción negativa fuerte."
+    },
+    {
+      "id": "10",
+      "formato": "ordenar",
+      "enunciado": "Arrange to form a preference sentence:",
+      "palabras": [
+        "would",
+        "rather",
+        "I",
+        "tea",
+        "than",
+        "coffee",
+        "drink"
+      ],
+      "respuesta": [
+        "I would rather drink tea than coffee"
+      ],
+      "explicacion": "La estructura es: I would rather + verb + option 1 + than + option 2."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Complete with the extreme adjective:",
+      "frase": "I'm [starving|famished]! I haven't eaten since breakfast.",
+      "pistas": [
+        "muriéndose de hambre"
+      ],
+      "pista": "'Starving' expresa hambre extrema, más que 'hungry'."
+    },
+    {
+      "id": "12",
+      "formato": "corregir",
+      "enunciado": "Corrige el error",
+      "incorrecta": "She gave me some good advices about the job.",
+      "respuesta": [
+        "She gave me some good advice about the job."
+      ],
+      "explicacion": "'Advice' es incontable: no tiene plural. Decimos 'some advice' o 'a piece of advice'."
+    },
+    {
+      "id": "13",
+      "formato": "corregir",
+      "enunciado": "Corrige el error",
+      "incorrecta": "I need some informations about the course.",
+      "respuesta": [
+        "I need some information about the course."
+      ],
+      "explicacion": "Tanto 'information' como 'advice' son sustantivos incontables. No decimos 'informations' o 'advices'."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Completa: preferencia muy fuerte (would rather … than …)",
+      "frase": "I'd [rather] die [than] eat broccoli!",
+      "pistas": [
+        "preferiría",
+        "que"
+      ],
+      "explicacion": "'Would rather... than...' expresa preferencia muy fuerte; 'prefer' es más suave."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Completa con el adjetivo normal y luego el extremo. Recuerda: 'very' + normal, 'absolutely' + extremo.",
+      "frase": "After a long day I'm very [tired], but after the marathon I was absolutely [exhausted|worn out|shattered].",
+      "pistas": [
+        "cansado",
+        "agotado"
+      ],
+      "explicacion": "'Tired' es el nivel normal; 'exhausted' es el nivel extremo. Con adjetivos extremos usamos 'absolutely', no 'very'."
+    },
+    {
+      "id": "16",
+      "formato": "completar",
+      "enunciado": "Completa con el adjetivo normal y luego el extremo. Recuerda: 'very' + normal, 'absolutely' + extremo.",
+      "frase": "I was very [pleased|happy] with the gift, and my mum was absolutely [delighted|thrilled|overjoyed].",
+      "pistas": [
+        "contento",
+        "encantada"
+      ],
+      "explicacion": "'Pleased' expresa satisfacción normal; 'delighted' expresa satisfacción extrema."
+    },
+    {
+      "id": "17",
+      "formato": "completar",
+      "enunciado": "Completa con el sustantivo de 'organize'",
+      "frase": "The [organization|organisation] of the event was excellent.",
+      "errores": [
+        "organizer",
+        "organizing"
+      ],
+      "explicacion": "'Organization' es el sustantivo derivado de 'organize'. 'Organizer' es la persona que organiza.",
+      "pista": "¿Qué sustantivo describe el acto o sistema de organizar?"
+    },
+    {
+      "id": "18",
+      "formato": "completar",
+      "enunciado": "Completa: advertencia fuerte en negativo",
+      "frase": "You [had better not] smoke here - the fine is $500.",
+      "pistas": [
+        "mejor no (advertencia)"
+      ],
+      "explicacion": "'Had better' ('d better) expresa consejo fuerte o advertencia, especialmente en forma negativa: 'You'd better not smoke here'."
+    },
+    {
+      "id": "19",
+      "formato": "responder",
+      "pregunta": "Which more formal word can replace 'look' in: 'She had a sad look on her face'?",
+      "respuesta": [
+        "expression"
+      ],
+      "explicacion": "'Look' es más informal y común; 'expression' es más formal. Ambos se refieren a la apariencia de la cara.",
+      "pista": "Piensa en qué palabra usarías en escritura formal."
+    },
+    {
+      "id": "20",
+      "formato": "completar",
+      "enunciado": "Usa el mismo adjetivo en los dos huecos",
+      "frase": "They live in a [huge] house, and buying it was a [huge] decision.",
+      "pistas": [
+        "h... (tamaño)",
+        "h... (importancia)"
+      ],
+      "explicacion": "'Huge' puede describir tamaño físico ('a huge building') o importancia/impacto ('a huge mistake')."
+    },
+    {
+      "id": "21",
+      "formato": "completar",
+      "enunciado": "Completa con salary o income",
+      "frase": "My [salary] is $50,000, but my total [income] is higher because of my investments.",
+      "pistas": [
+        "sueldo del trabajo",
+        "ingresos de todas las fuentes"
+      ],
+      "explicacion": "Salary es el pago del trabajo; income incluye todas las fuentes de dinero."
+    },
+    {
+      "id": "22",
+      "formato": "completar",
+      "enunciado": "Completa con el sustantivo abstracto de 'employ'",
+      "frase": "She is looking for full-time [employment].",
+      "errores": [
+        "employee",
+        "employer"
+      ],
+      "explicacion": "'Employment' describe el estado de tener trabajo. 'Employee' es la persona que trabaja y 'employer' quien da trabajo.",
+      "pista": "Termina en -ment."
+    },
+    {
+      "id": "23",
+      "formato": "corregir",
+      "enunciado": "Corrige el error",
+      "incorrecta": "You'd better to go now.",
+      "respuesta": [
+        "You'd better go now."
+      ],
+      "explicacion": "'Had better' se sigue del infinitivo sin 'to': 'You'd better go' (no 'to go')."
+    },
+    {
+      "id": "24",
+      "formato": "completar",
+      "enunciado": "Completa con un phrasal verb que significa resolver",
+      "frase": "I can't [work out|figure out] the answer to this problem.",
+      "explicacion": "'Work out' puede significar hacer ejercicio o resolver un problema. 'Chill out' = relajarse; 'hold on' = esperar.",
+      "pista": "'Work out' tiene dos significados principales."
+    }
+  ],
+  "orden": 40
+}

@@ -1,0 +1,83 @@
+{
+  "id": "mixed_exercises_quiz",
+  "titulo": "Quiz Mixto: Diferentes Tipos de Ejercicios",
+  "descripcion": "Este quiz incluye ejercicios variados: rellenar espacios, emparejar y opción múltiple.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa la oración con la palabra correcta:",
+      "frase": "I have a [sore] throat and need to see a doctor.",
+      "pistas": [
+        "dolorido"
+      ],
+      "pista": "La palabra que buscas es un adjetivo que significa 'dolorido' en inglés."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Selecciona la forma correcta del pronombre relativo:",
+      "frase": "The book [which|that] I read yesterday was amazing.",
+      "errores": [
+        "who",
+        "where"
+      ],
+      "explicacion": "'Which' es correcto para referirse a objetos/cosas como 'book'.",
+      "pista": "Recuerda: 'who' para personas, 'which' para cosas, 'where' para lugares."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Completa con el tiempo verbal correcto:",
+      "frase": "She [has been] working here for five years.",
+      "pistas": [
+        "tiempo perfecto continuo"
+      ],
+      "pista": "Necesitas el presente perfecto continuo para una acción que comenzó en el pasado y continúa."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Pasa a voz pasiva: 'They built the house last year.'",
+      "frase": "The house [was] built last year.",
+      "errores": [
+        "is"
+      ],
+      "explicacion": "Estructura correcta: objeto + was/were + participio pasado.",
+      "pista": "La voz pasiva en pasado simple usa 'was/were + participio pasado'."
+    },
+    {
+      "id": "5",
+      "formato": "responder",
+      "pregunta": "A group of people who watch a performance:",
+      "respuesta": [
+        "audience",
+        "an audience",
+        "the audience"
+      ],
+      "pista": "El público.",
+      "explicacion": "'Audience' = el público de un espectáculo."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa con la palabra que significa «compañero» (de estudio o trabajo)",
+      "frase": "My [fellow] students and I organised a surprise party for the teacher.",
+      "pista": "Va delante del sustantivo: 'my ___ students'.",
+      "explicacion": "'Fellow' = a person you study or work with."
+    },
+    {
+      "id": "7",
+      "formato": "responder",
+      "pregunta": "Very silly or unreasonable (starts with 'r'):",
+      "respuesta": [
+        "ridiculous"
+      ],
+      "pista": "Ridículo.",
+      "explicacion": "'Ridiculous' = very silly or unreasonable (sinónimo: absurd)."
+    }
+  ],
+  "orden": 30
+}

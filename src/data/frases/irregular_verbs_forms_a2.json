@@ -1,0 +1,117 @@
+{
+  "id": "irregular_verbs_forms_a2",
+  "titulo": "Irregular Verbs Forms - Level A2",
+  "descripcion": "Practica las formas de los verbos irregulares más comunes en inglés. Aprende a reconocer y usar correctamente el pasado simple y participio pasado.",
+  "nivel": "A2",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Complete with the past participle of 'eat':",
+      "frase": "I have [eaten] breakfast already.",
+      "errores": [
+        "ate",
+        "eated",
+        "eat"
+      ],
+      "explicacion": "'Eaten' is the correct past participle of 'eat', used with present perfect.",
+      "pista": "Remember: have/has + past participle"
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Write the past simple and past participle of 'write':",
+      "frase": "write - [wrote] - [written]",
+      "explicacion": "Correct! The three forms are: base form (write), past simple (wrote), past participle (written).",
+      "pista": "Think: base form - past simple - past participle",
+      "pistas": [
+        "past simple",
+        "past participle"
+      ]
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Complete the sentence with the correct form of 'take':",
+      "frase": "Yesterday, I [took] the bus to work.",
+      "pistas": [
+        "past simple"
+      ],
+      "pista": "Use the past simple form because of 'yesterday'."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Complete the sentence with the correct form of 'give':",
+      "frase": "She has [given] me a beautiful present.",
+      "pistas": [
+        "past participle"
+      ],
+      "pista": "Use the past participle because of 'has'."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Complete with the correct form of 'see':",
+      "frase": "I have never [seen] such a beautiful sunset.",
+      "pistas": [
+        "past participle"
+      ],
+      "pista": "'Have never' requires the past participle."
+    },
+    {
+      "id": "6",
+      "formato": "responder",
+      "pregunta": "What is the past simple form of 'go'?",
+      "respuesta": [
+        "went"
+      ],
+      "pista": "Think about 'I __ to the store yesterday.'",
+      "explicacion": "go - went - gone"
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Complete with the correct forms of 'cut':",
+      "frase": "Yesterday I [cut] my finger while cooking. I have [cut] it many times before.",
+      "pistas": [
+        "past simple",
+        "past participle"
+      ],
+      "pista": "Some verbs never change their form!",
+      "explicacion": "'Cut' is the same in all three forms: cut - cut - cut (like put, hit, let)."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Complete with the past simple of the verbs:",
+      "frase": "The film [began] at eight. My friend [brought] some snacks. I [thought] it was great, so I [bought] the DVD.",
+      "pistas": [
+        "begin",
+        "bring",
+        "think",
+        "buy"
+      ],
+      "explicacion": "begin - began, bring - brought, think - thought, buy - bought."
+    },
+    {
+      "id": "9",
+      "formato": "corregir",
+      "incorrecta": "I catched the ball with one hand.",
+      "respuesta": [
+        "I caught the ball with one hand"
+      ],
+      "explicacion": "The past simple of 'catch' is 'caught', not 'catched'. 'Catch' is an irregular verb."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Complete with the past participle of 'fly':",
+      "frase": "The bird has [flown] away.",
+      "pista": "fly - flew - ?",
+      "explicacion": "fly - flew - flown"
+    }
+  ],
+  "orden": 4
+}

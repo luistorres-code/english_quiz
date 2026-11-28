@@ -1,0 +1,125 @@
+{
+  "id": "round_up_grammar_vocab_part1",
+  "titulo": "Grammar & Vocabulary Round-Up - Part 1",
+  "descripcion": "Ejercicio comprehensivo que cubre vocabulario, phrasal verbs, reported speech y estructuras condicionales. Perfecto para repasar múltiples temas de nivel B1-B2.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "The chef needs to [taste] the soup before serving it to check if it needs more salt.",
+      "errores": [
+        "smell",
+        "touch",
+        "hear"
+      ],
+      "explicacion": "'Taste' is the correct verb for checking the flavor of food.",
+      "pista": "Think about what action you do to check if food needs more seasoning."
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete the reported speech transformation:",
+      "frase": "Sarah said: 'I will finish the project tomorrow.' → Sarah said that she [would finish] the project the following day.",
+      "pistas": [
+        "future in reported speech"
+      ],
+      "pista": "Remember: 'will' changes to 'would' in reported speech, and 'tomorrow' becomes 'the following day'."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Complete the wish sentence:",
+      "frase": "I don't speak French, but I'm going to Paris next month. I wish I [could speak] French.",
+      "pistas": [
+        "wish + ability"
+      ],
+      "pista": "Use 'wish + could + base verb' to express a desired ability."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "The band's new [album] includes twelve songs and will be released next month.",
+      "errores": [
+        "track",
+        "studio",
+        "concert"
+      ],
+      "explicacion": "An 'album' is a collection of songs released together.",
+      "pista": "Think about what contains multiple songs that are sold together."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Transform to reported speech:",
+      "frase": "'Don't forget to buy milk,' my mother said. → My mother [told me not to forget] to buy milk.",
+      "pistas": [
+        "reported imperative"
+      ],
+      "pista": "Negative imperatives in reported speech use 'told + person + not to + verb'."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "Could you turn [down] the music? It's too loud and I can't concentrate.",
+      "errores": [
+        "up",
+        "off",
+        "on"
+      ],
+      "explicacion": "'Turn down' means to reduce the volume.",
+      "pista": "The music is too loud, so what action would make it better for concentration?"
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Complete the conditional sentence:",
+      "frase": "If she [studied] harder, she [would pass] the exam.",
+      "pistas": [
+        "study",
+        "pass"
+      ],
+      "pista": "Second conditional: If + past simple, would + base verb."
+    },
+    {
+      "id": "8",
+      "formato": "completar",
+      "enunciado": "Completa la frase",
+      "frase": "The lion stalked its [prey] through the tall grass before attacking.",
+      "errores": [
+        "predator",
+        "pack",
+        "habitat"
+      ],
+      "explicacion": "'Prey' refers to animals that are hunted by predators.",
+      "pista": "What does a lion hunt?"
+    },
+    {
+      "id": "9",
+      "formato": "completar",
+      "enunciado": "Complete the wish sentence about a past regret:",
+      "frase": "I didn't study enough for the test. I wish I [had studied] more.",
+      "pistas": [
+        "wish + past perfect"
+      ],
+      "pista": "For past regrets, use 'wish + had + past participle'."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Completa el segundo condicional:",
+      "frase": "If I [had] more money, I [would travel] around the world.",
+      "pistas": [
+        "have",
+        "travel"
+      ],
+      "explicacion": "Second conditional: If + past simple, would + base verb. Se usa para situaciones hipotéticas.",
+      "pista": "This is a hypothetical situation (second conditional)."
+    }
+  ],
+  "orden": 25
+}

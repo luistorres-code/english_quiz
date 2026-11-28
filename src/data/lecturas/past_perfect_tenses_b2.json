@@ -1,0 +1,35 @@
+{
+  "id": "past_perfect_tenses_b2",
+  "titulo": null,
+  "enunciado": "Read the story and answer the questions:",
+  "texto": [
+    "Sarah was feeling nervous about her job interview. She had been preparing for weeks, practicing common questions and researching the company. By the time she arrived at the office, she had already rehearsed her answers dozens of times.",
+    "When the interviewer called her name, Sarah realized she had forgotten to bring copies of her resume. She had been so focused on practicing that she hadn't thought about the practical details. Fortunately, the interviewer had printed copies from her online application."
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "What had Sarah been doing for weeks?",
+      "formato": "elegir",
+      "opciones": [
+        "Working at the company",
+        "Preparing for the interview",
+        "Looking for a job"
+      ],
+      "respuesta": "Preparing for the interview"
+    },
+    {
+      "id": "2",
+      "pregunta": "What had she forgotten to bring?",
+      "formato": "responder",
+      "respuesta": [
+        "copies of her resume",
+        "her resume",
+        "resume copies",
+        "copies of resume"
+      ]
+    }
+  ],
+  "nivel": "B2",
+  "fuente": "Past Perfect Simple & Progressive - Advanced Tenses B1"
+}

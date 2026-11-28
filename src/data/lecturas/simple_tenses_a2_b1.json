@@ -1,0 +1,32 @@
+{
+  "id": "simple_tenses_a2_b1",
+  "titulo": null,
+  "enunciado": "Read about Maria's routine and answer the questions:",
+  "texto": [
+    "Maria works as a teacher. Every day, she wakes up at 6 AM and has breakfast. She goes to school at 7:30 and teaches English to young students. Yesterday was different - she arrived late because her car broke down.",
+    "Tomorrow will be special because her students will perform a play. Maria prepared the costumes last week, and she believes the performance will be amazing. She always enjoys these special school events."
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "What does Maria do every day at 6 AM?",
+      "formato": "elegir",
+      "opciones": [
+        "She goes to school",
+        "She wakes up",
+        "She teaches English"
+      ],
+      "respuesta": "She wakes up"
+    },
+    {
+      "id": "2",
+      "pregunta": "When did Maria prepare the costumes?",
+      "formato": "responder",
+      "respuesta": [
+        "last week"
+      ]
+    }
+  ],
+  "nivel": "A2-B1",
+  "fuente": "Simple Tenses - Present, Past & Future A2/B1"
+}

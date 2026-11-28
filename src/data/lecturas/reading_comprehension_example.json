@@ -1,0 +1,55 @@
+{
+  "id": "reading_comprehension_example",
+  "titulo": null,
+  "enunciado": "Lee el siguiente texto y responde las preguntas.",
+  "texto": [
+    "Nowadays, we have the Internet and the telephone. So, we are able to communicate with people instantly, no matter how far away they are. But, in the past, it wasn't always this easy.",
+    "In the past, people had other ways of getting their messages across. For example, some used pigeons (known as messenger pigeons or carrier pigeons) while others used different animals. One of the most common ways was to use carrier pigeons.",
+    "The ancient Egyptians and Persians were the first people to use carrier pigeons to send messages. They would attach a small message to the pigeon's leg in a tiny tube. The pigeon would then fly back to its home, delivering the message.",
+    "This method was very reliable because pigeons have an excellent sense of direction and can find their way home from very long distances. During both World Wars, carrier pigeons played an important role in military communications. Many pigeons even received medals for their brave service!"
+  ],
+  "preguntas": [
+    {
+      "id": "1",
+      "pregunta": "How did people send messages in the past?",
+      "formato": "responder",
+      "respuesta": [
+        "They used carrier pigeons or other animals"
+      ]
+    },
+    {
+      "id": "2",
+      "pregunta": "Where was the message attached on the carrier pigeon?",
+      "formato": "responder",
+      "respuesta": [
+        "In a small tube attached to the pigeon's leg"
+      ]
+    },
+    {
+      "id": "3",
+      "pregunta": "Who were the first people to use carrier pigeons?",
+      "formato": "elegir",
+      "opciones": [
+        "The ancient Egyptians and Persians",
+        "The ancient Greeks and Romans",
+        "The British and the French",
+        "The Chinese and Japanese"
+      ],
+      "respuesta": "The ancient Egyptians and Persians"
+    },
+    {
+      "id": "4",
+      "pregunta": "Why were carrier pigeons reliable for sending messages?",
+      "formato": "elegir",
+      "opciones": [
+        "They were very fast",
+        "They had excellent sense of direction",
+        "They were cheap to maintain",
+        "They could carry heavy messages"
+      ],
+      "respuesta": "They had excellent sense of direction"
+    }
+  ],
+  "nivel": "Mixto",
+  "fuente": "Reading Comprehension: The Pigeon Post"
+}

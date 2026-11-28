@@ -1,0 +1,183 @@
+{
+  "id": "comparatives_superlatives_mixed",
+  "titulo": "Comparativos y Superlativos - Práctica Completa",
+  "descripcion": "Ejercicios completos para dominar comparativos, superlativos, comparaciones de igualdad, 'the...the' y cambios progresivos.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "completar",
+      "enunciado": "Complete the sentence",
+      "frase": "This book is [more interesting] than the one I read last week.",
+      "errores": [
+        "interestinger",
+        "most interesting",
+        "more interested"
+      ],
+      "explicacion": "Para adjetivos de 2+ sílabas que no terminan en -y, usamos 'more + adjective' para formar el comparativo.",
+      "pista": "Recuerda las reglas para formar comparativos con adjetivos largos.",
+      "pistas": [
+        "interesting"
+      ]
+    },
+    {
+      "id": "2",
+      "formato": "completar",
+      "enunciado": "Complete the superlative sentence:",
+      "frase": "Mount Everest is [the highest] mountain in the world.",
+      "pistas": [
+        "superlativo de 'high'"
+      ],
+      "pista": "Para adjetivos cortos, usa 'the + adjective + -est'."
+    },
+    {
+      "id": "3",
+      "formato": "completar",
+      "enunciado": "Complete with 'as...as' (equal comparison):",
+      "frase": "She runs [as fast] as her brother.",
+      "errores": [
+        "as faster",
+        "so fast",
+        "as fastly"
+      ],
+      "explicacion": "Estructura correcta: as + adjetivo/adverbio + as. 'Fast' puede ser adjetivo y adverbio.",
+      "pista": "La estructura as...as usa la forma base del adjetivo o adverbio."
+    },
+    {
+      "id": "4",
+      "formato": "completar",
+      "enunciado": "Complete with the correct form of comparison with 'less':",
+      "frase": "This exercise is [less difficult] than the previous one.",
+      "pistas": [
+        "'less' + difficult"
+      ],
+      "pista": "'Less' + adjetivo se usa para mostrar menor grado en comparaciones."
+    },
+    {
+      "id": "5",
+      "formato": "completar",
+      "enunciado": "Complete the text about adjectives and adverbs:",
+      "frase": "Maria drives very [carefully|cautiously]. She is a [careful|cautious] driver. She drives [more carefully|more cautiously] than her brother.",
+      "pistas": [
+        "adverbio de 'careful'",
+        "adjetivo",
+        "comparativo del adverbio"
+      ],
+      "explicacion": "Los adjetivos describen sustantivos ('careful driver'), mientras que los adverbios describen acciones ('drives carefully'). Para comparativos de adverbios largos, usamos 'more + adverbio'.",
+      "pista": "Distingue entre adjetivos (describen sustantivos) y adverbios (describen verbos, adjetivos u otros adverbios)."
+    },
+    {
+      "id": "6",
+      "formato": "completar",
+      "enunciado": "Complete with a progressive change using 'good':",
+      "frase": "The weather is getting [better and better].",
+      "errores": [
+        "more good and more good",
+        "best and best",
+        "more better and more better"
+      ],
+      "explicacion": "Para cambio progresivo usamos 'comparativo + and + comparativo'. 'Better' es el comparativo irregular de 'good'.",
+      "pista": "Para mostrar cambio progresivo, repite el comparativo con 'and'."
+    },
+    {
+      "id": "7",
+      "formato": "completar",
+      "enunciado": "Complete with the correct progressive change structure:",
+      "frase": "Technology is becoming [more and more] advanced every year.",
+      "pistas": [
+        "cambio progresivo"
+      ],
+      "pista": "Para adjetivos largos en cambio progresivo, usa 'more and more + adjetivo'."
+    },
+    {
+      "id": "8",
+      "formato": "ordenar",
+      "enunciado": "Arrange these words to form a correct superlative sentence:",
+      "palabras": [
+        "is",
+        "the most",
+        "in",
+        "beautiful",
+        "city",
+        "the world",
+        "Paris"
+      ],
+      "respuesta": [
+        "Paris is the most beautiful city in the world"
+      ],
+      "explicacion": "Estructura del superlativo: Sujeto + verbo + the most/the -est + adjetivo + sustantivo + in/of + grupo de comparación."
+    },
+    {
+      "id": "9",
+      "formato": "responder",
+      "pregunta": "What is the superlative form of 'expensive'?",
+      "respuesta": [
+        "the most expensive",
+        "most expensive"
+      ],
+      "explicacion": "'Expensive' es un adjetivo largo (3+ sílabas), por lo que su superlativo se forma con 'the most + adjetivo'."
+    },
+    {
+      "id": "10",
+      "formato": "completar",
+      "enunciado": "Complete with the correct 'the...the' structure:",
+      "frase": "[The earlier] you arrive, [the better] seats you'll get.",
+      "pistas": [
+        "the + comparativo de 'early'",
+        "the + comparativo de 'good'"
+      ],
+      "pista": "Recuerda que 'early' → 'earlier' y 'good' → 'better' (irregular)."
+    },
+    {
+      "id": "11",
+      "formato": "completar",
+      "enunciado": "Complete the 'the...the' structure:",
+      "frase": "[The more] you practise, [the more] you'll improve.",
+      "pista": "the + comparativo…, the + comparativo… (causa y efecto)",
+      "explicacion": "Estructura 'the + comparativo, the + comparativo': cuanto más practicas, más mejoras."
+    },
+    {
+      "id": "12",
+      "formato": "corregir",
+      "incorrecta": "She is the most tall girl in the class.",
+      "respuesta": [
+        "She is the tallest girl in the class"
+      ],
+      "explicacion": "'Tall' es un adjetivo corto, por lo que su superlativo es 'the tallest', no 'the most tall'. Los adjetivos cortos forman el superlativo con -est."
+    },
+    {
+      "id": "13",
+      "formato": "completar",
+      "enunciado": "Complete the 'the...the' structure:",
+      "frase": "[The harder] you work, [the more] successful you'll become.",
+      "pistas": [
+        "hard",
+        "comparativo de successful"
+      ],
+      "explicacion": "'Hard' es corto → the harder; 'successful' es largo → the more successful."
+    },
+    {
+      "id": "14",
+      "formato": "completar",
+      "enunciado": "Complete with the irregular comparative or superlative:",
+      "frase": "Today's weather is [better] than yesterday's, but last Monday was [the worst] day of the month. The station is [farther|further] than I thought, and I have [the least] money of all my friends.",
+      "pistas": [
+        "good",
+        "bad",
+        "far",
+        "little"
+      ],
+      "explicacion": "good → better → the best; bad → worse → the worst; far → farther/further → the farthest/furthest; little → less → the least."
+    },
+    {
+      "id": "15",
+      "formato": "completar",
+      "enunciado": "Complete the negative comparison:",
+      "frase": "This car is not [as|so] fast [as] that one.",
+      "pista": "Comparación negativa de igualdad: not as...as.",
+      "explicacion": "'Not as...as' indica que algo no llega al mismo nivel. Nunca se usa 'than' con 'as'."
+    }
+  ],
+  "orden": 20
+}

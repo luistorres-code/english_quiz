@@ -1,0 +1,127 @@
+{
+  "id": "ordering_quiz",
+  "titulo": "Ordering Exercise: Sentence Structure",
+  "descripcion": "Arrange the words or phrases in the correct order to form proper sentences.",
+  "nivel": "Mixto",
+  "punto": null,
+  "items": [
+    {
+      "id": "1",
+      "formato": "ordenar",
+      "enunciado": "Arrange these words to form a correct sentence:",
+      "palabras": [
+        "yesterday",
+        "went",
+        "to the store",
+        "I"
+      ],
+      "respuesta": [
+        "I went to the store yesterday"
+      ],
+      "explicacion": "The correct sentence is: 'I went to the store yesterday.' This follows the Subject-Verb-Object-Time structure."
+    },
+    {
+      "id": "2",
+      "formato": "ordenar",
+      "enunciado": "Put these sentence parts in the correct order:",
+      "palabras": [
+        "because it was raining",
+        "we stayed inside",
+        "all day"
+      ],
+      "respuesta": [
+        "we stayed inside all day because it was raining"
+      ],
+      "explicacion": "The correct sentence is: 'We stayed inside all day because it was raining.' The main clause comes before the subordinate clause."
+    },
+    {
+      "id": "3",
+      "formato": "ordenar",
+      "enunciado": "Arrange these words to form a question:",
+      "palabras": [
+        "you",
+        "are",
+        "where",
+        "going"
+      ],
+      "respuesta": [
+        "where are you going"
+      ],
+      "explicacion": "The correct question is: 'Where are you going?' This follows the WH-word + auxiliary verb + subject + main verb pattern."
+    },
+    {
+      "id": "4",
+      "formato": "ordenar",
+      "enunciado": "Put these parts in order to form a conditional sentence:",
+      "palabras": [
+        "I would call you",
+        "if I had",
+        "your phone number"
+      ],
+      "respuesta": [
+        "I would call you if I had your phone number"
+      ],
+      "explicacion": "The correct conditional sentence is: 'I would call you if I had your phone number.' This is a second conditional structure."
+    },
+    {
+      "id": "5",
+      "formato": "ordenar",
+      "enunciado": "Arrange these adjectives in the correct order before the noun:",
+      "palabras": [
+        "car",
+        "red",
+        "small",
+        "Japanese"
+      ],
+      "respuesta": [
+        "small red Japanese car"
+      ],
+      "explicacion": "The correct order is: 'small red Japanese car.' Adjectives follow the order: size, color, origin/nationality, noun."
+    },
+    {
+      "id": "6",
+      "formato": "ordenar",
+      "enunciado": "Put these time expressions in chronological order:",
+      "palabras": [
+        "next week",
+        "yesterday",
+        "now",
+        "tomorrow"
+      ],
+      "respuesta": [
+        "yesterday now tomorrow next week"
+      ],
+      "explicacion": "The chronological order is: yesterday (past), now (present), tomorrow (near future), next week (further future)."
+    },
+    {
+      "id": "7",
+      "formato": "ordenar",
+      "enunciado": "Arrange these words to form a passive voice sentence:",
+      "palabras": [
+        "was built",
+        "the house",
+        "in 1995",
+        "by my grandfather"
+      ],
+      "respuesta": [
+        "the house was built by my grandfather in 1995"
+      ],
+      "explicacion": "The correct passive sentence is: 'The house was built by my grandfather in 1995.' Subject + passive verb + agent + time."
+    },
+    {
+      "id": "8",
+      "formato": "ordenar",
+      "enunciado": "Put these phrases in order to form a complex sentence:",
+      "palabras": [
+        "she decided to study abroad",
+        "after graduating from university",
+        "to improve her career prospects"
+      ],
+      "respuesta": [
+        "after graduating from university she decided to study abroad to improve her career prospects"
+      ],
+      "explicacion": "The correct sentence is: 'After graduating from university, she decided to study abroad to improve her career prospects.' Time clause + main clause + purpose."
+    }
+  ],
+  "orden": 29
+}
