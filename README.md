@@ -43,11 +43,12 @@ Si fallas, baja un escalón y vuelve en un momento. Cuando la dominas, entra a t
 
 | | |
 |---|---|
-| **Vocabulario** *Vocabulary* | 393 palabras en 19 temas ligados a tus lecturas y ejercicios: rutina diaria, casa, comida, compras, clima, ciudad, viajes, salud, pasatiempos, emociones, trabajo, estudios, redes sociales, comunicación, medio ambiente y phrasal verbs. |
+| **Vocabulario** *Vocabulary* | 889 palabras en 35 temas. Primero lo básico de todos los días (familia, cuerpo, ropa, colores, días y meses, frutas y verduras, comida, cocina —tenedor, sartén…—, muebles —mesa, cama…—, baño, animales, acciones, escuela, transporte, profesiones, herramientas) y luego temas ligados a tus lecturas: rutina, compras, clima, viajes, salud, emociones, trabajo, estudios, redes sociales y phrasal verbs. |
 | **Verbos** *Irregular verbs* | 94 verbos irregulares agrupados por patrón (cut-cut-cut, bring-brought-brought, go-went-gone). Escribes pasado y participio. |
 | **Frases** *Sentences* | 567 ejercicios de 35 sets: **completar** huecos, **responder**, **corregir** la frase con error, **ordenar** palabras y **traducir**. |
 | **Gramática** *Grammar* | 14 temas con explicación, ejemplos con audio y tips. Desde cada tema practicas sus frases. |
 | **Lecturas** *Reading* | 12 textos con preguntas. Es el único lugar con opción múltiple. |
+| **Slang** *Street talk* | 48 expresiones de la calle y de redes (*what's up*, *gonna*, *no cap*, *ghost*…) con su equivalente en México, ejemplo y audio. Es aparte: **no entra en tus repasos** y practicarlo no guarda nada. |
 | **Simulacro** | 20 preguntas revueltas y sin pistas de lo que ya viste, con reporte por área. |
 | **Práctica libre** | Cuando quieras, sin límite: eliges qué y cuántas. |
 | **Buscador** | *¿Cómo se dice “cita”?* En español o en inglés. |

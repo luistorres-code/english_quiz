@@ -1,5 +1,4129 @@
 [
   {
+    "en": "family",
+    "es": [
+      "familia"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My family lives in Guadalajara."
+  },
+  {
+    "en": "mother",
+    "es": [
+      "mamá",
+      "madre"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My mother calls me every Sunday."
+  },
+  {
+    "en": "father",
+    "es": [
+      "padre"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My father works in a bank."
+  },
+  {
+    "en": "parents",
+    "es": [
+      "papás",
+      "padres"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "I visit my parents on weekends."
+  },
+  {
+    "en": "brother",
+    "es": [
+      "hermano"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My brother is two years older than me."
+  },
+  {
+    "en": "sister",
+    "es": [
+      "hermana"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My sister studies medicine."
+  },
+  {
+    "en": "son",
+    "es": [
+      "hijo"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "Their son is five years old."
+  },
+  {
+    "en": "daughter",
+    "es": [
+      "hija"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "Her daughter plays the piano."
+  },
+  {
+    "en": "husband",
+    "es": [
+      "esposo",
+      "marido"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "Her husband cooks dinner every night."
+  },
+  {
+    "en": "wife",
+    "es": [
+      "esposa"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "His wife is a doctor."
+  },
+  {
+    "en": "baby",
+    "es": [
+      "bebé"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "The baby is sleeping right now."
+  },
+  {
+    "en": "child",
+    "es": [
+      "niño",
+      "niña"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "Every child needs love and attention."
+  },
+  {
+    "en": "boy",
+    "es": [
+      "muchacho",
+      "chico"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "A boy from my street found my dog."
+  },
+  {
+    "en": "girl",
+    "es": [
+      "muchacha",
+      "chica"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "That girl is in my English class."
+  },
+  {
+    "en": "man",
+    "es": [
+      "hombre",
+      "señor"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "A man asked me for directions."
+  },
+  {
+    "en": "woman",
+    "es": [
+      "mujer",
+      "señora"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "The woman at the store was very kind."
+  },
+  {
+    "en": "friend",
+    "es": [
+      "amigo",
+      "amiga"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "I had lunch with a friend today."
+  },
+  {
+    "en": "people",
+    "es": [
+      "gente",
+      "personas"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "Many people live in this city."
+  },
+  {
+    "en": "grandmother",
+    "es": [
+      "abuela"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My grandmother makes the best tamales."
+  },
+  {
+    "en": "grandfather",
+    "es": [
+      "abuelo"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My grandfather tells funny stories."
+  },
+  {
+    "en": "grandparents",
+    "es": [
+      "abuelos"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "We spend Christmas with my grandparents."
+  },
+  {
+    "en": "uncle",
+    "es": [
+      "tío"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My uncle has a small restaurant."
+  },
+  {
+    "en": "aunt",
+    "es": [
+      "tía"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My aunt lives near the beach."
+  },
+  {
+    "en": "cousin",
+    "es": [
+      "primo",
+      "prima"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My cousin is coming to the party."
+  },
+  {
+    "en": "grandson",
+    "es": [
+      "nieto"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "Her grandson visits her every week."
+  },
+  {
+    "en": "granddaughter",
+    "es": [
+      "nieta"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "His granddaughter just started school."
+  },
+  {
+    "en": "nephew",
+    "es": [
+      "sobrino"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My nephew loves video games."
+  },
+  {
+    "en": "niece",
+    "es": [
+      "sobrina"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "I bought a gift for my niece."
+  },
+  {
+    "en": "boyfriend",
+    "es": [
+      "novio"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "Her boyfriend is from Monterrey."
+  },
+  {
+    "en": "girlfriend",
+    "es": [
+      "novia"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "He met his girlfriend at work."
+  },
+  {
+    "en": "teenager",
+    "es": [
+      "adolescente"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My son is a teenager now."
+  },
+  {
+    "en": "relative",
+    "es": [
+      "pariente",
+      "familiar"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "A relative is staying at our house."
+  },
+  {
+    "en": "mother-in-law",
+    "es": [
+      "suegra"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My mother-in-law is visiting this weekend."
+  },
+  {
+    "en": "father-in-law",
+    "es": [
+      "suegro"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My father-in-law loves soccer."
+  },
+  {
+    "en": "brother-in-law",
+    "es": [
+      "cuñado"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My brother-in-law fixed my car."
+  },
+  {
+    "en": "sister-in-law",
+    "es": [
+      "cuñada"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "My sister-in-law is a teacher."
+  },
+  {
+    "en": "twin",
+    "es": [
+      "gemelo",
+      "gemela"
+    ],
+    "categoria": "Familia y personas",
+    "ejemplo": "She has a twin brother."
+  },
+  {
+    "en": "body",
+    "es": [
+      "cuerpo"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "Exercise is good for your body."
+  },
+  {
+    "en": "head",
+    "es": [
+      "cabeza"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "He hit his head on the door."
+  },
+  {
+    "en": "face",
+    "es": [
+      "cara",
+      "rostro"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "Wash your face with cold water."
+  },
+  {
+    "en": "hair",
+    "es": [
+      "pelo",
+      "cabello"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "She has long black hair."
+  },
+  {
+    "en": "eye",
+    "es": [
+      "ojo"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "I have something in my eye."
+  },
+  {
+    "en": "ear",
+    "es": [
+      "oreja",
+      "oído"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "My left ear hurts."
+  },
+  {
+    "en": "nose",
+    "es": [
+      "nariz"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "The baby has a tiny nose."
+  },
+  {
+    "en": "mouth",
+    "es": [
+      "boca"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "Don't talk with your mouth full."
+  },
+  {
+    "en": "tooth",
+    "es": [
+      "diente"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "I broke a tooth eating candy."
+  },
+  {
+    "en": "hand",
+    "es": [
+      "mano"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "Raise your hand if you know."
+  },
+  {
+    "en": "arm",
+    "es": [
+      "brazo"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "He broke his arm playing soccer."
+  },
+  {
+    "en": "leg",
+    "es": [
+      "pierna"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "My legs are tired after the walk."
+  },
+  {
+    "en": "foot",
+    "es": [
+      "pie"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "My foot hurts in these shoes."
+  },
+  {
+    "en": "finger",
+    "es": [
+      "dedo (de la mano)"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "She cut her finger in the kitchen."
+  },
+  {
+    "en": "back",
+    "es": [
+      "espalda"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "I have a pain in my back."
+  },
+  {
+    "en": "neck",
+    "es": [
+      "cuello"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "My neck hurts from the computer."
+  },
+  {
+    "en": "shoulder",
+    "es": [
+      "hombro"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "She put her bag on her shoulder."
+  },
+  {
+    "en": "knee",
+    "es": [
+      "rodilla"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "I fell and hurt my knee."
+  },
+  {
+    "en": "stomach",
+    "es": [
+      "estómago",
+      "panza"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "My stomach hurts after lunch."
+  },
+  {
+    "en": "lip",
+    "es": [
+      "labio"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "My lips are dry in winter."
+  },
+  {
+    "en": "tongue",
+    "es": [
+      "lengua"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "I burned my tongue with the coffee."
+  },
+  {
+    "en": "toe",
+    "es": [
+      "dedo del pie"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "I hit my toe on the bed."
+  },
+  {
+    "en": "fingernail",
+    "es": [
+      "uña"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "Stop biting your fingernails!"
+  },
+  {
+    "en": "elbow",
+    "es": [
+      "codo"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "Keep your elbows off the table."
+  },
+  {
+    "en": "chest",
+    "es": [
+      "pecho"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "He felt a pain in his chest."
+  },
+  {
+    "en": "skin",
+    "es": [
+      "piel"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "Use sunscreen to protect your skin."
+  },
+  {
+    "en": "eyebrow",
+    "es": [
+      "ceja"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "She has thick eyebrows."
+  },
+  {
+    "en": "beard",
+    "es": [
+      "barba"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "My dad has a gray beard."
+  },
+  {
+    "en": "mustache",
+    "es": [
+      "bigote"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "My grandfather had a big mustache."
+  },
+  {
+    "en": "cheek",
+    "es": [
+      "mejilla",
+      "cachete"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "She kissed him on the cheek."
+  },
+  {
+    "en": "chin",
+    "es": [
+      "barbilla",
+      "mentón"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "He has a scar on his chin."
+  },
+  {
+    "en": "throat",
+    "es": [
+      "garganta"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "I have a sore throat."
+  },
+  {
+    "en": "ankle",
+    "es": [
+      "tobillo"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "I twisted my ankle running."
+  },
+  {
+    "en": "wrist",
+    "es": [
+      "muñeca (de la mano)"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "She wears a watch on her wrist."
+  },
+  {
+    "en": "thumb",
+    "es": [
+      "pulgar",
+      "dedo gordo"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "He gave me a thumbs-up."
+  },
+  {
+    "en": "blood",
+    "es": [
+      "sangre"
+    ],
+    "categoria": "Cuerpo",
+    "ejemplo": "There was blood on his shirt."
+  },
+  {
+    "en": "clothes",
+    "es": [
+      "ropa"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I need to buy new clothes."
+  },
+  {
+    "en": "shirt",
+    "es": [
+      "camisa"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "He wears a white shirt to work."
+  },
+  {
+    "en": "t-shirt",
+    "es": [
+      "playera",
+      "camiseta"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I sleep in an old T-shirt."
+  },
+  {
+    "en": "pants/trousers",
+    "es": [
+      "pantalones",
+      "pantalón"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "These pants are too long for me."
+  },
+  {
+    "en": "shoe",
+    "es": [
+      "zapato"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I lost one shoe at the party."
+  },
+  {
+    "en": "sock",
+    "es": [
+      "calcetín"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I can never find my other sock."
+  },
+  {
+    "en": "jacket",
+    "es": [
+      "chamarra",
+      "chaqueta"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Take a jacket, it is cold outside."
+  },
+  {
+    "en": "dress",
+    "es": [
+      "vestido"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "She wore a red dress to the wedding."
+  },
+  {
+    "en": "skirt",
+    "es": [
+      "falda"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Her skirt is very short."
+  },
+  {
+    "en": "jeans",
+    "es": [
+      "pantalón de mezclilla",
+      "jeans"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I wear jeans almost every day."
+  },
+  {
+    "en": "sweater",
+    "es": [
+      "suéter"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "This wool sweater keeps me warm."
+  },
+  {
+    "en": "coat",
+    "es": [
+      "abrigo"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Put on your coat before you go out."
+  },
+  {
+    "en": "hat",
+    "es": [
+      "sombrero"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "He wears a hat in the sun."
+  },
+  {
+    "en": "cap",
+    "es": [
+      "gorra"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "My son always wears a baseball cap."
+  },
+  {
+    "en": "belt",
+    "es": [
+      "cinturón"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I need a belt for these pants."
+  },
+  {
+    "en": "watch",
+    "es": [
+      "reloj de pulsera",
+      "reloj de mano"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "My watch is five minutes fast."
+  },
+  {
+    "en": "glasses",
+    "es": [
+      "lentes",
+      "anteojos"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I can't read without my glasses."
+  },
+  {
+    "en": "sunglasses",
+    "es": [
+      "lentes de sol",
+      "lentes oscuros"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Don't forget your sunglasses at the beach."
+  },
+  {
+    "en": "shorts",
+    "es": [
+      "shorts",
+      "pantalones cortos"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Kids wear shorts in the summer."
+  },
+  {
+    "en": "underwear",
+    "es": [
+      "ropa interior"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Pack enough underwear for the trip."
+  },
+  {
+    "en": "pajamas/pyjamas",
+    "es": [
+      "pijama"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "The kids are already in their pajamas."
+  },
+  {
+    "en": "sneakers",
+    "es": [
+      "tenis (zapatos)"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I bought new sneakers for the gym."
+  },
+  {
+    "en": "boot",
+    "es": [
+      "bota"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "He wears cowboy boots on weekends."
+  },
+  {
+    "en": "sandal",
+    "es": [
+      "sandalia",
+      "huarache"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I wear sandals at the beach."
+  },
+  {
+    "en": "tie",
+    "es": [
+      "corbata"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "He wears a tie to the office."
+  },
+  {
+    "en": "suit",
+    "es": [
+      "traje"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "He bought a black suit for the wedding."
+  },
+  {
+    "en": "swimsuit",
+    "es": [
+      "traje de baño"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Don't forget your swimsuit for the pool."
+  },
+  {
+    "en": "scarf",
+    "es": [
+      "bufanda"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Wear a scarf, it is very cold."
+  },
+  {
+    "en": "necklace",
+    "es": [
+      "collar"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "Her grandmother gave her a gold necklace."
+  },
+  {
+    "en": "earring",
+    "es": [
+      "arete"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "She lost an earring at the party."
+  },
+  {
+    "en": "purse",
+    "es": [
+      "bolsa de mano",
+      "bolso"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "My keys are in my purse."
+  },
+  {
+    "en": "pocket",
+    "es": [
+      "bolsillo"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "I put my phone in my pocket."
+  },
+  {
+    "en": "bracelet",
+    "es": [
+      "pulsera"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "She wears a silver bracelet."
+  },
+  {
+    "en": "button",
+    "es": [
+      "botón"
+    ],
+    "categoria": "Ropa y accesorios",
+    "ejemplo": "A button fell off my shirt."
+  },
+  {
+    "en": "color/colour",
+    "es": [
+      "color"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "What's your favorite color?"
+  },
+  {
+    "en": "red",
+    "es": [
+      "rojo"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "Stop when the light is red."
+  },
+  {
+    "en": "blue",
+    "es": [
+      "azul"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "The sky is blue today."
+  },
+  {
+    "en": "green",
+    "es": [
+      "verde"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "She has green eyes."
+  },
+  {
+    "en": "yellow",
+    "es": [
+      "amarillo"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "Taxis in New York are yellow."
+  },
+  {
+    "en": "black",
+    "es": [
+      "negro"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "I'm wearing black shoes."
+  },
+  {
+    "en": "white",
+    "es": [
+      "blanco"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "The walls are white."
+  },
+  {
+    "en": "brown",
+    "es": [
+      "color café",
+      "marrón"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "My dog has brown fur."
+  },
+  {
+    "en": "gray/grey",
+    "es": [
+      "gris"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "The sky looks gray today."
+  },
+  {
+    "en": "pink",
+    "es": [
+      "rosa",
+      "rosado"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "She painted her room pink."
+  },
+  {
+    "en": "purple",
+    "es": [
+      "morado"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "Jacaranda trees have purple flowers."
+  },
+  {
+    "en": "gold",
+    "es": [
+      "dorado",
+      "oro"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "She wore a gold dress."
+  },
+  {
+    "en": "silver",
+    "es": [
+      "plateado",
+      "plata"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "He drives a silver car."
+  },
+  {
+    "en": "shape",
+    "es": [
+      "forma",
+      "figura"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "What shape is the table?"
+  },
+  {
+    "en": "circle",
+    "es": [
+      "círculo"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "Draw a circle on the paper."
+  },
+  {
+    "en": "square",
+    "es": [
+      "cuadrado"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "The window is a perfect square."
+  },
+  {
+    "en": "triangle",
+    "es": [
+      "triángulo"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "A triangle has three sides."
+  },
+  {
+    "en": "rectangle",
+    "es": [
+      "rectángulo"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "The door is a rectangle."
+  },
+  {
+    "en": "line",
+    "es": [
+      "línea",
+      "raya"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "Draw a straight line."
+  },
+  {
+    "en": "star",
+    "es": [
+      "estrella"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "There are many stars tonight."
+  },
+  {
+    "en": "dot",
+    "es": [
+      "punto"
+    ],
+    "categoria": "Colores y formas",
+    "ejemplo": "Her dress has white dots."
+  },
+  {
+    "en": "Monday",
+    "es": [
+      "lunes"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I start a new job on Monday."
+  },
+  {
+    "en": "Tuesday",
+    "es": [
+      "martes"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "We have English class every Tuesday."
+  },
+  {
+    "en": "Wednesday",
+    "es": [
+      "miércoles"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "The museum is closed on Wednesday."
+  },
+  {
+    "en": "Thursday",
+    "es": [
+      "jueves"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "My dentist appointment is on Thursday."
+  },
+  {
+    "en": "Friday",
+    "es": [
+      "viernes"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Let's go to the movies on Friday."
+  },
+  {
+    "en": "Saturday",
+    "es": [
+      "sábado"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I clean the house every Saturday."
+  },
+  {
+    "en": "Sunday",
+    "es": [
+      "domingo"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "We visit my grandma on Sunday."
+  },
+  {
+    "en": "January",
+    "es": [
+      "enero"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "It is very cold in January."
+  },
+  {
+    "en": "February",
+    "es": [
+      "febrero"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "February is the shortest month."
+  },
+  {
+    "en": "March",
+    "es": [
+      "marzo"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "My birthday is in March."
+  },
+  {
+    "en": "April",
+    "es": [
+      "abril"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "It rains a lot in April."
+  },
+  {
+    "en": "May",
+    "es": [
+      "mayo"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Mother's Day is in May."
+  },
+  {
+    "en": "June",
+    "es": [
+      "junio"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "School ends in June."
+  },
+  {
+    "en": "July",
+    "es": [
+      "julio"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "We go to the beach in July."
+  },
+  {
+    "en": "August",
+    "es": [
+      "agosto"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "August is very hot here."
+  },
+  {
+    "en": "September",
+    "es": [
+      "septiembre"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Classes start again in September."
+  },
+  {
+    "en": "October",
+    "es": [
+      "octubre"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Halloween is at the end of October."
+  },
+  {
+    "en": "November",
+    "es": [
+      "noviembre"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Thanksgiving is in November."
+  },
+  {
+    "en": "December",
+    "es": [
+      "diciembre"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "We celebrate Christmas in December."
+  },
+  {
+    "en": "spring",
+    "es": [
+      "primavera"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "The flowers open in spring."
+  },
+  {
+    "en": "summer",
+    "es": [
+      "verano"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "We take a vacation every summer."
+  },
+  {
+    "en": "fall/autumn",
+    "es": [
+      "otoño"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "The leaves turn orange in the fall."
+  },
+  {
+    "en": "winter",
+    "es": [
+      "invierno"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I wear a jacket in winter."
+  },
+  {
+    "en": "day",
+    "es": [
+      "día"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Have a nice day!"
+  },
+  {
+    "en": "in the morning",
+    "es": [
+      "en la mañana",
+      "por la mañana"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I drink coffee in the morning."
+  },
+  {
+    "en": "afternoon",
+    "es": [
+      "tarde"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I take a nap in the afternoon."
+  },
+  {
+    "en": "evening",
+    "es": [
+      "tarde-noche",
+      "primeras horas de la noche"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "We watch TV in the evening."
+  },
+  {
+    "en": "night",
+    "es": [
+      "noche"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I can't sleep at night."
+  },
+  {
+    "en": "today",
+    "es": [
+      "hoy"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Today is a beautiful day."
+  },
+  {
+    "en": "tomorrow",
+    "es": [
+      "mañana"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "See you tomorrow!"
+  },
+  {
+    "en": "yesterday",
+    "es": [
+      "ayer"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I called my mom yesterday."
+  },
+  {
+    "en": "week",
+    "es": [
+      "semana"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I go to the gym three times a week."
+  },
+  {
+    "en": "month",
+    "es": [
+      "mes"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "I pay the rent every month."
+  },
+  {
+    "en": "year",
+    "es": [
+      "año"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Happy New Year!"
+  },
+  {
+    "en": "hour",
+    "es": [
+      "hora"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "The movie is two hours long."
+  },
+  {
+    "en": "minute",
+    "es": [
+      "minuto"
+    ],
+    "categoria": "Tiempo y calendario",
+    "ejemplo": "Wait a minute, please."
+  },
+  {
+    "en": "apple",
+    "es": [
+      "manzana"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "I eat an apple every morning."
+  },
+  {
+    "en": "banana",
+    "es": [
+      "plátano"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "The bananas are still green."
+  },
+  {
+    "en": "orange",
+    "es": [
+      "naranja"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "She squeezed three oranges for juice."
+  },
+  {
+    "en": "tomato",
+    "es": [
+      "jitomate",
+      "tomate"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Cut the tomato into small pieces."
+  },
+  {
+    "en": "potato",
+    "es": [
+      "papa",
+      "patata"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "We need a bag of potatoes."
+  },
+  {
+    "en": "onion",
+    "es": [
+      "cebolla"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Chopping onions makes me cry."
+  },
+  {
+    "en": "lime",
+    "es": [
+      "limón"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Squeeze some lime on your tacos."
+  },
+  {
+    "en": "lemon",
+    "es": [
+      "limón amarillo"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Yellow lemons are hard to find here."
+  },
+  {
+    "en": "strawberry",
+    "es": [
+      "fresa"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "I love strawberries with cream."
+  },
+  {
+    "en": "grape",
+    "es": [
+      "uva"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "We eat twelve grapes on New Year's Eve."
+  },
+  {
+    "en": "carrot",
+    "es": [
+      "zanahoria"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Rabbits like carrots."
+  },
+  {
+    "en": "lettuce",
+    "es": [
+      "lechuga"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Wash the lettuce before you eat it."
+  },
+  {
+    "en": "corn",
+    "es": [
+      "elote",
+      "maíz"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "I bought corn with lime and chili."
+  },
+  {
+    "en": "avocado",
+    "es": [
+      "aguacate"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "This avocado is perfect for guacamole."
+  },
+  {
+    "en": "garlic",
+    "es": [
+      "ajo"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Add two cloves of garlic."
+  },
+  {
+    "en": "watermelon",
+    "es": [
+      "sandía"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Watermelon is great on a hot day."
+  },
+  {
+    "en": "pineapple",
+    "es": [
+      "piña"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Do you like pineapple on pizza?"
+  },
+  {
+    "en": "mango",
+    "es": [
+      "mango"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "This mango is very sweet."
+  },
+  {
+    "en": "cucumber",
+    "es": [
+      "pepino"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "I put cucumber in my salad."
+  },
+  {
+    "en": "peach",
+    "es": [
+      "durazno",
+      "melocotón"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "The peaches are soft and juicy."
+  },
+  {
+    "en": "pear",
+    "es": [
+      "pera"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "She cut a pear in half."
+  },
+  {
+    "en": "cherry",
+    "es": [
+      "cereza"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "There is a cherry on top."
+  },
+  {
+    "en": "melon",
+    "es": [
+      "melón"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "We had melon for breakfast."
+  },
+  {
+    "en": "chili pepper",
+    "es": [
+      "chile"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "This chili pepper is really hot."
+  },
+  {
+    "en": "bell pepper",
+    "es": [
+      "chile morrón",
+      "pimiento"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Add a red bell pepper to the pan."
+  },
+  {
+    "en": "broccoli",
+    "es": [
+      "brócoli"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "My kids don't like broccoli."
+  },
+  {
+    "en": "mushroom",
+    "es": [
+      "champiñón",
+      "hongo"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "I want mushrooms in my quesadilla."
+  },
+  {
+    "en": "spinach",
+    "es": [
+      "espinaca"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "Spinach is good for you."
+  },
+  {
+    "en": "pumpkin",
+    "es": [
+      "calabaza"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "We carved a pumpkin for Halloween."
+  },
+  {
+    "en": "zucchini",
+    "es": [
+      "calabacita"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "My mom makes soup with zucchini."
+  },
+  {
+    "en": "coconut",
+    "es": [
+      "coco"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "We drank coconut water at the beach."
+  },
+  {
+    "en": "pea",
+    "es": [
+      "chícharo"
+    ],
+    "categoria": "Frutas y verduras",
+    "ejemplo": "The rice has peas and carrots."
+  },
+  {
+    "en": "ice cream",
+    "es": [
+      "helado"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Do you want chocolate or vanilla ice cream?"
+  },
+  {
+    "id": "water-agua",
+    "en": "water",
+    "es": [
+      "agua"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Can I have a glass of water, please?"
+  },
+  {
+    "en": "bread",
+    "es": [
+      "pan"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "I buy fresh bread every morning."
+  },
+  {
+    "en": "egg",
+    "es": [
+      "huevo"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "I had two eggs for breakfast."
+  },
+  {
+    "en": "milk",
+    "es": [
+      "leche"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "We are out of milk."
+  },
+  {
+    "en": "rice",
+    "es": [
+      "arroz"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "My grandma makes the best rice."
+  },
+  {
+    "en": "chicken",
+    "es": [
+      "pollo"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "We're having chicken for dinner."
+  },
+  {
+    "en": "meat",
+    "es": [
+      "carne"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "He doesn't eat meat."
+  },
+  {
+    "en": "cheese",
+    "es": [
+      "queso"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Can I have extra cheese, please?"
+  },
+  {
+    "en": "coffee",
+    "es": [
+      "café"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "I need a cup of coffee."
+  },
+  {
+    "en": "juice",
+    "es": [
+      "jugo"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Would you like some orange juice?"
+  },
+  {
+    "en": "fish",
+    "es": [
+      "pescado"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "We eat fish on Fridays."
+  },
+  {
+    "en": "sugar",
+    "es": [
+      "azúcar"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "No sugar in my coffee, please."
+  },
+  {
+    "en": "salt",
+    "es": [
+      "sal"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Can you pass me the salt?"
+  },
+  {
+    "en": "soup",
+    "es": [
+      "sopa",
+      "caldo"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Chicken soup is good when you're sick."
+  },
+  {
+    "en": "butter",
+    "es": [
+      "mantequilla"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Put some butter on your toast."
+  },
+  {
+    "en": "tea",
+    "es": [
+      "té"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "I drink tea before bed."
+  },
+  {
+    "en": "soda",
+    "es": [
+      "refresco"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Kids shouldn't drink so much soda."
+  },
+  {
+    "en": "cookie",
+    "es": [
+      "galleta"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "She baked chocolate chip cookies."
+  },
+  {
+    "en": "cake",
+    "es": [
+      "pastel"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "We bought a cake for his birthday."
+  },
+  {
+    "en": "salad",
+    "es": [
+      "ensalada"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "I'll have a salad, please."
+  },
+  {
+    "en": "sandwich",
+    "es": [
+      "sándwich"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "I made a ham sandwich for lunch."
+  },
+  {
+    "en": "ham",
+    "es": [
+      "jamón"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Do you want ham or turkey?"
+  },
+  {
+    "en": "pork",
+    "es": [
+      "carne de puerco",
+      "carne de cerdo"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Tacos al pastor are made with pork."
+  },
+  {
+    "en": "pepper",
+    "es": [
+      "pimienta"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Add salt and pepper to taste."
+  },
+  {
+    "en": "oil",
+    "es": [
+      "aceite"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Heat the oil in a pan."
+  },
+  {
+    "en": "candy",
+    "es": [
+      "dulce",
+      "caramelo"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "The kids got candy at the party."
+  },
+  {
+    "en": "honey",
+    "es": [
+      "miel"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "I put honey in my tea."
+  },
+  {
+    "en": "flour",
+    "es": [
+      "harina"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "You need flour to make tortillas."
+  },
+  {
+    "en": "beer",
+    "es": [
+      "cerveza"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Let's have a cold beer."
+  },
+  {
+    "en": "wine",
+    "es": [
+      "vino"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Would you like red or white wine?"
+  },
+  {
+    "en": "shrimp",
+    "es": [
+      "camarón"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "I ordered shrimp tacos."
+  },
+  {
+    "en": "french fries",
+    "es": [
+      "papas fritas",
+      "papas a la francesa"
+    ],
+    "categoria": "Alimentos y bebidas",
+    "ejemplo": "Do you want french fries with that?"
+  },
+  {
+    "en": "fork",
+    "es": [
+      "tenedor"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "I eat salad with a fork."
+  },
+  {
+    "en": "knife",
+    "es": [
+      "cuchillo"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Be careful, this knife is very sharp."
+  },
+  {
+    "en": "spoon",
+    "es": [
+      "cuchara"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "I need a spoon for my soup."
+  },
+  {
+    "en": "plate",
+    "es": [
+      "plato"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Put the tacos on a plate, please."
+  },
+  {
+    "en": "cup",
+    "es": [
+      "taza"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "I drink a cup of coffee every morning."
+  },
+  {
+    "en": "glass",
+    "es": [
+      "vaso"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Can I have a glass of water?"
+  },
+  {
+    "en": "bowl",
+    "es": [
+      "tazón",
+      "plato hondo"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "She ate a bowl of cereal."
+  },
+  {
+    "en": "napkin",
+    "es": [
+      "servilleta"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Here is a napkin for your hands."
+  },
+  {
+    "en": "pot",
+    "es": [
+      "olla"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "The beans are cooking in a big pot."
+  },
+  {
+    "en": "pan",
+    "es": [
+      "sartén"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Heat some oil in the pan."
+  },
+  {
+    "en": "oven",
+    "es": [
+      "horno"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "The cake is still in the oven."
+  },
+  {
+    "en": "microwave",
+    "es": [
+      "microondas"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Heat your lunch in the microwave."
+  },
+  {
+    "en": "kitchen sink",
+    "es": [
+      "fregadero",
+      "tarja"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "The dirty dishes are in the kitchen sink."
+  },
+  {
+    "en": "bottle",
+    "es": [
+      "botella"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "I always carry a water bottle."
+  },
+  {
+    "en": "lid",
+    "es": [
+      "tapa",
+      "tapadera"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Put the lid on the pot."
+  },
+  {
+    "en": "freezer",
+    "es": [
+      "congelador"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "The ice cream is in the freezer."
+  },
+  {
+    "en": "blender",
+    "es": [
+      "licuadora"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "I make smoothies in the blender."
+  },
+  {
+    "en": "toaster",
+    "es": [
+      "tostador"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Put two slices of bread in the toaster."
+  },
+  {
+    "en": "coffee maker",
+    "es": [
+      "cafetera"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "The coffee maker is on the counter."
+  },
+  {
+    "en": "cutting board",
+    "es": [
+      "tabla para picar",
+      "tabla de picar"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Chop the onion on the cutting board."
+  },
+  {
+    "en": "jar",
+    "es": [
+      "frasco"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "I can't open this jar of jam."
+  },
+  {
+    "en": "wine glass",
+    "es": [
+      "copa"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "She filled my wine glass."
+  },
+  {
+    "en": "straw",
+    "es": [
+      "popote"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Can I get a straw for my soda?"
+  },
+  {
+    "en": "tray",
+    "es": [
+      "charola",
+      "bandeja"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "The waiter carried the drinks on a tray."
+  },
+  {
+    "en": "can opener",
+    "es": [
+      "abrelatas"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Where is the can opener?"
+  },
+  {
+    "en": "dishwasher",
+    "es": [
+      "lavaplatos",
+      "lavavajillas"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Put the plates in the dishwasher."
+  },
+  {
+    "en": "pitcher",
+    "es": [
+      "jarra"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "There is a pitcher of lemonade on the table."
+  },
+  {
+    "en": "ladle",
+    "es": [
+      "cucharón"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Serve the soup with the ladle."
+  },
+  {
+    "en": "apron",
+    "es": [
+      "mandil",
+      "delantal"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Wear an apron when you cook."
+  },
+  {
+    "en": "cabinet",
+    "es": [
+      "alacena",
+      "gabinete"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "The cups are in the top cabinet."
+  },
+  {
+    "en": "pantry",
+    "es": [
+      "despensa"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "We keep rice and pasta in the pantry."
+  },
+  {
+    "en": "strainer",
+    "es": [
+      "colador"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Drain the pasta with a strainer."
+  },
+  {
+    "en": "spatula",
+    "es": [
+      "espátula"
+    ],
+    "categoria": "Cocina y utensilios",
+    "ejemplo": "Flip the pancake with a spatula."
+  },
+  {
+    "en": "table",
+    "es": [
+      "mesa"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Dinner is on the table."
+  },
+  {
+    "en": "chair",
+    "es": [
+      "silla"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Please sit on this chair."
+  },
+  {
+    "en": "bed",
+    "es": [
+      "cama"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "My bed is very comfortable."
+  },
+  {
+    "en": "door",
+    "es": [
+      "puerta"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Close the door, please."
+  },
+  {
+    "en": "window",
+    "es": [
+      "ventana"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Open the window, it's hot."
+  },
+  {
+    "en": "key",
+    "es": [
+      "llave"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "I lost my house key."
+  },
+  {
+    "en": "lamp",
+    "es": [
+      "lámpara"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Turn on the lamp, it's dark."
+  },
+  {
+    "en": "pillow",
+    "es": [
+      "almohada"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "I sleep with two pillows."
+  },
+  {
+    "en": "blanket",
+    "es": [
+      "cobija",
+      "manta"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "It's cold, I need another blanket."
+  },
+  {
+    "en": "sheet",
+    "es": [
+      "sábana"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "I changed the sheets on the bed."
+  },
+  {
+    "en": "wall",
+    "es": [
+      "pared"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "There is a clock on the wall."
+  },
+  {
+    "en": "curtain",
+    "es": [
+      "cortina"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Close the curtains, please."
+  },
+  {
+    "en": "television",
+    "es": [
+      "televisión",
+      "tele"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "We watched a movie on television."
+  },
+  {
+    "en": "remote control",
+    "es": [
+      "control remoto",
+      "control (de la tele)"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Where is the remote control?"
+  },
+  {
+    "en": "clock",
+    "es": [
+      "reloj (de pared)"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "The kitchen clock is five minutes fast."
+  },
+  {
+    "en": "fan",
+    "es": [
+      "ventilador"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Turn on the fan, it's really hot."
+  },
+  {
+    "en": "drawer",
+    "es": [
+      "cajón"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "The spoons are in the top drawer."
+  },
+  {
+    "en": "mattress",
+    "es": [
+      "colchón"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "This mattress is too soft."
+  },
+  {
+    "en": "rug",
+    "es": [
+      "tapete"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "The dog sleeps on the rug."
+  },
+  {
+    "en": "light switch",
+    "es": [
+      "apagador",
+      "interruptor"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "The light switch is next to the door."
+  },
+  {
+    "en": "outlet",
+    "es": [
+      "contacto",
+      "enchufe"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Plug the charger into the outlet."
+  },
+  {
+    "en": "faucet",
+    "es": [
+      "llave del agua",
+      "grifo"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Turn off the faucet when you brush."
+  },
+  {
+    "en": "nightstand",
+    "es": [
+      "buró",
+      "mesa de noche"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "My phone is on the nightstand."
+  },
+  {
+    "en": "lock",
+    "es": [
+      "cerradura",
+      "chapa"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "The lock on the door is broken."
+  },
+  {
+    "en": "hanger",
+    "es": [
+      "gancho (para ropa)"
+    ],
+    "categoria": "Muebles y objetos de la casa",
+    "ejemplo": "Hang your shirt on a hanger."
+  },
+  {
+    "en": "towel",
+    "es": [
+      "toalla"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Can you pass me a clean towel?"
+  },
+  {
+    "en": "soap",
+    "es": [
+      "jabón"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Wash your hands with soap and water."
+  },
+  {
+    "en": "toothbrush",
+    "es": [
+      "cepillo de dientes"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Change your toothbrush every three months."
+  },
+  {
+    "en": "toothpaste",
+    "es": [
+      "pasta de dientes"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "We ran out of toothpaste."
+  },
+  {
+    "en": "toilet",
+    "es": [
+      "excusado",
+      "inodoro"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Please flush the toilet."
+  },
+  {
+    "en": "toilet paper",
+    "es": [
+      "papel de baño",
+      "papel higiénico"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "There is no toilet paper in the bathroom!"
+  },
+  {
+    "en": "shower",
+    "es": [
+      "regadera",
+      "ducha"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "The shower has no hot water."
+  },
+  {
+    "en": "mirror",
+    "es": [
+      "espejo"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "She looks in the mirror every morning."
+  },
+  {
+    "en": "shampoo",
+    "es": [
+      "champú",
+      "shampoo"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "This shampoo smells like coconut."
+  },
+  {
+    "en": "comb",
+    "es": [
+      "peine"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "I always carry a comb in my bag."
+  },
+  {
+    "en": "hairbrush",
+    "es": [
+      "cepillo para el pelo"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Where is my hairbrush?"
+  },
+  {
+    "en": "bathroom sink",
+    "es": [
+      "lavabo",
+      "lavamanos"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "The bathroom sink is full of hair."
+  },
+  {
+    "en": "deodorant",
+    "es": [
+      "desodorante"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Don't forget to put on deodorant."
+  },
+  {
+    "en": "razor",
+    "es": [
+      "rastrillo",
+      "navaja de afeitar"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "He bought a new razor at the pharmacy."
+  },
+  {
+    "en": "bathtub",
+    "es": [
+      "tina",
+      "bañera"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "The kids play in the bathtub."
+  },
+  {
+    "en": "conditioner",
+    "es": [
+      "acondicionador"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Use conditioner after your shampoo."
+  },
+  {
+    "en": "shaving cream",
+    "es": [
+      "espuma de afeitar",
+      "crema de rasurar"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "He put shaving cream on his face."
+  },
+  {
+    "en": "dental floss",
+    "es": [
+      "hilo dental"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Use dental floss every night."
+  },
+  {
+    "en": "hair dryer",
+    "es": [
+      "secadora de pelo"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "My hair dryer is very loud."
+  },
+  {
+    "en": "perfume",
+    "es": [
+      "perfume"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Her perfume smells like flowers."
+  },
+  {
+    "en": "makeup",
+    "es": [
+      "maquillaje"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "She takes off her makeup before bed."
+  },
+  {
+    "en": "lotion",
+    "es": [
+      "crema corporal",
+      "loción"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Put some lotion on your dry hands."
+  },
+  {
+    "en": "sunscreen",
+    "es": [
+      "bloqueador solar",
+      "protector solar"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Put on sunscreen before you go out."
+  },
+  {
+    "en": "nail clippers",
+    "es": [
+      "cortaúñas"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Can I borrow your nail clippers?"
+  },
+  {
+    "en": "cotton swab",
+    "es": [
+      "cotonete",
+      "hisopo"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Never put a cotton swab in your ear."
+  },
+  {
+    "en": "tissue",
+    "es": [
+      "pañuelo desechable",
+      "kleenex"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Do you have a tissue? I have a cold."
+  },
+  {
+    "en": "mouthwash",
+    "es": [
+      "enjuague bucal"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "Rinse with mouthwash after brushing."
+  },
+  {
+    "en": "diaper",
+    "es": [
+      "pañal"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "The baby needs a clean diaper."
+  },
+  {
+    "en": "hair gel",
+    "es": [
+      "gel para el pelo"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "He uses hair gel every morning."
+  },
+  {
+    "en": "nail polish",
+    "es": [
+      "esmalte de uñas"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "She painted her nails with red nail polish."
+  },
+  {
+    "en": "bath mat",
+    "es": [
+      "tapete de baño"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "The bath mat is wet."
+  },
+  {
+    "en": "scale",
+    "es": [
+      "báscula"
+    ],
+    "categoria": "Baño y aseo",
+    "ejemplo": "I weigh myself on the bathroom scale."
+  },
+  {
+    "en": "dog",
+    "es": [
+      "perro"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "My dog sleeps on the sofa."
+  },
+  {
+    "en": "cat",
+    "es": [
+      "gato"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The cat is under the bed."
+  },
+  {
+    "en": "bird",
+    "es": [
+      "pájaro",
+      "ave"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "A bird is singing outside."
+  },
+  {
+    "en": "horse",
+    "es": [
+      "caballo"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "My uncle has three horses."
+  },
+  {
+    "en": "cow",
+    "es": [
+      "vaca"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The cows are in the field."
+  },
+  {
+    "en": "pig",
+    "es": [
+      "puerco",
+      "cerdo"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The pig is rolling in the mud."
+  },
+  {
+    "en": "hen",
+    "es": [
+      "gallina"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "Our hen lays an egg every day."
+  },
+  {
+    "en": "rooster",
+    "es": [
+      "gallo"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The rooster wakes us up at five."
+  },
+  {
+    "en": "mouse",
+    "es": [
+      "ratón"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "I saw a mouse in the kitchen!"
+  },
+  {
+    "en": "rabbit",
+    "es": [
+      "conejo"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The rabbit is eating a carrot."
+  },
+  {
+    "en": "duck",
+    "es": [
+      "pato"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "We fed the ducks at the park."
+  },
+  {
+    "en": "snake",
+    "es": [
+      "serpiente",
+      "víbora"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "Be careful, there's a snake!"
+  },
+  {
+    "en": "bee",
+    "es": [
+      "abeja"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "A bee stung my arm."
+  },
+  {
+    "en": "butterfly",
+    "es": [
+      "mariposa"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "A butterfly landed on the flower."
+  },
+  {
+    "en": "spider",
+    "es": [
+      "araña"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "There's a spider on the wall."
+  },
+  {
+    "en": "ant",
+    "es": [
+      "hormiga"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The ants found the sugar."
+  },
+  {
+    "en": "mosquito",
+    "es": [
+      "mosco",
+      "mosquito"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "A mosquito bit me last night."
+  },
+  {
+    "en": "cockroach",
+    "es": [
+      "cucaracha"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "I hate cockroaches."
+  },
+  {
+    "en": "monkey",
+    "es": [
+      "mono",
+      "chango"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The monkey is eating a banana."
+  },
+  {
+    "en": "lion",
+    "es": [
+      "león"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The lion is sleeping in the shade."
+  },
+  {
+    "en": "tiger",
+    "es": [
+      "tigre"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "Tigers have orange and black stripes."
+  },
+  {
+    "en": "bear",
+    "es": [
+      "oso"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "We saw a bear in the forest."
+  },
+  {
+    "en": "elephant",
+    "es": [
+      "elefante"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "Elephants have very big ears."
+  },
+  {
+    "en": "giraffe",
+    "es": [
+      "jirafa"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The giraffe has a long neck."
+  },
+  {
+    "en": "frog",
+    "es": [
+      "rana"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "A frog jumped into the pond."
+  },
+  {
+    "en": "turtle",
+    "es": [
+      "tortuga"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The turtle walks very slowly."
+  },
+  {
+    "en": "sheep",
+    "es": [
+      "borrego",
+      "oveja"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The farmer has twenty sheep."
+  },
+  {
+    "en": "goat",
+    "es": [
+      "chivo",
+      "cabra"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The goat ate my hat!"
+  },
+  {
+    "en": "donkey",
+    "es": [
+      "burro"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "The donkey carried the bags up the hill."
+  },
+  {
+    "en": "whale",
+    "es": [
+      "ballena"
+    ],
+    "categoria": "Animales",
+    "ejemplo": "We saw whales in Baja California."
+  },
+  {
+    "en": "arrive",
+    "es": [
+      "llegar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "What time does your train arrive?"
+  },
+  {
+    "en": "use",
+    "es": [
+      "usar",
+      "utilizar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Can I use your phone for a minute?"
+  },
+  {
+    "id": "watch-ver",
+    "en": "watch",
+    "es": [
+      "mirar",
+      "ver (la tele)"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "We watch a movie every Friday night."
+  },
+  {
+    "en": "clean",
+    "es": [
+      "limpiar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "I clean my room on Saturdays."
+  },
+  {
+    "en": "wash",
+    "es": [
+      "lavar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Can you wash the car?"
+  },
+  {
+    "en": "open",
+    "es": [
+      "abrir"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Please open the window."
+  },
+  {
+    "en": "close",
+    "es": [
+      "cerrar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Close the door, please."
+  },
+  {
+    "en": "walk",
+    "es": [
+      "caminar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "I walk to work every day."
+  },
+  {
+    "en": "talk",
+    "es": [
+      "platicar",
+      "hablar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "We talk on the phone every night."
+  },
+  {
+    "en": "listen",
+    "es": [
+      "escuchar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Listen to the teacher, please."
+  },
+  {
+    "en": "help",
+    "es": [
+      "ayudar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Can you help me with this box?"
+  },
+  {
+    "en": "call",
+    "es": [
+      "llamar (por teléfono)",
+      "marcarle a alguien"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Call me when you get home."
+  },
+  {
+    "en": "wait",
+    "es": [
+      "esperar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Wait for me at the corner."
+  },
+  {
+    "en": "start",
+    "es": [
+      "empezar",
+      "comenzar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "The class starts at nine."
+  },
+  {
+    "en": "finish",
+    "es": [
+      "terminar",
+      "acabar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "I finish work at five."
+  },
+  {
+    "en": "cry",
+    "es": [
+      "llorar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "The baby cries when he is hungry."
+  },
+  {
+    "en": "laugh",
+    "es": [
+      "reírse"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "We laughed at his funny story."
+  },
+  {
+    "en": "dance",
+    "es": [
+      "bailar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Do you want to dance?"
+  },
+  {
+    "en": "play",
+    "es": [
+      "jugar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "The kids play soccer after school."
+  },
+  {
+    "en": "carry",
+    "es": [
+      "llevar cargando",
+      "acarrear"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Can you carry these bags for me?"
+  },
+  {
+    "en": "push",
+    "es": [
+      "empujar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Push the door to open it."
+  },
+  {
+    "en": "pull",
+    "es": [
+      "jalar",
+      "tirar de"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Pull the rope, please."
+  },
+  {
+    "en": "ask",
+    "es": [
+      "preguntar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Can I ask you a question?"
+  },
+  {
+    "en": "study",
+    "es": [
+      "estudiar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "I study English every night."
+  },
+  {
+    "en": "work",
+    "es": [
+      "trabajar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "My dad works in a hospital."
+  },
+  {
+    "en": "live",
+    "es": [
+      "vivir"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "We live near the park."
+  },
+  {
+    "en": "need",
+    "es": [
+      "necesitar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "I need a new phone."
+  },
+  {
+    "en": "stop",
+    "es": [
+      "parar",
+      "detenerse"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Stop the car here, please."
+  },
+  {
+    "en": "smile",
+    "es": [
+      "sonreír"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Smile for the photo!"
+  },
+  {
+    "en": "fix",
+    "es": [
+      "arreglar",
+      "reparar"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Can you fix my bike?"
+  },
+  {
+    "en": "sweep",
+    "es": [
+      "barrer"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Please sweep the kitchen floor."
+  },
+  {
+    "en": "wash your hands",
+    "es": [
+      "lavarse las manos"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "Wash your hands before dinner."
+  },
+  {
+    "en": "walk the dog",
+    "es": [
+      "pasear al perro",
+      "sacar a pasear al perro"
+    ],
+    "categoria": "Acciones cotidianas",
+    "ejemplo": "I walk the dog every morning."
+  },
+  {
+    "en": "pen",
+    "es": [
+      "pluma",
+      "bolígrafo"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Can I borrow a pen?"
+  },
+  {
+    "en": "pencil",
+    "es": [
+      "lápiz"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Write your name in pencil."
+  },
+  {
+    "en": "notebook",
+    "es": [
+      "cuaderno",
+      "libreta"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Write the new words in your notebook."
+  },
+  {
+    "en": "eraser",
+    "es": [
+      "goma (de borrar)",
+      "borrador"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Do you have an eraser?"
+  },
+  {
+    "en": "book",
+    "es": [
+      "libro"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "I'm reading a great book."
+  },
+  {
+    "en": "paper",
+    "es": [
+      "papel"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "I need a piece of paper."
+  },
+  {
+    "en": "ruler",
+    "es": [
+      "regla"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Draw a straight line with a ruler."
+  },
+  {
+    "en": "pencil sharpener",
+    "es": [
+      "sacapuntas"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "My pencil sharpener is broken."
+  },
+  {
+    "en": "desk",
+    "es": [
+      "escritorio",
+      "pupitre"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "My laptop is on the desk."
+  },
+  {
+    "en": "marker",
+    "es": [
+      "plumón",
+      "marcador"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Write on the whiteboard with a marker."
+  },
+  {
+    "en": "glue",
+    "es": [
+      "pegamento",
+      "resistol"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Stick the picture with glue."
+  },
+  {
+    "en": "tape",
+    "es": [
+      "cinta adhesiva",
+      "diurex"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Close the box with tape."
+  },
+  {
+    "en": "calculator",
+    "es": [
+      "calculadora"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "You can't use a calculator on the test."
+  },
+  {
+    "en": "computer",
+    "es": [
+      "computadora"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "My computer is very slow today."
+  },
+  {
+    "en": "laptop",
+    "es": [
+      "laptop",
+      "computadora portátil"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "I take my laptop to work."
+  },
+  {
+    "en": "printer",
+    "es": [
+      "impresora"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "The printer is out of paper."
+  },
+  {
+    "en": "folder",
+    "es": [
+      "fólder",
+      "carpeta"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Keep your homework in a folder."
+  },
+  {
+    "en": "stapler",
+    "es": [
+      "engrapadora",
+      "grapadora"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Can I use your stapler?"
+  },
+  {
+    "en": "whiteboard",
+    "es": [
+      "pizarrón (blanco)",
+      "pizarra blanca"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "The teacher wrote on the whiteboard."
+  },
+  {
+    "en": "highlighter",
+    "es": [
+      "marcatextos",
+      "resaltador"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Mark the important parts with a highlighter."
+  },
+  {
+    "en": "crayon",
+    "es": [
+      "crayola",
+      "crayón"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "The kids are drawing with crayons."
+  },
+  {
+    "en": "colored pencil",
+    "es": [
+      "lápiz de color"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "I need a red colored pencil."
+  },
+  {
+    "en": "dictionary",
+    "es": [
+      "diccionario"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Look up the word in the dictionary."
+  },
+  {
+    "en": "map",
+    "es": [
+      "mapa"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "There is a world map in the classroom."
+  },
+  {
+    "en": "classroom",
+    "es": [
+      "salón (de clases)",
+      "aula"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Our classroom is on the second floor."
+  },
+  {
+    "en": "paper clip",
+    "es": [
+      "clip"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Hold the pages together with a paper clip."
+  },
+  {
+    "en": "sticky note",
+    "es": [
+      "post-it",
+      "nota adhesiva"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "I left you a sticky note."
+  },
+  {
+    "en": "keyboard",
+    "es": [
+      "teclado"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "The keyboard is missing a key."
+  },
+  {
+    "en": "pencil case",
+    "es": [
+      "estuche (para lápices)",
+      "lapicera"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "My pencil case is full of pens."
+  },
+  {
+    "en": "lunch box",
+    "es": [
+      "lonchera"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Don't forget your lunch box!"
+  },
+  {
+    "en": "locker",
+    "es": [
+      "casillero",
+      "locker"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "I left my books in my locker."
+  },
+  {
+    "en": "rubber band",
+    "es": [
+      "liga de hule",
+      "banda elástica"
+    ],
+    "categoria": "Escuela y oficina",
+    "ejemplo": "Put a rubber band around the cards."
+  },
+  {
+    "en": "car",
+    "es": [
+      "carro",
+      "coche"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "My car is parked outside."
+  },
+  {
+    "en": "bus",
+    "es": [
+      "camión",
+      "autobús"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "I take the bus to work."
+  },
+  {
+    "en": "bike",
+    "es": [
+      "bici",
+      "bicicleta"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "She rides her bike to school."
+  },
+  {
+    "en": "train",
+    "es": [
+      "tren"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "The train leaves at six."
+  },
+  {
+    "en": "truck",
+    "es": [
+      "camión de carga",
+      "tráiler"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "A big truck is blocking the street."
+  },
+  {
+    "en": "motorcycle",
+    "es": [
+      "moto",
+      "motocicleta"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "He wears a helmet on his motorcycle."
+  },
+  {
+    "en": "plane",
+    "es": [
+      "avión"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "The plane lands at noon."
+  },
+  {
+    "en": "boat",
+    "es": [
+      "barco",
+      "lancha"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "We crossed the lake by boat."
+  },
+  {
+    "en": "taxi",
+    "es": [
+      "taxi"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "Let's take a taxi home."
+  },
+  {
+    "en": "van",
+    "es": [
+      "camioneta",
+      "van"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "The whole family fits in the van."
+  },
+  {
+    "en": "seat belt",
+    "es": [
+      "cinturón de seguridad"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "Please put on your seat belt."
+  },
+  {
+    "en": "tire",
+    "es": [
+      "llanta",
+      "neumático"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "This tire needs more air."
+  },
+  {
+    "en": "flat tire",
+    "es": [
+      "llanta ponchada",
+      "ponchadura"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "We got a flat tire on the highway."
+  },
+  {
+    "en": "steering wheel",
+    "es": [
+      "volante"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "Keep both hands on the steering wheel."
+  },
+  {
+    "en": "driver's license",
+    "es": [
+      "licencia de manejo",
+      "licencia de conducir"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "Can I see your driver's license?"
+  },
+  {
+    "en": "parking lot",
+    "es": [
+      "estacionamiento"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "The parking lot is full."
+  },
+  {
+    "en": "highway",
+    "es": [
+      "carretera",
+      "autopista"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "The highway to the beach is new."
+  },
+  {
+    "en": "road",
+    "es": [
+      "camino"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "This road goes to the village."
+  },
+  {
+    "en": "passenger",
+    "es": [
+      "pasajero",
+      "pasajera"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "The bus has room for forty passengers."
+  },
+  {
+    "en": "helmet",
+    "es": [
+      "casco"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "Always wear a helmet on a bike."
+  },
+  {
+    "en": "gas",
+    "es": [
+      "gasolina"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "The car is almost out of gas."
+  },
+  {
+    "en": "airport",
+    "es": [
+      "aeropuerto"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "We need to be at the airport early."
+  },
+  {
+    "en": "train station",
+    "es": [
+      "estación de tren"
+    ],
+    "categoria": "Transporte",
+    "ejemplo": "The train station is downtown."
+  },
+  {
+    "en": "doctor",
+    "es": [
+      "doctor",
+      "médico"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The doctor says I need to rest."
+  },
+  {
+    "en": "nurse",
+    "es": [
+      "enfermero",
+      "enfermera"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The nurse checked my blood pressure."
+  },
+  {
+    "en": "dentist",
+    "es": [
+      "dentista"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "I see the dentist twice a year."
+  },
+  {
+    "en": "lawyer",
+    "es": [
+      "abogado",
+      "abogada"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "My sister is a lawyer."
+  },
+  {
+    "en": "engineer",
+    "es": [
+      "ingeniero",
+      "ingeniera"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "He works as an engineer."
+  },
+  {
+    "en": "police officer",
+    "es": [
+      "policía",
+      "oficial de policía"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The police officer helped us find the street."
+  },
+  {
+    "en": "firefighter",
+    "es": [
+      "bombero",
+      "bombera"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The firefighters arrived in five minutes."
+  },
+  {
+    "en": "mechanic",
+    "es": [
+      "mecánico"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The mechanic fixed my car."
+  },
+  {
+    "en": "plumber",
+    "es": [
+      "plomero",
+      "fontanero"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "We need a plumber for the kitchen sink."
+  },
+  {
+    "en": "electrician",
+    "es": [
+      "electricista"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The electrician is checking the lights."
+  },
+  {
+    "en": "farmer",
+    "es": [
+      "agricultor",
+      "campesino"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The farmer grows corn and beans."
+  },
+  {
+    "en": "driver",
+    "es": [
+      "chofer",
+      "conductor"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The bus driver is very friendly."
+  },
+  {
+    "en": "hairdresser",
+    "es": [
+      "estilista",
+      "peluquero"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "My hairdresser cuts my hair every month."
+  },
+  {
+    "en": "carpenter",
+    "es": [
+      "carpintero"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The carpenter made this table."
+  },
+  {
+    "en": "baker",
+    "es": [
+      "panadero",
+      "panadera"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The baker starts work at four."
+  },
+  {
+    "en": "butcher",
+    "es": [
+      "carnicero",
+      "carnicera"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "I buy chicken from the butcher."
+  },
+  {
+    "en": "salesperson",
+    "es": [
+      "vendedor",
+      "vendedora"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The salesperson showed me a cheaper phone."
+  },
+  {
+    "en": "architect",
+    "es": [
+      "arquitecto",
+      "arquitecta"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "An architect designed our new house."
+  },
+  {
+    "en": "accountant",
+    "es": [
+      "contador",
+      "contadora"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "My accountant helps me with taxes."
+  },
+  {
+    "en": "pilot",
+    "es": [
+      "piloto"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The pilot welcomed us on the plane."
+  },
+  {
+    "en": "mail carrier",
+    "es": [
+      "cartero"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The mail carrier comes every morning."
+  },
+  {
+    "en": "journalist",
+    "es": [
+      "periodista"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The journalist wrote about the storm."
+  },
+  {
+    "en": "veterinarian",
+    "es": [
+      "veterinario",
+      "veterinaria"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "We took the dog to the veterinarian."
+  },
+  {
+    "en": "gardener",
+    "es": [
+      "jardinero",
+      "jardinera"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The gardener cuts the grass on Fridays."
+  },
+  {
+    "en": "security guard",
+    "es": [
+      "guardia de seguridad",
+      "vigilante"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The security guard opens the door."
+  },
+  {
+    "en": "construction worker",
+    "es": [
+      "albañil",
+      "trabajador de la construcción"
+    ],
+    "categoria": "Profesiones",
+    "ejemplo": "The construction workers start early."
+  },
+  {
+    "en": "broom",
+    "es": [
+      "escoba"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Sweep the floor with the broom."
+  },
+  {
+    "en": "trash can/garbage can",
+    "es": [
+      "bote de basura",
+      "cesto de basura"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Throw it in the trash can."
+  },
+  {
+    "en": "trash",
+    "es": [
+      "basura"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "There is trash all over the street."
+  },
+  {
+    "en": "mop",
+    "es": [
+      "trapeador",
+      "mechudo"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "I cleaned the kitchen floor with a mop."
+  },
+  {
+    "en": "bucket",
+    "es": [
+      "cubeta",
+      "balde"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Fill the bucket with water and soap."
+  },
+  {
+    "en": "sponge",
+    "es": [
+      "esponja"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Wash the dishes with a sponge."
+  },
+  {
+    "en": "detergent",
+    "es": [
+      "detergente"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "We need more laundry detergent."
+  },
+  {
+    "en": "rag",
+    "es": [
+      "trapo"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Clean the table with a wet rag."
+  },
+  {
+    "en": "dustpan",
+    "es": [
+      "recogedor"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Use the dustpan to pick up the dirt."
+  },
+  {
+    "en": "trash bag",
+    "es": [
+      "bolsa de basura"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Tie the trash bag before you take it out."
+  },
+  {
+    "en": "vacuum cleaner",
+    "es": [
+      "aspiradora"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "The vacuum cleaner is very loud."
+  },
+  {
+    "en": "bleach",
+    "es": [
+      "cloro",
+      "blanqueador"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Don't mix bleach with other cleaners."
+  },
+  {
+    "en": "brush",
+    "es": [
+      "cepillo"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Scrub the floor with a brush."
+  },
+  {
+    "en": "glove",
+    "es": [
+      "guante"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Wear rubber gloves to clean the bathroom."
+  },
+  {
+    "en": "washing machine",
+    "es": [
+      "lavadora"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "The washing machine is full of clothes."
+  },
+  {
+    "en": "dryer",
+    "es": [
+      "secadora"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Take the towels out of the dryer."
+  },
+  {
+    "en": "iron",
+    "es": [
+      "plancha"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Be careful, the iron is hot."
+  },
+  {
+    "en": "hammer",
+    "es": [
+      "martillo"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "I need a hammer to hang this picture."
+  },
+  {
+    "en": "screwdriver",
+    "es": [
+      "desarmador",
+      "destornillador"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Can you pass me the screwdriver?"
+  },
+  {
+    "en": "nail",
+    "es": [
+      "clavo"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Hit the nail with the hammer."
+  },
+  {
+    "en": "screw",
+    "es": [
+      "tornillo"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "One screw is missing from the chair."
+  },
+  {
+    "en": "ladder",
+    "es": [
+      "escalera (de mano)"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Hold the ladder while I climb up."
+  },
+  {
+    "en": "battery",
+    "es": [
+      "pila",
+      "batería"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "The remote needs new batteries."
+  },
+  {
+    "en": "light bulb",
+    "es": [
+      "foco"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "The light bulb in the kitchen burned out."
+  },
+  {
+    "en": "scissors",
+    "es": [
+      "tijeras"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Cut the paper with scissors."
+  },
+  {
+    "en": "flashlight",
+    "es": [
+      "linterna",
+      "lámpara de mano"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "We used a flashlight when the power went out."
+  },
+  {
+    "en": "pliers",
+    "es": [
+      "pinzas"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Use the pliers to bend the wire."
+  },
+  {
+    "en": "wrench",
+    "es": [
+      "llave inglesa",
+      "llave de tuercas"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "He fixed the sink with a wrench."
+  },
+  {
+    "en": "drill",
+    "es": [
+      "taladro"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "My neighbor is using a drill again."
+  },
+  {
+    "en": "tape measure",
+    "es": [
+      "cinta métrica",
+      "flexómetro"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Measure the wall with a tape measure."
+  },
+  {
+    "en": "toolbox",
+    "es": [
+      "caja de herramientas"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "The hammer is in the toolbox."
+  },
+  {
+    "en": "paintbrush",
+    "es": [
+      "brocha",
+      "pincel"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Clean the paintbrush with water."
+  },
+  {
+    "en": "rope",
+    "es": [
+      "cuerda",
+      "mecate"
+    ],
+    "categoria": "Limpieza y herramientas",
+    "ejemplo": "Tie the boxes with a rope."
+  },
+  {
     "en": "hello",
     "es": [
       "hola"
@@ -512,7 +4636,7 @@
   {
     "en": "check",
     "es": [
-      "cuenta (en el restaurante)"
+      "cuenta del restaurante"
     ],
     "categoria": "Comida y restaurante",
     "ejemplo": "Can we have the check, please?"
@@ -1074,8 +5198,7 @@
   {
     "en": "block",
     "es": [
-      "cuadra",
-      "manzana"
+      "cuadra"
     ],
     "categoria": "Ciudad y lugares",
     "ejemplo": "The bank is two blocks from here."
@@ -2007,7 +6130,6 @@
   {
     "en": "freezing",
     "es": [
-      "helado",
       "muy frío",
       "bajo cero"
     ],
@@ -2658,7 +6780,7 @@
   {
     "en": "account",
     "es": [
-      "cuenta (de usuario)"
+      "cuenta de usuario"
     ],
     "categoria": "Tecnología y redes sociales",
     "ejemplo": "I created a new account on Instagram."
@@ -2675,7 +6797,7 @@
   {
     "en": "upload",
     "es": [
-      "subir (un archivo)",
+      "subir un archivo",
       "cargar"
     ],
     "categoria": "Tecnología y redes sociales",
@@ -3153,7 +7275,7 @@
   {
     "en": "turn up",
     "es": [
-      "subir (el volumen)"
+      "subir el volumen"
     ],
     "categoria": "Expresiones y phrasal verbs",
     "ejemplo": "Can you turn up the music?"

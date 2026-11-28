@@ -12,13 +12,16 @@ import GrammarPoint from './pages/GrammarPoint.jsx'
 import Readings from './pages/Readings.jsx'
 import Reading from './pages/Reading.jsx'
 import Settings from './pages/Settings.jsx'
+import Slang from './pages/Slang.jsx'
+import SlangPractice from './pages/SlangPractice.jsx'
 
 function Shell() {
   const studying = useMatch('/s/:deck/estudiar')
   const learning = useMatch('/s/:deck/aprender')
   const mock = useMatch('/simulacro')
   const reading = useMatch('/lecturas/:id')
-  const full = studying || learning || mock || reading
+  const slang = useMatch('/slang/practicar')
+  const full = studying || learning || mock || reading || slang
   return (
     <>
       {!full && <TabBar />}
@@ -34,6 +37,8 @@ function Shell() {
           <Route path="/gramatica/:id" element={<GrammarPoint />} />
           <Route path="/lecturas" element={<Readings />} />
           <Route path="/lecturas/:id" element={<Reading />} />
+          <Route path="/slang" element={<Slang />} />
+          <Route path="/slang/practicar" element={<SlangPractice />} />
           <Route path="/ajustes" element={<Settings />} />
           <Route path="*" element={<Home />} />
         </Routes>

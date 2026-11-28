@@ -1,5 +1,6 @@
 import vocabulario from './vocabulario.json'
 import verbos from './verbos.json'
+import slang from './slang.json'
 import { validateSet } from '../lib/frases'
 
 const LEVELS = ['A1', 'A2', 'A2-B1', 'B1', 'B1-B2', 'B2', 'Mixto']
@@ -53,6 +54,8 @@ export const DECKS = [
   { key: 'frases', title: 'Frases', en: 'Sentences', tone: 'jelly', glyph: 'Fr', items: frases },
 ]
 
+export const SLANG = prepareWords('slang', slang)
+
 export const POINTS = Object.values(import.meta.glob('./gramatica/*.json', { eager: true, import: 'default' })).sort(
   (a, b) => levelRank(a.level) - levelRank(b.level) || a.title.localeCompare(b.title),
 )
@@ -101,6 +104,7 @@ export const TONE = {
 
 if (import.meta.env.DEV) {
   DECKS.slice(0, 2).forEach((d) => validateWords(d.key, d.items))
+  validateWords('slang', SLANG)
   SETS.flatMap(validateSet).forEach((w) => console.warn(w))
   const ids = new Set(POINTS.map((p) => p.id))
   SETS.filter((s) => s.punto && !ids.has(s.punto)).forEach((s) => console.warn(`[EngliFish] frases/${s.id}.json: "punto" ${s.punto} no existe.`))

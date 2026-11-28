@@ -1,6 +1,6 @@
 import { Link } from 'react-router'
 import { motion } from 'motion/react'
-import { DECKS, LECTURAS, POINTS, TONE } from '../data/load'
+import { DECKS, LECTURAS, POINTS, SLANG, TONE } from '../data/load'
 import { newLeftToday, useProgress } from '../lib/storage'
 import { summarize } from '../lib/session'
 import { nextBatch, topicProgress } from '../lib/learn'
@@ -156,7 +156,7 @@ export default function Home() {
           ))}
         </div>
 
-        <div className="grid gap-4 md:grid-cols-2 md:gap-5">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-5">
           <motion.div variants={listItem}>
             <Link to="/gramatica" className={`flex h-full items-center justify-between gap-4 ${card}`}>
               <span>
@@ -178,6 +178,17 @@ export default function Home() {
               </span>
               <span lang="en" className="text-sm text-ocean">
                 Reading
+              </span>
+            </Link>
+          </motion.div>
+          <motion.div variants={listItem}>
+            <Link to="/slang" className={`flex h-full items-center justify-between gap-4 ${card}`}>
+              <span>
+                <span className="block font-display text-xl leading-tight">Slang</span>
+                <span className="mt-0.5 block text-sm text-muted">{SLANG.length} expresiones · fuera del repaso</span>
+              </span>
+              <span lang="en" className="text-sm text-coral">
+                Dude!
               </span>
             </Link>
           </motion.div>

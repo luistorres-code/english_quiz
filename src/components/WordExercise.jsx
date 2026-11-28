@@ -149,7 +149,9 @@ function Choice({ item, options, graded, card, onDone }) {
       </div>
 
       <VerdictSlot show={answered} kind={correct ? 'ok' : 'bad'} graded={graded} card={card} typed={false} onDone={onDone}>
-        {res?.known && <p className="mb-2 text-sm">«{regular(item.en)}» es un error muy común: {item.en} es irregular.</p>}
+        {verb && answered && !correct && options[picked].text === regular(item.en) && (
+          <p className="mb-2 text-sm">«{regular(item.en)}» es un error muy común: {item.en} es irregular.</p>
+        )}
         {verb ? <VerbForms item={item} className="mt-2" /> : !correct && <Pair item={item} />}
       </VerdictSlot>
     </>

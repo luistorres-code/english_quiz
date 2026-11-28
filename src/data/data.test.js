@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { DECKS, LECTURAS, POINTS, SETS } from './load'
+import { ALL, DECKS, LECTURAS, POINTS, SETS, SLANG } from './load'
 import { checkFrase, parseFrase, validateSet } from '../lib/frases'
 import { acceptedAnswers, checkEnglish } from '../lib/answer'
 
@@ -70,5 +70,19 @@ describe('lecturas', () => {
       if (q.formato === 'responder') expect(q.respuesta.length).toBeGreaterThan(0)
       if (q.formato === 'verdadero') expect(typeof q.respuesta).toBe('boolean')
     }
+  })
+})
+
+describe('slang', () => {
+  it('no entra en ningún mazo ni en el repaso', () => {
+    const ids = new Set(ALL.items.map((i) => i.id))
+    expect(SLANG.filter((s) => ids.has(s.id))).toEqual([])
+    expect(DECKS.map((d) => d.key)).not.toContain('slang')
+  })
+
+  it.each(SLANG.map((i) => [i.id, i]))('%s está completo y se califica bien', (_, item) => {
+    expect(item.es.length).toBeGreaterThan(0)
+    expect(item.ejemplo).toBeTruthy()
+    for (const a of acceptedAnswers(item.en)) expect(checkEnglish(a, item.en, { loose: true }).result).toBe('correct')
   })
 })
