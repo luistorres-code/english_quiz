@@ -13,7 +13,8 @@
       "consejo",
       "consejos"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "Can you give me some advice about my CV?"
   },
   {
     "en": "appointment",
@@ -27,8 +28,7 @@
   {
     "en": "luggage",
     "es": [
-      "equipaje",
-      "maletas"
+      "equipaje"
     ],
     "categoria": "Vida diaria",
     "ejemplo": "The airline lost our luggage."
@@ -36,10 +36,11 @@
   {
     "en": "fellow",
     "es": [
-      "compañero",
-      "colega"
+      "compañero (de clase, de viaje…)",
+      "tipo (informal)"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "She went to lunch with her fellow students."
   },
   {
     "en": "audience",
@@ -47,7 +48,8 @@
       "público",
       "audiencia"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "The audience clapped at the end of the show."
   },
   {
     "en": "recipient",
@@ -55,21 +57,25 @@
       "destinatario",
       "receptor"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "Write the recipient's address on the envelope."
   },
   {
     "en": "sender",
     "es": [
       "remitente"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "The sender's name wasn't on the letter."
   },
   {
     "en": "customer",
     "es": [
-      "cliente"
+      "cliente (de una tienda)",
+      "comprador"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "Every customer gets a free coffee today."
   },
   {
     "en": "healthy",
@@ -77,14 +83,16 @@
       "sano",
       "saludable"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "I try to eat healthy food every day."
   },
   {
     "en": "breakfast",
     "es": [
       "desayuno"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "I usually have coffee and toast for breakfast."
   },
   {
     "en": "lunch",
@@ -92,21 +100,919 @@
       "almuerzo",
       "comida"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "Let's have lunch together tomorrow."
   },
   {
     "en": "dinner",
     "es": [
       "cena"
     ],
-    "categoria": "Vida diaria"
+    "categoria": "Vida diaria",
+    "ejemplo": "We had dinner at a small Italian restaurant."
+  },
+  {
+    "en": "wake up",
+    "es": [
+      "despertarse"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "I usually wake up at seven on weekdays."
+  },
+  {
+    "en": "get up",
+    "es": [
+      "levantarse"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "She gets up right after her alarm rings."
+  },
+  {
+    "en": "take a shower",
+    "es": [
+      "bañarse (en regadera)",
+      "ducharse"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "I take a shower before breakfast."
+  },
+  {
+    "en": "brush your teeth",
+    "es": [
+      "lavarse los dientes",
+      "cepillarse los dientes"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "Brush your teeth before you go to bed."
+  },
+  {
+    "en": "get dressed",
+    "es": [
+      "vestirse",
+      "arreglarse"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "He gets dressed quickly and leaves for work."
+  },
+  {
+    "en": "go to bed",
+    "es": [
+      "irse a dormir",
+      "irse a la cama"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "I usually go to bed at ten."
+  },
+  {
+    "en": "fall asleep",
+    "es": [
+      "dormirse",
+      "conciliar el sueño"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "I fell asleep on the sofa last night."
+  },
+  {
+    "en": "alarm clock",
+    "es": [
+      "despertador"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "My alarm clock didn't ring this morning."
+  },
+  {
+    "en": "oversleep",
+    "es": [
+      "quedarse dormido (no despertar a tiempo)"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "I overslept and missed the bus."
+  },
+  {
+    "en": "usually",
+    "es": [
+      "normalmente",
+      "por lo general",
+      "usualmente"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "I usually have toast and coffee for breakfast."
+  },
+  {
+    "en": "early",
+    "es": [
+      "temprano"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "Maria wakes up early on weekdays."
+  },
+  {
+    "en": "on time",
+    "es": [
+      "a tiempo",
+      "puntual"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "The bus was late, so I wasn't on time."
+  },
+  {
+    "en": "weekday",
+    "es": [
+      "día entre semana",
+      "día hábil"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "I go to the gym on weekdays."
+  },
+  {
+    "en": "weekend",
+    "es": [
+      "fin de semana"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "We visit my grandparents every weekend."
+  },
+  {
+    "en": "commute",
+    "es": [
+      "trayecto al trabajo",
+      "ir y venir del trabajo"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "My commute to the office takes an hour."
+  },
+  {
+    "en": "rush hour",
+    "es": [
+      "hora pico",
+      "hora punta"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "The subway is very crowded at rush hour."
+  },
+  {
+    "en": "chores",
+    "es": [
+      "quehaceres",
+      "labores domésticas"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "We share the chores on Saturdays."
+  },
+  {
+    "en": "do the laundry",
+    "es": [
+      "lavar la ropa"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "I do the laundry every Sunday."
+  },
+  {
+    "en": "do the dishes",
+    "es": [
+      "lavar los trastes",
+      "lavar los platos"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "You cooked, so I'll do the dishes."
+  },
+  {
+    "en": "make the bed",
+    "es": [
+      "tender la cama",
+      "hacer la cama"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "Please make the bed before you leave."
+  },
+  {
+    "en": "take out the trash",
+    "es": [
+      "sacar la basura"
+    ],
+    "categoria": "Rutina diaria",
+    "ejemplo": "Can you take out the trash tonight?"
+  },
+  {
+    "en": "apartment",
+    "es": [
+      "departamento",
+      "depa"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "I live in a small apartment downtown."
+  },
+  {
+    "en": "rent",
+    "es": [
+      "renta",
+      "rentar",
+      "alquiler"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "The rent is due on the first of the month."
+  },
+  {
+    "en": "neighbor/neighbour",
+    "es": [
+      "vecino",
+      "vecina"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "Our neighbor plays loud music at night."
+  },
+  {
+    "en": "neighborhood/neighbourhood",
+    "es": [
+      "colonia",
+      "barrio",
+      "vecindario"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "It's a quiet neighborhood with lots of trees."
+  },
+  {
+    "en": "bedroom",
+    "es": [
+      "recámara",
+      "dormitorio",
+      "habitación"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "The apartment has two bedrooms."
+  },
+  {
+    "en": "living room",
+    "es": [
+      "sala",
+      "estancia"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "We watch TV in the living room."
+  },
+  {
+    "en": "kitchen",
+    "es": [
+      "cocina"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "The kitchen is small but very clean."
+  },
+  {
+    "en": "bathroom",
+    "es": [
+      "baño"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "Excuse me, where is the bathroom?"
+  },
+  {
+    "en": "furniture",
+    "es": [
+      "muebles",
+      "mobiliario"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "We need new furniture for the living room."
+  },
+  {
+    "en": "sofa",
+    "es": [
+      "sofá",
+      "sillón"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "My cat sleeps on the sofa all day."
+  },
+  {
+    "en": "closet",
+    "es": [
+      "clóset",
+      "armario",
+      "ropero"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "Hang your jacket in the closet."
+  },
+  {
+    "en": "shelf",
+    "es": [
+      "repisa",
+      "estante"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "The books are on the top shelf."
+  },
+  {
+    "en": "fridge",
+    "es": [
+      "refri",
+      "refrigerador"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "There's some milk in the fridge."
+  },
+  {
+    "en": "stove",
+    "es": [
+      "estufa"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "Don't leave the stove on when you go out."
+  },
+  {
+    "en": "floor",
+    "es": [
+      "piso",
+      "suelo"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "We live on the third floor."
+  },
+  {
+    "en": "stairs",
+    "es": [
+      "escaleras"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "The elevator is broken, so take the stairs."
+  },
+  {
+    "en": "landlord",
+    "es": [
+      "casero",
+      "arrendador",
+      "dueño del departamento"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "I called the landlord about the broken window."
+  },
+  {
+    "en": "roommate",
+    "es": [
+      "roomie",
+      "compañero de cuarto"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "My roommate always forgets to buy toilet paper."
+  },
+  {
+    "en": "utilities",
+    "es": [
+      "servicios (luz, agua y gas)"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "The rent doesn't include utilities."
+  },
+  {
+    "en": "move",
+    "es": [
+      "mudarse",
+      "cambiarse de casa"
+    ],
+    "categoria": "Casa",
+    "ejemplo": "We moved to a bigger apartment last year."
+  },
+  {
+    "en": "hungry",
+    "es": [
+      "con hambre",
+      "hambriento",
+      "tener hambre"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "I'm really hungry. Let's eat something."
+  },
+  {
+    "en": "menu",
+    "es": [
+      "menú"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Could we see the menu, please?"
+  },
+  {
+    "en": "order",
+    "es": [
+      "pedir (en un restaurante)",
+      "orden",
+      "pedido"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Are you ready to order?"
+  },
+  {
+    "en": "tip",
+    "es": [
+      "propina"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "We left a fifteen percent tip."
+  },
+  {
+    "en": "check",
+    "es": [
+      "cuenta (en el restaurante)"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Can we have the check, please?"
+  },
+  {
+    "en": "dish",
+    "es": [
+      "platillo"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Mole is a traditional Mexican dish."
+  },
+  {
+    "en": "dessert",
+    "es": [
+      "postre"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "We had chocolate cake for dessert."
+  },
+  {
+    "en": "vegetables",
+    "es": [
+      "verduras",
+      "vegetales"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Eat more vegetables and less sugar."
+  },
+  {
+    "en": "beans",
+    "es": [
+      "frijoles"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "I'd like rice and beans, please."
+  },
+  {
+    "en": "beef",
+    "es": [
+      "carne de res",
+      "res"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Is this taco made with beef or chicken?"
+  },
+  {
+    "en": "snack",
+    "es": [
+      "botana",
+      "bocadillo",
+      "tentempié"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "I usually have a snack in the afternoon."
+  },
+  {
+    "en": "cook",
+    "es": [
+      "cocinar",
+      "guisar"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "My dad cooks dinner on Sundays."
+  },
+  {
+    "en": "recipe",
+    "es": [
+      "receta (de cocina)"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Can you give me your recipe for salsa?"
+  },
+  {
+    "en": "fry",
+    "es": [
+      "freír"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Fry the onions for two minutes."
+  },
+  {
+    "en": "boil",
+    "es": [
+      "hervir"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "Boil the water before you add the pasta."
+  },
+  {
+    "en": "bake",
+    "es": [
+      "hornear"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "She bakes bread every weekend."
+  },
+  {
+    "en": "spicy",
+    "es": [
+      "picante",
+      "picoso",
+      "enchiloso"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "This salsa is too spicy for me."
+  },
+  {
+    "en": "tasty",
+    "es": [
+      "sabroso",
+      "rico"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "The tacos here are cheap and tasty."
+  },
+  {
+    "en": "reservation",
+    "es": [
+      "reservación",
+      "reserva"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "I made a reservation for four people."
+  },
+  {
+    "en": "leftovers",
+    "es": [
+      "sobras",
+      "recalentado"
+    ],
+    "categoria": "Comida y restaurante",
+    "ejemplo": "We had the leftovers for lunch the next day."
+  },
+  {
+    "en": "flaw",
+    "es": [
+      "defecto",
+      "imperfección",
+      "fallo"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "The plan has one big flaw: it's too expensive."
+  },
+  {
+    "en": "defect",
+    "es": [
+      "defecto"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "The phone had a defect, so I returned it."
+  },
+  {
+    "en": "price",
+    "es": [
+      "precio"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "The price includes tax."
+  },
+  {
+    "en": "cash",
+    "es": [
+      "efectivo"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Do you accept cash or only cards?"
+  },
+  {
+    "en": "change",
+    "es": [
+      "cambio (dinero)",
+      "feria"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Here's your change: fifty pesos."
+  },
+  {
+    "en": "receipt",
+    "es": [
+      "recibo",
+      "comprobante de pago"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Keep the receipt in case you need a refund."
+  },
+  {
+    "en": "credit card",
+    "es": [
+      "tarjeta de crédito"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Can I pay with a credit card?"
+  },
+  {
+    "en": "discount",
+    "es": [
+      "descuento"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Students get a ten percent discount."
+  },
+  {
+    "en": "sale",
+    "es": [
+      "oferta",
+      "rebaja",
+      "barata"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "These shoes are on sale this week."
+  },
+  {
+    "en": "refund",
+    "es": [
+      "reembolso",
+      "devolución del dinero"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "The store gave me a full refund."
+  },
+  {
+    "en": "return",
+    "es": [
+      "devolver (un producto)",
+      "regresar (un producto)"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "I want to return this shirt. It's too small."
+  },
+  {
+    "en": "bargain",
+    "es": [
+      "ganga",
+      "regatear"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "This jacket was a real bargain."
+  },
+  {
+    "en": "wallet",
+    "es": [
+      "cartera",
+      "billetera"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "I left my wallet at home."
+  },
+  {
+    "en": "coin",
+    "es": [
+      "moneda"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "I need some coins for the parking meter."
+  },
+  {
+    "en": "bill",
+    "es": [
+      "billete"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Do you have change for a 500-peso bill?"
+  },
+  {
+    "en": "cashier",
+    "es": [
+      "cajero (persona que cobra)",
+      "cajera"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "The cashier gave me the wrong change."
+  },
+  {
+    "en": "ATM",
+    "es": [
+      "cajero automático"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Is there an ATM near here?"
+  },
+  {
+    "en": "size",
+    "es": [
+      "talla",
+      "tamaño"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Do you have this in a smaller size?"
+  },
+  {
+    "en": "try on",
+    "es": [
+      "probarse (ropa)",
+      "medirse (ropa)"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "Can I try on these jeans?"
+  },
+  {
+    "en": "afford",
+    "es": [
+      "poder pagar",
+      "alcanzarle a uno (el dinero)"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "We can't afford a new car right now."
+  },
+  {
+    "en": "save",
+    "es": [
+      "ahorrar"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "I'm saving money for a trip."
+  },
+  {
+    "en": "budget",
+    "es": [
+      "presupuesto"
+    ],
+    "categoria": "Compras y dinero",
+    "ejemplo": "We're on a tight budget this month."
+  },
+  {
+    "en": "weather",
+    "es": [
+      "clima",
+      "tiempo (atmosférico)"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "What's the weather like today?"
+  },
+  {
+    "en": "forecast",
+    "es": [
+      "pronóstico"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "The forecast says it might rain tomorrow."
+  },
+  {
+    "en": "sunny",
+    "es": [
+      "soleado"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "It may be sunny in the morning."
+  },
+  {
+    "en": "cloudy",
+    "es": [
+      "nublado"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "It's cloudy, but it isn't raining."
+  },
+  {
+    "en": "rain",
+    "es": [
+      "lluvia",
+      "llover"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "There could be some light rain tonight."
+  },
+  {
+    "en": "rainy",
+    "es": [
+      "lluvioso"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "June is the rainy season here."
+  },
+  {
+    "en": "windy",
+    "es": [
+      "ventoso",
+      "con viento",
+      "hace viento"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "It's too windy to ride a bike."
+  },
+  {
+    "en": "cloud",
+    "es": [
+      "nube"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "There isn't a single cloud in the sky."
+  },
+  {
+    "en": "storm",
+    "es": [
+      "tormenta"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "A storm might hit the coast tonight."
+  },
+  {
+    "en": "degrees",
+    "es": [
+      "grados"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "Temperatures will be around twenty degrees."
+  },
+  {
+    "en": "snow",
+    "es": [
+      "nieve",
+      "nevar"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "It hardly ever snows in Mexico City."
+  },
+  {
+    "en": "humid",
+    "es": [
+      "húmedo"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "It's hot and humid in Veracruz."
+  },
+  {
+    "en": "umbrella",
+    "es": [
+      "paraguas",
+      "sombrilla"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "Take an umbrella. It might rain later."
+  },
+  {
+    "en": "fog",
+    "es": [
+      "niebla",
+      "neblina"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "Drive slowly. There's a lot of fog."
+  },
+  {
+    "en": "thunder",
+    "es": [
+      "trueno"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "The thunder woke the baby up."
+  },
+  {
+    "en": "lightning",
+    "es": [
+      "relámpago",
+      "rayo"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "Lightning hit a tree near our house."
+  },
+  {
+    "en": "hurricane",
+    "es": [
+      "huracán"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "The hurricane could reach the coast on Friday."
+  },
+  {
+    "en": "heat wave",
+    "es": [
+      "ola de calor"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "The heat wave will last all week."
+  },
+  {
+    "en": "drizzle",
+    "es": [
+      "llovizna",
+      "lloviznar"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "It's only drizzle. We don't need an umbrella."
+  },
+  {
+    "en": "chilly",
+    "es": [
+      "fresco (con algo de frío)",
+      "fresquito"
+    ],
+    "categoria": "Clima",
+    "ejemplo": "It gets chilly at night, so bring a sweater."
   },
   {
     "en": "supermarket",
     "es": [
       "supermercado"
     ],
-    "categoria": "Lugares",
+    "categoria": "Ciudad y lugares",
     "ejemplo": "I buy fruit at the supermarket."
   },
   {
@@ -114,7 +1020,7 @@
     "es": [
       "farmacia"
     ],
-    "categoria": "Lugares",
+    "categoria": "Ciudad y lugares",
     "ejemplo": "Is there a pharmacy near here?"
   },
   {
@@ -122,21 +1028,1073 @@
     "es": [
       "biblioteca"
     ],
-    "categoria": "Lugares"
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "I study at the library after work."
   },
   {
     "en": "park",
     "es": [
       "parque"
     ],
-    "categoria": "Lugares"
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "The kids are playing in the park."
   },
   {
     "en": "museum",
     "es": [
       "museo"
     ],
-    "categoria": "Lugares"
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "The museum is closed on Mondays."
+  },
+  {
+    "en": "downtown",
+    "es": [
+      "centro (de la ciudad)"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Let's meet downtown after work."
+  },
+  {
+    "en": "street",
+    "es": [
+      "calle"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "The bakery is on this street."
+  },
+  {
+    "en": "corner",
+    "es": [
+      "esquina"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Turn left at the next corner."
+  },
+  {
+    "en": "block",
+    "es": [
+      "cuadra",
+      "manzana"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "The bank is two blocks from here."
+  },
+  {
+    "en": "address",
+    "es": [
+      "domicilio",
+      "dirección postal"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Can you send me the address, please?"
+  },
+  {
+    "en": "directions",
+    "es": [
+      "indicaciones (para llegar)"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Could you give me directions to the station?"
+  },
+  {
+    "en": "turn",
+    "es": [
+      "dar vuelta",
+      "girar"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Turn right at the traffic light."
+  },
+  {
+    "en": "go straight",
+    "es": [
+      "seguir derecho",
+      "ir todo recto"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Go straight for two blocks."
+  },
+  {
+    "en": "next to",
+    "es": [
+      "al lado de",
+      "junto a"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "The pharmacy is next to the bank."
+  },
+  {
+    "en": "far",
+    "es": [
+      "lejos"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Is the museum far from here?"
+  },
+  {
+    "en": "traffic light",
+    "es": [
+      "semáforo"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Stop when the traffic light is red."
+  },
+  {
+    "en": "crosswalk",
+    "es": [
+      "paso peatonal",
+      "cruce peatonal"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Always cross the street at the crosswalk."
+  },
+  {
+    "en": "sidewalk",
+    "es": [
+      "banqueta",
+      "acera"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "Kids were playing on the sidewalk."
+  },
+  {
+    "en": "bus stop",
+    "es": [
+      "parada del camión",
+      "parada de autobús"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "I wait at the bus stop at 8:30."
+  },
+  {
+    "en": "subway",
+    "es": [
+      "metro"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "The subway is the fastest way downtown."
+  },
+  {
+    "en": "ticket",
+    "es": [
+      "boleto"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "How much is a subway ticket?"
+  },
+  {
+    "en": "traffic jam",
+    "es": [
+      "embotellamiento",
+      "atasco"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "We were stuck in a traffic jam for an hour."
+  },
+  {
+    "en": "gas station",
+    "es": [
+      "gasolinera"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "We need to stop at a gas station."
+  },
+  {
+    "en": "post office",
+    "es": [
+      "oficina de correos",
+      "correos"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "The post office closes at three."
+  },
+  {
+    "en": "mall",
+    "es": [
+      "centro comercial",
+      "plaza comercial"
+    ],
+    "categoria": "Ciudad y lugares",
+    "ejemplo": "We went shopping at the mall on Saturday."
+  },
+  {
+    "en": "suitcase",
+    "es": [
+      "maleta"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "My suitcase is too heavy to carry."
+  },
+  {
+    "en": "trip",
+    "es": [
+      "viaje"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "We took a trip to Oaxaca last summer."
+  },
+  {
+    "en": "travel",
+    "es": [
+      "viajar"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "I love to travel to new places."
+  },
+  {
+    "en": "passport",
+    "es": [
+      "pasaporte"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "Don't forget your passport at home."
+  },
+  {
+    "en": "flight",
+    "es": [
+      "vuelo"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "Our flight to Cancún leaves at 7 a.m."
+  },
+  {
+    "en": "abroad",
+    "es": [
+      "en el extranjero",
+      "al extranjero"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "She wants to study abroad next year."
+  },
+  {
+    "en": "backpack",
+    "es": [
+      "mochila"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "He traveled around Europe with just a backpack."
+  },
+  {
+    "en": "destination",
+    "es": [
+      "destino"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "Thailand is a popular destination for tourists."
+  },
+  {
+    "en": "arrival",
+    "es": [
+      "llegada"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "The arrival time is 3:30 p.m."
+  },
+  {
+    "en": "departure",
+    "es": [
+      "salida",
+      "partida"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "Check the departure time on the screen."
+  },
+  {
+    "en": "delay",
+    "es": [
+      "retraso",
+      "demora"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "There was a two-hour delay because of the rain."
+  },
+  {
+    "en": "round trip",
+    "es": [
+      "viaje redondo",
+      "ida y vuelta"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "A round trip ticket is cheaper than two one-way tickets."
+  },
+  {
+    "en": "boarding pass",
+    "es": [
+      "pase de abordar",
+      "tarjeta de embarque"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "Please show your boarding pass at the gate."
+  },
+  {
+    "en": "gate",
+    "es": [
+      "sala de abordar",
+      "puerta de embarque"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "Our flight leaves from gate 12."
+  },
+  {
+    "en": "customs",
+    "es": [
+      "aduana"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "We waited an hour to go through customs."
+  },
+  {
+    "en": "check in",
+    "es": [
+      "registrarse (en el hotel)",
+      "documentar (en el aeropuerto)"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "We can check in at the hotel after 3 p.m."
+  },
+  {
+    "en": "check out",
+    "es": [
+      "entregar la habitación",
+      "dejar el hotel"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "We have to check out before noon."
+  },
+  {
+    "en": "take off",
+    "es": [
+      "despegar"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "The plane will take off in ten minutes."
+  },
+  {
+    "en": "sightseeing",
+    "es": [
+      "hacer turismo",
+      "recorrido turístico"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "We went sightseeing in Rome all day."
+  },
+  {
+    "en": "souvenir",
+    "es": [
+      "recuerdo de viaje"
+    ],
+    "categoria": "Viajes",
+    "ejemplo": "I bought a small souvenir for my mom."
+  },
+  {
+    "en": "health",
+    "es": [
+      "salud"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Walking every day is good for your health."
+  },
+  {
+    "en": "exercise",
+    "es": [
+      "ejercicio"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Walking is one of the easiest forms of exercise."
+  },
+  {
+    "en": "weight",
+    "es": [
+      "peso"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Walking can help you lose weight."
+  },
+  {
+    "en": "sick",
+    "es": [
+      "enfermo"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "I can't go to work because I'm sick."
+  },
+  {
+    "en": "pain",
+    "es": [
+      "dolor"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "I have a terrible pain in my back."
+  },
+  {
+    "en": "headache",
+    "es": [
+      "dolor de cabeza"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Sorry, I can't come. I have a headache."
+  },
+  {
+    "en": "heart",
+    "es": [
+      "corazón"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Regular exercise keeps your heart strong."
+  },
+  {
+    "en": "muscle",
+    "es": [
+      "músculo"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Walking keeps your muscles strong as you get older."
+  },
+  {
+    "en": "bone",
+    "es": [
+      "hueso"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "She broke a bone in her foot."
+  },
+  {
+    "en": "lung",
+    "es": [
+      "pulmón"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Smoking damages your lungs."
+  },
+  {
+    "en": "gym",
+    "es": [
+      "gimnasio"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "I go to the gym three times a week."
+  },
+  {
+    "en": "diet",
+    "es": [
+      "dieta",
+      "alimentación"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "A healthy diet includes lots of fruit and vegetables."
+  },
+  {
+    "en": "medicine",
+    "es": [
+      "medicina",
+      "medicamento"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Take this medicine twice a day after meals."
+  },
+  {
+    "en": "patient",
+    "es": [
+      "paciente (de un médico)"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Many doctors recommend walking to their patients."
+  },
+  {
+    "en": "stress",
+    "es": [
+      "estrés"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Exercise reduces stress and improves your mood."
+  },
+  {
+    "en": "mood",
+    "es": [
+      "estado de ánimo",
+      "humor"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "A short walk always puts me in a good mood."
+  },
+  {
+    "en": "fit",
+    "es": [
+      "en forma"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "She swims every morning to stay fit."
+  },
+  {
+    "en": "injury",
+    "es": [
+      "lesión"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "He couldn't play because of a knee injury."
+  },
+  {
+    "en": "well-being/wellbeing",
+    "es": [
+      "bienestar"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Employees must take care of their well-being."
+  },
+  {
+    "en": "strengthen",
+    "es": [
+      "fortalecer"
+    ],
+    "categoria": "Salud y ejercicio",
+    "ejemplo": "Walking helps strengthen your heart and lungs."
+  },
+  {
+    "en": "hobby",
+    "es": [
+      "pasatiempo",
+      "afición"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "Gardening is my favorite hobby."
+  },
+  {
+    "en": "free time",
+    "es": [
+      "tiempo libre"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "What do you do in your free time?"
+  },
+  {
+    "en": "garden",
+    "es": [
+      "jardín",
+      "huerto"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "Emma has a small garden behind her house."
+  },
+  {
+    "en": "gardening",
+    "es": [
+      "jardinería"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "Gardening helps me relax after work."
+  },
+  {
+    "en": "plant",
+    "es": [
+      "planta",
+      "plantar"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "This plant needs a lot of sunlight."
+  },
+  {
+    "en": "seed",
+    "es": [
+      "semilla"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "She planted tomato seeds in the spring."
+  },
+  {
+    "en": "flower",
+    "es": [
+      "flor"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "These flowers smell wonderful."
+  },
+  {
+    "en": "tree",
+    "es": [
+      "árbol"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "We sat under a big tree."
+  },
+  {
+    "en": "grass",
+    "es": [
+      "pasto",
+      "césped"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "The kids are playing on the grass."
+  },
+  {
+    "en": "water",
+    "es": [
+      "regar"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "Don't water the plants too much."
+  },
+  {
+    "en": "hiking",
+    "es": [
+      "senderismo",
+      "ir de caminata"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "We go hiking in the mountains every Sunday."
+  },
+  {
+    "en": "camping",
+    "es": [
+      "campismo",
+      "ir de campamento"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "We went camping near the lake last weekend."
+  },
+  {
+    "en": "fishing",
+    "es": [
+      "pesca"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "My grandfather loves fishing on the river."
+  },
+  {
+    "en": "beach",
+    "es": [
+      "playa"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "Let's spend the day at the beach."
+  },
+  {
+    "en": "mountain",
+    "es": [
+      "montaña"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "We climbed the mountain in four hours."
+  },
+  {
+    "en": "forest",
+    "es": [
+      "bosque"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "It's easy to get lost in the forest."
+  },
+  {
+    "en": "river",
+    "es": [
+      "río"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "The river is too cold for swimming."
+  },
+  {
+    "en": "lake",
+    "es": [
+      "lago"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "We rented a boat on the lake."
+  },
+  {
+    "en": "board game",
+    "es": [
+      "juego de mesa"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "We play board games every Friday night."
+  },
+  {
+    "en": "shovel",
+    "es": [
+      "pala"
+    ],
+    "categoria": "Pasatiempos y naturaleza",
+    "ejemplo": "I need a shovel to dig in the garden."
+  },
+  {
+    "en": "exhausted",
+    "es": [
+      "agotado",
+      "exhausto"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "I was exhausted after the long flight."
+  },
+  {
+    "en": "delighted",
+    "es": [
+      "encantado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "We're delighted to hear your good news."
+  },
+  {
+    "en": "furious",
+    "es": [
+      "furioso"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "My dad was furious when I crashed his car."
+  },
+  {
+    "en": "happy",
+    "es": [
+      "feliz",
+      "contento"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "She looks really happy today."
+  },
+  {
+    "en": "sad",
+    "es": [
+      "triste"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "It's a sad film, so bring tissues."
+  },
+  {
+    "en": "angry",
+    "es": [
+      "enojado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "My dad gets angry when I come home late."
+  },
+  {
+    "en": "tired",
+    "es": [
+      "cansado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "I'm too tired to go out tonight."
+  },
+  {
+    "en": "worried",
+    "es": [
+      "preocupado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "She's worried about her exam tomorrow."
+  },
+  {
+    "en": "scared",
+    "es": [
+      "asustado",
+      "con miedo"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "My little brother is scared of the dark."
+  },
+  {
+    "en": "nervous",
+    "es": [
+      "nervioso"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "I always feel nervous before a job interview."
+  },
+  {
+    "en": "excited",
+    "es": [
+      "emocionado",
+      "entusiasmado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "We're so excited about our trip to Japan!"
+  },
+  {
+    "en": "bored",
+    "es": [
+      "aburrido (estado de ánimo)"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "I'm bored. Let's do something fun."
+  },
+  {
+    "en": "surprised",
+    "es": [
+      "sorprendido"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "I was surprised to see him at the party."
+  },
+  {
+    "en": "proud",
+    "es": [
+      "orgulloso"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "My parents are very proud of me."
+  },
+  {
+    "en": "embarrassed",
+    "es": [
+      "apenado",
+      "avergonzado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "I felt embarrassed when I forgot her name."
+  },
+  {
+    "en": "disappointed",
+    "es": [
+      "decepcionado",
+      "desilusionado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "He was disappointed with his test results."
+  },
+  {
+    "en": "upset",
+    "es": [
+      "molesto",
+      "disgustado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "She was upset because nobody called her."
+  },
+  {
+    "en": "stressed",
+    "es": [
+      "estresado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "Emma felt stressed from work."
+  },
+  {
+    "en": "relaxed",
+    "es": [
+      "relajado"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "I feel relaxed after a long walk."
+  },
+  {
+    "en": "lonely",
+    "es": [
+      "que se siente solo",
+      "solitario"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "He felt lonely in his new city."
+  },
+  {
+    "en": "jealous",
+    "es": [
+      "celoso"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "Don't be jealous of your sister's success."
+  },
+  {
+    "en": "grateful",
+    "es": [
+      "agradecido"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "I'm grateful for all your help."
+  },
+  {
+    "en": "shy",
+    "es": [
+      "tímido",
+      "penoso"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "She's too shy to speak in class."
+  },
+  {
+    "en": "friendly",
+    "es": [
+      "amigable",
+      "amistoso"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "Our new neighbors are very friendly."
+  },
+  {
+    "en": "lazy",
+    "es": [
+      "flojo",
+      "perezoso"
+    ],
+    "categoria": "Emociones",
+    "ejemplo": "Don't be lazy. Help me clean the kitchen."
+  },
+  {
+    "en": "reliable",
+    "es": [
+      "confiable",
+      "fiable"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "My old car is still very reliable."
+  },
+  {
+    "en": "overwhelming",
+    "es": [
+      "abrumador",
+      "agobiante"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "The amount of work was overwhelming."
+  },
+  {
+    "en": "huge",
+    "es": [
+      "enorme"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "They live in a huge house near the beach."
+  },
+  {
+    "en": "big",
+    "es": [
+      "grande"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "This jacket is too big for me."
+  },
+  {
+    "en": "small",
+    "es": [
+      "pequeño"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "We stayed in a small hotel in the centre."
+  },
+  {
+    "en": "tiny",
+    "es": [
+      "diminuto",
+      "muy pequeño"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "Their flat is tiny, but it's cosy."
+  },
+  {
+    "en": "hot",
+    "es": [
+      "caliente",
+      "caluroso"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "Be careful, the soup is very hot."
+  },
+  {
+    "en": "cold",
+    "es": [
+      "frío"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "It's cold outside, so take a coat."
+  },
+  {
+    "en": "boiling",
+    "es": [
+      "hirviendo",
+      "muy caluroso"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "It's boiling today. Let's go to the beach."
+  },
+  {
+    "en": "freezing",
+    "es": [
+      "helado",
+      "muy frío",
+      "bajo cero"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "Close the window, it's freezing in here!"
+  },
+  {
+    "en": "fast",
+    "es": [
+      "rápido"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "He drives too fast."
+  },
+  {
+    "en": "slow",
+    "es": [
+      "lento"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "The internet is really slow today."
+  },
+  {
+    "en": "quiet",
+    "es": [
+      "silencioso",
+      "tranquilo"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "Please be quiet, the baby is sleeping."
+  },
+  {
+    "en": "noisy",
+    "es": [
+      "ruidoso"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "Our neighbours are very noisy at night."
+  },
+  {
+    "en": "cheap",
+    "es": [
+      "barato"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "The food here is good and cheap."
+  },
+  {
+    "en": "expensive",
+    "es": [
+      "caro"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "London is a very expensive city."
+  },
+  {
+    "en": "absurd",
+    "es": [
+      "absurdo"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "Paying ten euros for a coffee is absurd."
+  },
+  {
+    "en": "ridiculous",
+    "es": [
+      "ridículo"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "You look ridiculous in that hat!"
+  },
+  {
+    "en": "fetid",
+    "es": [
+      "fétido",
+      "apestoso"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "A fetid smell was coming from the old fridge."
+  },
+  {
+    "en": "mandatory",
+    "es": [
+      "obligatorio"
+    ],
+    "categoria": "Adjetivos",
+    "ejemplo": "Wearing a helmet is mandatory on this site."
   },
   {
     "en": "chef",
@@ -194,21 +2152,24 @@
       "sueldo",
       "salario"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "She earns a good salary at her new job."
   },
   {
     "en": "income",
     "es": [
       "ingresos"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "Their monthly income isn't very high."
   },
   {
     "en": "employment",
     "es": [
       "empleo"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "It's hard to find employment in this town."
   },
   {
     "en": "wages",
@@ -217,7 +2178,8 @@
       "jornal",
       "paga"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "The workers are asking for higher wages."
   },
   {
     "en": "management",
@@ -226,16 +2188,17 @@
       "dirección",
       "gerencia"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "The management decided to close the office early."
   },
   {
     "en": "manager",
     "es": [
       "gerente",
-      "director",
-      "jefe"
+      "director"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "I need to speak to the manager, please."
   },
   {
     "en": "teacher",
@@ -243,7 +2206,8 @@
       "profesor",
       "maestro"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "My English teacher is very patient."
   },
   {
     "en": "waiter",
@@ -251,217 +2215,860 @@
       "mesero",
       "camarero"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "The waiter brought us the menu."
   },
   {
     "en": "librarian",
     "es": [
       "bibliotecario"
     ],
-    "categoria": "Trabajo"
+    "categoria": "Trabajo",
+    "ejemplo": "The librarian helped me find the book."
   },
   {
-    "en": "exhausted",
+    "en": "boss",
     "es": [
-      "agotado",
-      "exhausto"
+      "jefe",
+      "jefa"
     ],
-    "categoria": "Emociones"
+    "categoria": "Trabajo",
+    "ejemplo": "My boss gave me the afternoon off."
   },
   {
-    "en": "delighted",
+    "en": "job",
     "es": [
-      "encantado"
+      "empleo",
+      "puesto de trabajo",
+      "chamba"
     ],
-    "categoria": "Emociones"
+    "categoria": "Trabajo",
+    "ejemplo": "She got a new job at a marketing firm."
   },
   {
-    "en": "furious",
+    "en": "office",
     "es": [
-      "furioso"
+      "oficina"
     ],
-    "categoria": "Emociones"
+    "categoria": "Trabajo",
+    "ejemplo": "I work at the office on Mondays and Fridays."
   },
   {
-    "en": "happy",
+    "en": "company",
     "es": [
-      "feliz",
-      "contento"
+      "empresa",
+      "compañía"
     ],
-    "categoria": "Emociones"
+    "categoria": "Trabajo",
+    "ejemplo": "My company lets us work from home twice a week."
   },
   {
-    "en": "sad",
+    "en": "employee",
     "es": [
-      "triste"
+      "empleado",
+      "trabajador"
     ],
-    "categoria": "Emociones"
+    "categoria": "Trabajo",
+    "ejemplo": "Most employees now prefer a hybrid work model."
   },
   {
-    "en": "reliable",
+    "en": "colleague",
     "es": [
-      "confiable",
-      "fiable"
+      "compañero de trabajo"
     ],
-    "categoria": "Adjetivos",
-    "ejemplo": "My old car is still very reliable."
+    "categoria": "Trabajo",
+    "ejemplo": "I had lunch with a colleague from my team."
   },
   {
-    "en": "overwhelming",
+    "en": "meeting",
     "es": [
-      "abrumador",
-      "agobiante"
+      "junta",
+      "reunión"
     ],
-    "categoria": "Adjetivos",
-    "ejemplo": "The amount of work was overwhelming."
+    "categoria": "Trabajo",
+    "ejemplo": "We have a team meeting every Monday at nine."
   },
   {
-    "en": "huge",
+    "en": "schedule",
     "es": [
-      "enorme"
+      "horario",
+      "agenda"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "My schedule is very busy this week."
   },
   {
-    "en": "big",
+    "en": "job interview",
     "es": [
-      "grande"
+      "entrevista de trabajo"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "Sarah was nervous about her job interview."
   },
   {
-    "en": "small",
+    "en": "resume",
     "es": [
-      "pequeño"
+      "currículum",
+      "CV"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "She forgot to bring copies of her resume."
   },
   {
-    "en": "tiny",
+    "en": "apply",
     "es": [
-      "diminuto",
-      "muy pequeño"
+      "postularse",
+      "solicitar empleo"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "I want to apply for a job at that bank."
   },
   {
-    "en": "hot",
+    "en": "hire",
     "es": [
-      "caliente",
-      "caluroso"
+      "contratar"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "The company plans to hire ten new workers."
   },
   {
-    "en": "cold",
+    "en": "fire",
     "es": [
-      "frío"
+      "despedir",
+      "correr (del trabajo)"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "He was fired for always arriving late."
   },
   {
-    "en": "boiling",
+    "en": "quit",
     "es": [
-      "hirviendo",
-      "muy caluroso"
+      "renunciar"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "She quit her job to start her own business."
   },
   {
-    "en": "freezing",
+    "en": "promotion",
     "es": [
-      "helado",
-      "congelado"
+      "ascenso"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "After two years, he finally got a promotion."
   },
   {
-    "en": "fast",
+    "en": "deadline",
     "es": [
-      "rápido"
+      "fecha límite",
+      "plazo"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "The deadline for the report is Friday."
   },
   {
-    "en": "slow",
+    "en": "skill",
     "es": [
-      "lento"
+      "habilidad"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "Good communication is an important skill in any job."
   },
   {
-    "en": "quiet",
+    "en": "career",
     "es": [
-      "silencioso",
-      "tranquilo"
+      "carrera profesional",
+      "trayectoria"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "You don't have to sacrifice your health for your career."
   },
   {
-    "en": "noisy",
+    "en": "training",
     "es": [
-      "ruidoso"
+      "capacitación",
+      "formación"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "The organization provides excellent training for new employees."
   },
   {
-    "en": "cheap",
+    "en": "remote work",
     "es": [
-      "barato"
+      "trabajo remoto",
+      "trabajo a distancia"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "Remote work became common during the pandemic."
   },
   {
-    "en": "expensive",
+    "en": "work-life balance",
     "es": [
-      "caro"
+      "equilibrio entre trabajo y vida personal"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Trabajo",
+    "ejemplo": "Younger workers care a lot about work-life balance."
   },
   {
-    "en": "absurd",
+    "en": "curriculum",
     "es": [
-      "absurdo"
+      "plan de estudios"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Estudios",
+    "ejemplo": "Music is part of the school curriculum."
   },
   {
-    "en": "ridiculous",
+    "en": "scholarship",
     "es": [
-      "ridículo"
+      "beca"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Estudios",
+    "ejemplo": "He got a scholarship to study in Canada."
   },
   {
-    "en": "fetid",
+    "en": "assignment",
     "es": [
-      "fétido",
-      "apestoso"
+      "trabajo (de clase)",
+      "tarea asignada",
+      "encargo"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Estudios",
+    "ejemplo": "I have to finish my history assignment by Friday."
   },
   {
-    "en": "flaw",
+    "en": "graduation",
     "es": [
-      "defecto",
-      "imperfección",
-      "fallo"
+      "graduación"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Estudios",
+    "ejemplo": "My parents came to my graduation."
   },
   {
-    "en": "defect",
+    "en": "exam",
     "es": [
-      "defecto"
+      "examen"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Estudios",
+    "ejemplo": "I have a math exam tomorrow morning."
   },
   {
-    "en": "mandatory",
+    "en": "homework",
     "es": [
-      "obligatorio"
+      "tarea para casa"
     ],
-    "categoria": "Adjetivos"
+    "categoria": "Estudios",
+    "ejemplo": "I always do my homework before dinner."
+  },
+  {
+    "en": "grade",
+    "es": [
+      "calificación",
+      "nota"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "My grades are terrible this semester."
+  },
+  {
+    "en": "subject",
+    "es": [
+      "materia",
+      "asignatura"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "History is my favorite subject."
+  },
+  {
+    "en": "classmate",
+    "es": [
+      "compañero de clase"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "I studied for the test with two classmates."
+  },
+  {
+    "en": "pass",
+    "es": [
+      "aprobar",
+      "pasar (un examen)"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "I hope I pass the exam tomorrow."
+  },
+  {
+    "en": "fail",
+    "es": [
+      "reprobar"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "He failed the test because he didn't study."
+  },
+  {
+    "en": "degree",
+    "es": [
+      "título universitario",
+      "licenciatura"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "She has a degree in engineering."
+  },
+  {
+    "en": "high school",
+    "es": [
+      "preparatoria",
+      "bachillerato"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "My brother finishes high school next year."
+  },
+  {
+    "en": "take notes",
+    "es": [
+      "tomar apuntes",
+      "tomar notas"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "Always take notes during the class."
+  },
+  {
+    "en": "review",
+    "es": [
+      "repasar"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "Let's review the vocabulary before the quiz."
+  },
+  {
+    "en": "concentrate",
+    "es": [
+      "concentrarse"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "I can't concentrate for more than thirty minutes."
+  },
+  {
+    "en": "essay",
+    "es": [
+      "ensayo",
+      "redacción"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "We have to write an essay about climate change."
+  },
+  {
+    "en": "textbook",
+    "es": [
+      "libro de texto"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "Open your textbook to page forty."
+  },
+  {
+    "en": "semester",
+    "es": [
+      "semestre"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "I'm taking five classes this semester."
+  },
+  {
+    "en": "enroll",
+    "es": [
+      "inscribirse",
+      "matricularse"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "I want to enroll in an English course."
+  },
+  {
+    "en": "fall behind",
+    "es": [
+      "atrasarse",
+      "quedarse atrás"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "Make a study schedule or you'll fall behind."
+  },
+  {
+    "en": "cheat",
+    "es": [
+      "hacer trampa",
+      "copiar (en un examen)"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "The teacher caught him cheating on the exam."
+  },
+  {
+    "en": "habit",
+    "es": [
+      "hábito",
+      "costumbre"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "You need to develop better study habits."
+  },
+  {
+    "en": "performance",
+    "es": [
+      "desempeño",
+      "rendimiento"
+    ],
+    "categoria": "Estudios",
+    "ejemplo": "My parents are worried about my academic performance."
+  },
+  {
+    "en": "social media",
+    "es": [
+      "redes sociales"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "I spend too much time on social media."
+  },
+  {
+    "en": "online",
+    "es": [
+      "en línea"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "People are often more aggressive online than in person."
+  },
+  {
+    "en": "app",
+    "es": [
+      "aplicación"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "Download the app to order food."
+  },
+  {
+    "en": "website",
+    "es": [
+      "sitio web",
+      "página web"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "You can find the schedule on our website."
+  },
+  {
+    "en": "password",
+    "es": [
+      "contraseña"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "Never share your password with anyone."
+  },
+  {
+    "en": "account",
+    "es": [
+      "cuenta (de usuario)"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "I created a new account on Instagram."
+  },
+  {
+    "en": "download",
+    "es": [
+      "descargar",
+      "bajar (un archivo)"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "It takes a few seconds to download the file."
+  },
+  {
+    "en": "upload",
+    "es": [
+      "subir (un archivo)",
+      "cargar"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "She uploaded the photos from her trip."
+  },
+  {
+    "en": "post",
+    "es": [
+      "publicar",
+      "postear"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "He posts a new video every Friday."
+  },
+  {
+    "en": "share",
+    "es": [
+      "compartir"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "Think carefully before you share personal information."
+  },
+  {
+    "en": "follower",
+    "es": [
+      "seguidor"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "That singer has millions of followers."
+  },
+  {
+    "en": "profile",
+    "es": [
+      "perfil"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "I changed my profile picture yesterday."
+  },
+  {
+    "en": "delete",
+    "es": [
+      "borrar",
+      "eliminar"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "I deleted the message by mistake."
+  },
+  {
+    "en": "screen",
+    "es": [
+      "pantalla"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "The screen on my phone is broken."
+  },
+  {
+    "en": "device",
+    "es": [
+      "dispositivo"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "You can use the app on any device."
+  },
+  {
+    "en": "charger",
+    "es": [
+      "cargador"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "Can I borrow your phone charger?"
+  },
+  {
+    "en": "update",
+    "es": [
+      "actualizar"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "You need to update the app to the latest version."
+  },
+  {
+    "en": "log in",
+    "es": [
+      "iniciar sesión"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "Log in with your email and password."
+  },
+  {
+    "en": "link",
+    "es": [
+      "enlace",
+      "liga"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "I'll send you the link to the meeting."
+  },
+  {
+    "en": "video call",
+    "es": [
+      "videollamada"
+    ],
+    "categoria": "Tecnología y redes sociales",
+    "ejemplo": "Families keep in touch through video calls."
+  },
+  {
+    "en": "message",
+    "es": [
+      "mensaje"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "They attached a small message to the pigeon's leg."
+  },
+  {
+    "en": "phone call",
+    "es": [
+      "llamada telefónica",
+      "llamada"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "I have to make an important phone call."
+  },
+  {
+    "en": "text message",
+    "es": [
+      "mensaje de texto"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "She sent me a text message at midnight."
+  },
+  {
+    "en": "email",
+    "es": [
+      "correo electrónico"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "I'll send you an email with the details."
+  },
+  {
+    "en": "letter",
+    "es": [
+      "carta"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "My grandmother still writes letters to her friends."
+  },
+  {
+    "en": "conversation",
+    "es": [
+      "plática",
+      "conversación"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "You should have an honest conversation with your parents."
+  },
+  {
+    "en": "reply",
+    "es": [
+      "responder",
+      "contestar (un mensaje)"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "He never replies to my emails."
+  },
+  {
+    "en": "agree",
+    "es": [
+      "estar de acuerdo"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "I agree. Exercise is really important."
+  },
+  {
+    "en": "disagree",
+    "es": [
+      "no estar de acuerdo",
+      "discrepar"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "I'm sorry, but I disagree with you."
+  },
+  {
+    "en": "explain",
+    "es": [
+      "explicar"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "Can you explain that again, please?"
+  },
+  {
+    "en": "repeat",
+    "es": [
+      "repetir"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "Could you repeat the question, please?"
+  },
+  {
+    "en": "interrupt",
+    "es": [
+      "interrumpir"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "Sorry to interrupt, but you have a phone call."
+  },
+  {
+    "en": "misunderstanding",
+    "es": [
+      "malentendido"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "It was just a misunderstanding."
+  },
+  {
+    "en": "hang up",
+    "es": [
+      "colgar (el teléfono)"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "Don't hang up! I'm still talking."
+  },
+  {
+    "en": "call back",
+    "es": [
+      "regresar la llamada",
+      "devolver la llamada"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "I'm busy right now. Can I call you back?"
+  },
+  {
+    "en": "envelope",
+    "es": [
+      "sobre (de carta)"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "Put the letter in the envelope and close it."
+  },
+  {
+    "en": "stamp",
+    "es": [
+      "estampilla",
+      "timbre (de correo)"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "You need a stamp to send this postcard."
+  },
+  {
+    "en": "deliver",
+    "es": [
+      "entregar",
+      "repartir"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "The pigeon flew home, delivering the message."
+  },
+  {
+    "en": "package",
+    "es": [
+      "paquete"
+    ],
+    "categoria": "Comunicación",
+    "ejemplo": "The mail carrier delivered a package this morning."
+  },
+  {
+    "en": "pollution",
+    "es": [
+      "contaminación"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Air pollution is a big problem in cities."
+  },
+  {
+    "en": "global warming",
+    "es": [
+      "calentamiento global"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Global warming is making summers hotter."
+  },
+  {
+    "en": "deforestation",
+    "es": [
+      "deforestación"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Deforestation is destroying the Amazon rainforest."
+  },
+  {
+    "en": "extinction",
+    "es": [
+      "extinción"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Many animals are in danger of extinction."
+  },
+  {
+    "en": "sustainable",
+    "es": [
+      "sostenible",
+      "sustentable"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "We need more sustainable ways to travel."
+  },
+  {
+    "en": "environment",
+    "es": [
+      "medio ambiente"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "We all need to protect the environment."
+  },
+  {
+    "en": "climate change",
+    "es": [
+      "cambio climático"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Climate change is affecting the whole planet."
+  },
+  {
+    "en": "recycle",
+    "es": [
+      "reciclar"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "We recycle paper, glass, and plastic at home."
+  },
+  {
+    "en": "waste",
+    "es": [
+      "residuos",
+      "desperdicio"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Cities produce tons of waste every day."
+  },
+  {
+    "en": "renewable energy",
+    "es": [
+      "energía renovable"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Wind and solar power are types of renewable energy."
+  },
+  {
+    "en": "solar panel",
+    "es": [
+      "panel solar"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "They put solar panels on the roof."
+  },
+  {
+    "en": "endangered species",
+    "es": [
+      "especie en peligro de extinción"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "The jaguar is an endangered species in Mexico."
+  },
+  {
+    "en": "wildlife",
+    "es": [
+      "vida silvestre",
+      "fauna"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "Pollution is a serious threat to wildlife."
+  },
+  {
+    "en": "drought",
+    "es": [
+      "sequía"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "The drought left many farmers without water."
+  },
+  {
+    "en": "flood",
+    "es": [
+      "inundación"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "The flood destroyed hundreds of homes."
+  },
+  {
+    "en": "fossil fuels",
+    "es": [
+      "combustibles fósiles"
+    ],
+    "categoria": "Medio ambiente",
+    "ejemplo": "We should use fewer fossil fuels."
   },
   {
     "en": "develop",
@@ -486,75 +3093,10 @@
     "en": "advocate",
     "es": [
       "abogar por",
-      "defender"
+      "defender (una causa)"
     ],
-    "categoria": "Verbos útiles"
-  },
-  {
-    "en": "pollution",
-    "es": [
-      "contaminación"
-    ],
-    "categoria": "Medio ambiente",
-    "ejemplo": "Air pollution is a big problem in cities."
-  },
-  {
-    "en": "global warming",
-    "es": [
-      "calentamiento global"
-    ],
-    "categoria": "Medio ambiente"
-  },
-  {
-    "en": "deforestation",
-    "es": [
-      "deforestación"
-    ],
-    "categoria": "Medio ambiente"
-  },
-  {
-    "en": "extinction",
-    "es": [
-      "extinción"
-    ],
-    "categoria": "Medio ambiente"
-  },
-  {
-    "en": "sustainable",
-    "es": [
-      "sostenible",
-      "sustentable"
-    ],
-    "categoria": "Medio ambiente"
-  },
-  {
-    "en": "curriculum",
-    "es": [
-      "plan de estudios"
-    ],
-    "categoria": "Educación"
-  },
-  {
-    "en": "scholarship",
-    "es": [
-      "beca"
-    ],
-    "categoria": "Educación"
-  },
-  {
-    "en": "assignment",
-    "es": [
-      "tarea",
-      "trabajo"
-    ],
-    "categoria": "Educación"
-  },
-  {
-    "en": "graduation",
-    "es": [
-      "graduación"
-    ],
-    "categoria": "Educación"
+    "categoria": "Verbos útiles",
+    "ejemplo": "Many doctors advocate a healthy diet and regular exercise."
   },
   {
     "en": "drive someone up the wall",
@@ -570,7 +3112,8 @@
     "es": [
       "pasarlo en grande"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "I hope you have a whale of a time on holiday!"
   },
   {
     "en": "get your teeth into something",
@@ -578,7 +3121,8 @@
       "hincarle el diente a algo",
       "meterse de lleno en algo"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "You need a new hobby to get your teeth into."
   },
   {
     "en": "chill out",
@@ -586,14 +3130,16 @@
       "relajarse",
       "calmarse"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Chill out! We still have plenty of time."
   },
   {
     "en": "hold on",
     "es": [
       "esperar un momento"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Hold on, I'll get my keys."
   },
   {
     "en": "work out",
@@ -601,14 +3147,16 @@
       "hacer ejercicio",
       "resolver"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "I work out at the gym three times a week."
   },
   {
     "en": "turn up",
     "es": [
       "subir (el volumen)"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Can you turn up the music?"
   },
   {
     "en": "put up",
@@ -616,7 +3164,8 @@
       "alojar",
       "hospedar"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "My cousin can put us up for the weekend."
   },
   {
     "en": "give up",
@@ -624,13 +3173,181 @@
       "rendirse",
       "dejar de intentar"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Don't give up, you're almost there!"
   },
   {
     "en": "look up",
     "es": [
       "buscar (información)"
     ],
-    "categoria": "Expresiones y phrasal verbs"
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Look up the word in the dictionary."
+  },
+  {
+    "en": "find out",
+    "es": [
+      "averiguar",
+      "enterarse"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "I need to find out what time the store opens."
+  },
+  {
+    "en": "look forward to",
+    "es": [
+      "tener muchas ganas de",
+      "esperar con ansias"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "I'm looking forward to seeing you."
+  },
+  {
+    "en": "run out of",
+    "es": [
+      "quedarse sin",
+      "acabársele (algo a alguien)"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "We ran out of milk this morning."
+  },
+  {
+    "en": "take care of",
+    "es": [
+      "cuidar",
+      "encargarse de"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Can you take care of my dog this weekend?"
+  },
+  {
+    "en": "get along with",
+    "es": [
+      "llevarse bien con"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "I get along with all my coworkers."
+  },
+  {
+    "en": "come up with",
+    "es": [
+      "ocurrírsele (una idea)",
+      "idear"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "She came up with a great idea for the party."
+  },
+  {
+    "en": "pick up",
+    "es": [
+      "recoger",
+      "pasar por (alguien)"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Can you pick me up at the airport?"
+  },
+  {
+    "en": "turn on",
+    "es": [
+      "prender",
+      "encender"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Please turn on the lights."
+  },
+  {
+    "en": "turn off",
+    "es": [
+      "apagar"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Turn off your phone during the movie."
+  },
+  {
+    "en": "hang out",
+    "es": [
+      "pasar el rato",
+      "juntarse (con amigos)"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "We hang out at the park after school."
+  },
+  {
+    "en": "put off",
+    "es": [
+      "posponer",
+      "aplazar"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Don't put off your homework until Sunday night."
+  },
+  {
+    "en": "break down",
+    "es": [
+      "descomponerse (un aparato o coche)",
+      "averiarse"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Our car broke down on the highway."
+  },
+  {
+    "en": "fill out",
+    "es": [
+      "llenar (un formulario)"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Please fill out this form."
+  },
+  {
+    "en": "get over",
+    "es": [
+      "superar",
+      "recuperarse de"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "It took her months to get over the breakup."
+  },
+  {
+    "en": "run into",
+    "es": [
+      "toparse con",
+      "encontrarse por casualidad con"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "I ran into my old teacher at the mall."
+  },
+  {
+    "en": "get rid of",
+    "es": [
+      "deshacerse de",
+      "quitarse de encima"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "We need to get rid of these old clothes."
+  },
+  {
+    "en": "make sense",
+    "es": [
+      "tener sentido"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Your explanation doesn't make sense to me."
+  },
+  {
+    "en": "pay attention",
+    "es": [
+      "poner atención",
+      "prestar atención"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "Pay attention to the teacher, please."
+  },
+  {
+    "en": "by the way",
+    "es": [
+      "por cierto"
+    ],
+    "categoria": "Expresiones y phrasal verbs",
+    "ejemplo": "By the way, have you seen my keys?"
   }
 ]

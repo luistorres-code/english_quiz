@@ -91,6 +91,12 @@ export function pickDistractors(item, pool, n = 3, random = Math.random) {
   return [...same, ...other].slice(0, n)
 }
 
+export function enAccepted(item, pool) {
+  const meanings = new Set(acceptedAnswers(item.es).map(normalize))
+  const same = pool.filter((o) => o.id !== item.id && acceptedAnswers(o.es).some((e) => meanings.has(normalize(e))))
+  return [...new Set([...acceptedAnswers(item.en), ...same.flatMap((o) => acceptedAnswers(o.en))])]
+}
+
 export function regular(base) {
   if (base.endsWith('e')) return `${base}d`
   if (/[^aeiou]y$/.test(base)) return `${base.slice(0, -1)}ied`

@@ -43,11 +43,11 @@ Si fallas, baja un escalón y vuelve en un momento. Cuando la dominas, entra a t
 
 | | |
 |---|---|
-| **Vocabulario** *Vocabulary* | 82 palabras por tema: vida diaria, trabajo, emociones, adjetivos, phrasal verbs… |
+| **Vocabulario** *Vocabulary* | 393 palabras en 19 temas ligados a tus lecturas y ejercicios: rutina diaria, casa, comida, compras, clima, ciudad, viajes, salud, pasatiempos, emociones, trabajo, estudios, redes sociales, comunicación, medio ambiente y phrasal verbs. |
 | **Verbos** *Irregular verbs* | 94 verbos irregulares agrupados por patrón (cut-cut-cut, bring-brought-brought, go-went-gone). Escribes pasado y participio. |
 | **Frases** *Sentences* | 567 ejercicios de 35 sets: **completar** huecos, **responder**, **corregir** la frase con error, **ordenar** palabras y **traducir**. |
 | **Gramática** *Grammar* | 14 temas con explicación, ejemplos con audio y tips. Desde cada tema practicas sus frases. |
-| **Lecturas** *Reading* | 13 textos con preguntas. Es el único lugar con opción múltiple. |
+| **Lecturas** *Reading* | 12 textos con preguntas. Es el único lugar con opción múltiple. |
 | **Simulacro** | 20 preguntas revueltas y sin pistas de lo que ya viste, con reporte por área. |
 | **Práctica libre** | Cuando quieras, sin límite: eliges qué y cuántas. |
 | **Buscador** | *¿Cómo se dice “cita”?* En español o en inglés. |
@@ -57,6 +57,7 @@ Si fallas, baja un escalón y vuelve en un momento. Cuando la dominas, entra a t
 
 - **Entiende las contracciones.** *I'm* = *I am*, *don't* = *do not*, *she's* = *she is* / *she has*.
 - **No le importan las mayúsculas ni el punto final.**
+- **Acepta sinónimos.** Si dos palabras comparten traducción (*flaw* y *defect* = defecto), cualquiera cuenta.
 - **Sabe cuándo casi le atinas.** En vocabulario, una letra de diferencia cuenta como buena y te muestra la ortografía. En gramática no: *go* y *goes* no son lo mismo.
 - **Conoce los errores típicos.** Si escribes *goed*, te avisa que es un error muy común.
 - **Te deja tener razón.** Si tu respuesta también era correcta, *Yo tenía razón* la cuenta como acierto.

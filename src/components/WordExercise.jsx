@@ -170,7 +170,7 @@ function Pair({ item }) {
   )
 }
 
-function Write({ item, mode, graded, card, onDone }) {
+function Write({ item, mode, accept, graded, card, onDone }) {
   const verb = item.deck === 'verbos'
   const fields = verb ? ['pasado', 'participio'] : ['answer']
   const [values, setValues] = useState(() => fields.map(() => ''))
@@ -191,7 +191,7 @@ function Write({ item, mode, graded, card, onDone }) {
       const r = checkAnswer(values[0], item.es)
       return { kind: r.result === 'wrong' ? 'bad' : r.result === 'close' ? 'close' : 'ok', match: r.match, parts: [r] }
     }
-    const r = checkEnglish(values[0], item.en, { loose: true })
+    const r = checkEnglish(values[0], mode === 'dictado' || !accept ? item.en : accept, { loose: true })
     return { kind: r.result === 'wrong' ? 'bad' : r.result === 'close' ? 'close' : 'ok', match: r.match, parts: [r] }
   }
 
@@ -272,6 +272,11 @@ function Write({ item, mode, graded, card, onDone }) {
       </form>
 
       <VerdictSlot show={!!res} kind={res?.kind} graded={graded} card={card} onDone={onDone}>
+        {res?.kind === 'ok' && !verb && mode !== 'reverse' && res.match && !acceptedAnswers(item.en).includes(res.match) && (
+          <p>
+            También vale. Esta tarjeta era <strong className="text-ink">{first(item.en)}</strong>.
+          </p>
+        )}
         {res?.kind === 'close' && (
           <p>
             Lo correcto: <strong className="text-ink">{res.match}</strong>
@@ -290,9 +295,9 @@ function Write({ item, mode, graded, card, onDone }) {
   )
 }
 
-export default function WordExercise({ item, mode, options, graded = true, card, onDone }) {
+export default function WordExercise({ item, mode, options, accept, graded = true, card, onDone }) {
   const opts = useMemo(() => options, [options])
   if (mode === 'intro') return <Intro item={item} onDone={onDone} />
   if (mode === 'choice') return <Choice item={item} options={opts} graded={graded} card={card} onDone={onDone} />
-  return <Write item={item} mode={mode} graded={graded} card={card} onDone={onDone} />
+  return <Write item={item} mode={mode} accept={accept} graded={graded} card={card} onDone={onDone} />
 }

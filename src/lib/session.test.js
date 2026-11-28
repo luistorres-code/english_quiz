@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { State } from 'ts-fsrs'
-import { buildQueue, modeFor, pickDistractors, verbOptions } from './session'
+import { buildQueue, enAccepted, modeFor, pickDistractors, verbOptions } from './session'
 
 const now = new Date('2026-11-28T12:00:00')
 const past = new Date('2026-11-27T12:00:00')
@@ -50,5 +50,13 @@ describe('verbOptions', () => {
     const opts = verbOptions(go, [go], () => 0)
     expect(opts.filter((o) => o.correct).map((o) => o.text)).toEqual(['went'])
     expect(opts.map((o) => o.text).sort()).toEqual(['go', 'goed', 'gone', 'went'])
+  })
+})
+
+describe('enAccepted', () => {
+  it('acepta sinónimos que comparten traducción', () => {
+    const item = word('appointment', 'cita')
+    const pool = [item, word('date', 'cita'), word('meeting', 'reunión')]
+    expect(enAccepted(item, pool)).toEqual(['appointment', 'date'])
   })
 })

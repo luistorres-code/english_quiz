@@ -111,7 +111,12 @@ export default function Section() {
             Todas
           </button>
           {categories.map((c) => (
-            <button key={c} className={chip(category === c)} onClick={() => setParams({ categoria: c }, { replace: true })}>
+            <button
+              key={c}
+              ref={category === c ? (el) => el?.scrollIntoView({ block: 'nearest', inline: 'center' }) : undefined}
+              className={chip(category === c)}
+              onClick={() => setParams({ categoria: c }, { replace: true })}
+            >
               {c}
             </button>
           ))}
