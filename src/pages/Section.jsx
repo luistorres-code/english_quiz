@@ -7,20 +7,20 @@ import { summarize } from '../lib/session'
 import { topicProgress } from '../lib/learn'
 import { display } from '../lib/items'
 import { FORMATS } from '../lib/frases'
-import { list, listItem } from '../lib/motion'
+import { fadeIn } from '../lib/motion'
 import { Page, PageTitle, buttonClass } from '../components/Page.jsx'
 import CardStatus from '../components/CardStatus.jsx'
 
 function SetList({ deck, cards }) {
   const byTitle = new Map(SETS.map((s) => [s.titulo, s]))
   return (
-    <motion.ul variants={list} initial="initial" animate="animate" className="grid grid-cols-1 gap-3 md:grid-cols-2">
+    <motion.ul {...fadeIn} className="grid grid-cols-1 gap-3 md:grid-cols-2">
       {categoriesOf(deck.items).map((c) => {
         const set = byTitle.get(c)
         const { seen, total } = topicProgress(deck.items, cards, c)
         const point = set?.punto && getPoint(set.punto)
         return (
-          <motion.li key={c} variants={listItem}>
+          <li key={c}>
             <Link
               to={`/s/${deck.key}?categoria=${encodeURIComponent(c)}`}
               className="flex h-full flex-col justify-between gap-3 rounded-2xl border border-line bg-surface p-4 shadow-soft transition-transform active:scale-[.99] md:p-5"
@@ -44,12 +44,14 @@ function SetList({ deck, cards }) {
                 </span>
               </span>
             </Link>
-          </motion.li>
+          </li>
         )
       })}
     </motion.ul>
   )
 }
+
+const FIRST_ROWS = 100
 
 export default function Section() {
   const { deck: key } = useParams()
@@ -57,6 +59,7 @@ export default function Section() {
   const [params, setParams] = useSearchParams()
   const [revealAll, setRevealAll] = useState(false)
   const [revealed, setRevealed] = useState(() => new Set())
+  const [fullList, setFullList] = useState(null)
   const progress = useProgress()
 
   if (!deck) return <Navigate to="/" replace />
@@ -65,6 +68,8 @@ export default function Section() {
   const categories = categoriesOf(deck.items)
   const category = categories.includes(params.get('categoria')) ? params.get('categoria') : null
   const items = category ? deck.items.filter((i) => i.categoria === category) : deck.items
+  const listKey = `${deck.key}:${category ?? ''}`
+  const rows = fullList === listKey ? items : items.slice(0, FIRST_ROWS)
   const now = new Date()
   const { due, fresh } = summarize(items, progress.cards, now)
   const mixedNew = progress.settings.nuevas === 'mezcladas'
@@ -159,18 +164,16 @@ export default function Section() {
 
           <motion.ul
             key={category ?? 'all'}
-            variants={list}
-            initial="initial"
-            animate="animate"
+            {...fadeIn}
             className="divide-y divide-line overflow-hidden rounded-3xl border border-line bg-surface shadow-soft"
           >
-            {items.map((item) => {
+            {rows.map((item) => {
               const shown = revealAll || revealed.has(item.id)
               const d = display(item)
               const front = isFrases ? d.sub || FORMATS[item.formato]?.label : d.sub
               const back = d.main
               return (
-                <motion.li key={item.id} variants={listItem}>
+                <li key={item.id} className="[contain-intrinsic-size:auto_4rem] [content-visibility:auto]">
                   <button onClick={() => toggle(item.id)} className="flex min-h-16 w-full items-center gap-4 px-5 py-3 text-left transition-colors hover:bg-ink/3">
                     <span className="min-w-0 flex-1">
                       <span className={`block leading-tight ${isFrases ? 'text-[15px] text-muted' : 'font-display text-xl'}`}>{front}</span>
@@ -186,10 +189,15 @@ export default function Section() {
                     {!category && item.categoria && <span className="hidden text-xs text-muted md:block">{item.categoria}</span>}
                     <CardStatus card={progress.cards[item.id]} now={now} tone={deck.tone} />
                   </button>
-                </motion.li>
+                </li>
               )
             })}
           </motion.ul>
+          {rows.length < items.length && (
+            <button onClick={() => setFullList(listKey)} className={`${buttonClass('secondary')} mt-4 w-full`}>
+              Ver las {items.length - rows.length} restantes
+            </button>
+          )}
         </>
       )}
     </Page>

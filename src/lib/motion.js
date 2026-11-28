@@ -8,6 +8,8 @@ export const enter = {
   exit: { opacity: 0, y: -10, transition: { duration: 0.2, ease } },
 }
 
+export const fadeIn = { initial: { opacity: 0 }, animate: { opacity: 1, transition: { duration: 0.3, ease } } }
+
 export const list = { animate: { transition: { staggerChildren: 0.04 } } }
 export const listItem = {
   initial: { opacity: 0, y: 8 },
