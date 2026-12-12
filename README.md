@@ -104,12 +104,21 @@ Si algo está mal escrito, la consola del navegador te lo dice, y `npm test` rev
 
 ## Tu progreso
 
-Se guarda **en tu propio dispositivo**: no hay cuentas ni servidores. Para estudiar en dos dispositivos, en **Ajustes → Enviar progreso** lo mandas (AirDrop, iCloud…) y en el otro **Recibir progreso** lo combina sin perder nada.
+Necesitas una **cuenta** (correo y contraseña). La primera vez que entras en un dispositivo hace falta internet; después puedes estudiar sin conexión y lo que repases se sube solo cuando vuelve la red. Así tu progreso es el mismo en el teléfono, el iPad y la compu, y también entre la app de la pantalla de inicio y Safari.
+
+- **Crear cuenta:** te llega un código de 6 dígitos al correo para confirmarla.
+- **Olvidé mi contraseña:** te llega un código y eliges una nueva.
+- **Cada persona tiene su propio progreso.** La misma cuenta sirve en Hanji y en EngliFish, cada app con el suyo.
+- Si ya tenías progreso en un dispositivo, se sube a tu cuenta la primera vez que entras ahí; no se pierde nada.
+- En **Ajustes → Cuenta** ves cuándo se sincronizó por última vez y si hay repasos esperando conexión, y puedes **Descargar respaldo**. **Cerrar sesión** borra el progreso de ese dispositivo (sigue en tu cuenta) para que otra persona pueda entrar.
+
+El servidor vive en otro repositorio, `api-learn`.
 
 ## Para desarrollar
 
 ```bash
 npm install
+cp .env.example .env.local   # VITE_API_URL: la URL de api-learn
 npm run dev        # servidor local (agrega -- --host para abrirlo desde el teléfono)
 npm test           # pruebas de la lógica y del contenido
 npm run build      # versión estática en dist/

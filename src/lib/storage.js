@@ -1,7 +1,9 @@
 import { useSyncExternalStore } from 'react'
 import { review } from './srs'
 import { dayKey } from './dates'
-import { mergeProgress } from './merge'
+import { apiMode, applyServer, emptySync, makeEvent, markDay, markReading, reviveSync } from './sync'
+
+export const APP = 'englifish'
 
 const KEY = 'englifish:v1'
 
@@ -10,7 +12,8 @@ const defaults = () => ({
   cards: {},
   days: {},
   lecturas: {},
-  settings: { newPerDay: 15, nuevas: 'tema', inverso: false, dictado: true },
+  sync: emptySync(),
+  settings: { newPerDay: 15, nuevas: 'tema', inverso: false, dictado: true, voz: null },
 })
 
 function reviveCard(c) {
@@ -21,7 +24,7 @@ function revive(raw) {
   const base = defaults()
   const cards = {}
   for (const [id, c] of Object.entries(raw?.cards ?? {})) cards[id] = reviveCard(c)
-  return { ...base, cards, days: raw?.days ?? {}, lecturas: raw?.lecturas ?? {}, settings: { ...base.settings, ...raw?.settings } }
+  return { ...base, cards, days: raw?.days ?? {}, lecturas: raw?.lecturas ?? {}, sync: reviveSync(raw?.sync), settings: { ...base.settings, ...raw?.settings } }
 }
 
 function load() {
@@ -46,7 +49,7 @@ function setState(update) {
   listeners.forEach((l) => l())
 }
 
-function subscribe(listener) {
+export function subscribe(listener) {
   listeners.add(listener)
   return () => listeners.delete(listener)
 }
@@ -61,15 +64,17 @@ export function newLeftToday(s = state, now = new Date()) {
   return Math.max(0, s.settings.newPerDay - (s.days[dayKey(now)]?.newSeen ?? 0))
 }
 
-export function recordReview(id, rating, now = new Date()) {
+export function recordReview(id, rating, now = new Date(), { mode = 'type', correct = rating > 1 } = {}) {
   setState((s) => {
     const prev = s.cards[id]
     const key = dayKey(now)
     const day = s.days[key] ?? emptyDay()
+    const event = makeEvent(id, { id: crypto.randomUUID(), mode: apiMode(mode), rating, correct, now })
     return {
       ...s,
       cards: { ...s.cards, [id]: review(prev, rating, now) },
       days: { ...s.days, [key]: { ...day, reviews: day.reviews + 1, newSeen: day.newSeen + (prev ? 0 : 1) } },
+      sync: markDay({ ...s.sync, outbox: [...s.sync.outbox, event] }, key),
     }
   })
   return state.cards[id]
@@ -79,14 +84,15 @@ export function recordReading(id, good, total, now = new Date()) {
   setState((s) => {
     const prev = s.lecturas[id]
     const best = !prev || good / total >= prev.good / prev.total
-    return { ...s, lecturas: { ...s.lecturas, [id]: best ? { good, total, at: now.toISOString() } : prev } }
+    if (!best) return s
+    return { ...s, lecturas: { ...s.lecturas, [id]: { good, total, at: now.toISOString() } }, sync: markReading(s.sync, id) }
   })
 }
 
 export function sealToday(now = new Date()) {
   const key = dayKey(now)
   if (state.days[key]?.sealed) return false
-  setState((s) => ({ ...s, days: { ...s.days, [key]: { ...(s.days[key] ?? emptyDay()), sealed: true } } }))
+  setState((s) => ({ ...s, days: { ...s.days, [key]: { ...(s.days[key] ?? emptyDay()), sealed: true } }, sync: markDay(s.sync, key) }))
   return true
 }
 
@@ -94,25 +100,22 @@ export function setSetting(name, value) {
   setState((s) => ({ ...s, settings: { ...s.settings, [name]: value } }))
 }
 
-export function exportProgress() {
-  return JSON.stringify({ app: 'englifish', exportedAt: new Date().toISOString(), ...state }, null, 2)
+export function applySync(sent, payload) {
+  setState((s) => applyServer(s, sent, payload))
 }
 
-export function importProgress(text) {
-  let raw
-  try {
-    raw = JSON.parse(text)
-  } catch {
-    throw new Error('El archivo no es JSON válido.')
-  }
-  if (!raw || typeof raw.cards !== 'object' || typeof raw.days !== 'object') {
-    throw new Error('El archivo no parece un respaldo de EngliFish.')
-  }
-  const { state: merged, added, updated } = mergeProgress(state, revive(raw))
-  setState(() => merged)
-  return { added, updated }
+export function adoptUser(userId) {
+  setState((s) => {
+    if (s.sync.userId && s.sync.userId !== userId) return { ...defaults(), settings: s.settings, sync: { ...emptySync(), userId } }
+    return { ...s, sync: { ...s.sync, userId } }
+  })
 }
 
-export function resetProgress() {
+export function clearLocal() {
   setState((s) => ({ ...defaults(), settings: s.settings }))
+}
+
+export function exportProgress() {
+  const { sync, ...rest } = state
+  return JSON.stringify({ app: APP, exportedAt: new Date().toISOString(), ...rest }, null, 2)
 }

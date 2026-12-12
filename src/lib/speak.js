@@ -1,35 +1,47 @@
 import { useEffect, useState } from 'react'
+import { chooseVoice, rankVoices } from './voices'
+import { getState } from './storage'
+
+const LANG = 'en-US'
 
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined
 
+const allVoices = () => synth?.getVoices() ?? []
+
 function englishVoice() {
-  const voices = synth?.getVoices() ?? []
-  const en = voices.filter((v) => v.lang?.toLowerCase().replace('_', '-').startsWith('en'))
-  return en.find((v) => /en-us/i.test(v.lang.replace('_', '-')) && v.localService) ?? en.find((v) => /en-us/i.test(v.lang.replace('_', '-'))) ?? en[0]
+  return chooseVoice(allVoices(), LANG, getState().settings.voz)
 }
 
-export function useEnglishVoice() {
-  const [ok, setOk] = useState(() => Boolean(englishVoice()))
+function useVoicesChanged(read) {
+  const [value, setValue] = useState(read)
   useEffect(() => {
-    if (!synth || ok) return
-    const update = () => setOk(Boolean(englishVoice()))
+    if (!synth) return
+    const update = () => setValue(read())
     synth.addEventListener?.('voiceschanged', update)
     update()
     return () => synth.removeEventListener?.('voiceschanged', update)
-  }, [ok])
-  return ok
+  }, [])
+  return value
+}
+
+export function useEnglishVoice() {
+  return useVoicesChanged(() => Boolean(englishVoice()))
+}
+
+export function useEnglishVoices() {
+  return useVoicesChanged(() => rankVoices(allVoices(), LANG))
 }
 
 export function hasEnglishVoice() {
   return Boolean(englishVoice())
 }
 
-export function speak(text, rate = 0.9) {
+export function speak(text, rate = 0.9, voice) {
   if (!synth || !text) return
   synth.cancel()
   const u = new SpeechSynthesisUtterance(text)
-  u.lang = 'en-US'
-  u.voice = englishVoice() ?? null
+  u.lang = LANG
+  u.voice = voice ?? englishVoice() ?? null
   u.rate = rate
   synth.speak(u)
 }

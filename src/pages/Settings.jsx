@@ -1,16 +1,67 @@
-import { useRef, useState } from 'react'
 import { setThemePref, useThemePref } from '../lib/theme'
-import { exportProgress, importProgress, resetProgress, setSetting, useProgress } from '../lib/storage'
-import { dayKey } from '../lib/dates'
+import { clearLocal, exportProgress, getState, setSetting, useProgress } from '../lib/storage'
+import { signOut, useAccount } from '../lib/account'
+import { syncNow, useSyncStatus } from '../lib/syncer'
+import { speak, useEnglishVoices } from '../lib/speak'
+import { chooseVoice, QUALITY_LABEL, voiceQuality } from '../lib/voices'
+import { dayKey, formatInterval } from '../lib/dates'
 import { Page, PageTitle, buttonClass } from '../components/Page.jsx'
 import { Wordmark } from '../components/Seal.jsx'
 import Segmented from '../components/Segmented.jsx'
+import { AppVersion } from '../components/Update.jsx'
 
 const THEMES = [
   { value: 'system', label: 'Sistema' },
   { value: 'light', label: 'Claro' },
   { value: 'dark', label: 'Oscuro' },
 ]
+
+function syncLabel(sync, lastSync, pending) {
+  if (sync.state === 'syncing') return 'Sincronizando…'
+  const waiting = pending ? ` · ${pending} ${pending === 1 ? 'repaso espera' : 'repasos esperan'} conexión` : ''
+  if (sync.state === 'offline') return `Sin conexión${waiting}`
+  if (sync.state === 'error') return `No se pudo sincronizar${waiting}. Se reintenta solo.`
+  if (!lastSync) return `Aún sin sincronizar${waiting}`
+  return `Sincronizado hace ${formatInterval(Date.now() - new Date(lastSync))}${waiting}`.replace('hace ahora', 'hace un momento')
+}
+
+const voiceLabel = (v) => `${v.name.replace(/\s*\(.*\)$/, '')} · ${QUALITY_LABEL[voiceQuality(v)]}${/en[-_]us/i.test(v.lang) ? '' : ` (${v.lang.replace('_', '-')})`}`
+
+function VoicePicker({ value }) {
+  const voices = useEnglishVoices()
+  if (!voices.length)
+    return <p className="text-sm text-muted">Este dispositivo no tiene voz en inglés. En el iPad: Ajustes → Accesibilidad → Contenido leído → Voces → Inglés.</p>
+  const current = chooseVoice(voices, 'en-US', value)
+  const plain = voiceQuality(current) === 'robotica' || voiceQuality(current) === 'basica'
+  return (
+    <>
+      <div className="flex gap-2">
+        <select
+          aria-label="Voz en inglés"
+          value={value && voices.some((v) => v.voiceURI === value) ? value : ''}
+          onChange={(e) => setSetting('voz', e.target.value || null)}
+          className="min-h-12 min-w-0 flex-1 rounded-2xl border border-line bg-surface px-4 text-[15px] text-ink shadow-soft outline-none focus:border-ink/40"
+        >
+          <option value="">Automática ({voiceLabel(voices[0])})</option>
+          {voices.map((v) => (
+            <option key={v.voiceURI} value={v.voiceURI}>
+              {voiceLabel(v)}
+            </option>
+          ))}
+        </select>
+        <button onClick={() => speak('Hello! I go to school every day.', 0.9, current)} className={`${buttonClass('secondary')} shrink-0`}>
+          Probar
+        </button>
+      </div>
+      {plain && (
+        <p className="mt-2 text-sm text-muted">
+          Para una voz más natural, descarga una versión Superior: Ajustes del iPad → Accesibilidad → Contenido leído → Voces → Inglés. Luego cierra
+          EngliFish desde el selector de apps y vuelve a abrirla.
+        </p>
+      )}
+    </>
+  )
+}
 
 function Card({ title, children }) {
   return (
@@ -33,51 +84,31 @@ function Option({ title, text, children }) {
 
 export default function Settings() {
   const theme = useThemePref()
-  const { settings } = useProgress()
-  const file = useRef(null)
-  const [note, setNote] = useState(null)
+  const progress = useProgress()
+  const account = useAccount()
+  const sync = useSyncStatus()
+  const pendingCount = progress.sync.outbox.length
 
-  async function send() {
-    const name = `englifish-progreso-${dayKey()}.json`
-    const json = exportProgress()
-    const f = new File([json], name, { type: 'application/json' })
-    if (navigator.canShare?.({ files: [f] })) {
-      try {
-        await navigator.share({ files: [f], title: 'Progreso de EngliFish' })
-        setNote({ ok: true, text: 'Progreso enviado. Ábrelo en el otro dispositivo con “Recibir progreso”.' })
-        return
-      } catch (err) {
-        if (err?.name === 'AbortError') return
-      }
-    }
+  function backup() {
     const a = document.createElement('a')
-    a.href = URL.createObjectURL(new Blob([json], { type: 'application/json' }))
-    a.download = name
+    a.href = URL.createObjectURL(new Blob([exportProgress()], { type: 'application/json' }))
+    a.download = `englifish-respaldo-${dayKey()}.json`
     a.click()
     URL.revokeObjectURL(a.href)
-    setNote({ ok: true, text: 'Progreso descargado.' })
   }
 
-  async function receive(e) {
-    const f = e.target.files?.[0]
-    e.target.value = ''
-    if (!f) return
-    try {
-      const { added, updated } = importProgress(await f.text())
-      const parts = [`${added} ${added === 1 ? 'nueva' : 'nuevas'}`, `${updated} ${updated === 1 ? 'actualizada' : 'actualizadas'}`]
-      setNote({ ok: true, text: added || updated ? `Progreso combinado: ${parts.join(', ')}. Great!` : 'Ya estaba todo al día.' })
-    } catch (err) {
-      setNote({ ok: false, text: err.message })
-    }
+  async function leave() {
+    await syncNow()
+    const left = getState().sync.outbox.length
+    const ask = left
+      ? `Hay ${left} ${left === 1 ? 'repaso' : 'repasos'} sin subir (no hay conexión). Si sales ahora se pierden. ¿Salir de todos modos?`
+      : '¿Cerrar sesión? Tu progreso queda guardado en tu cuenta y se borra de este dispositivo.'
+    if (!confirm(ask)) return
+    signOut()
+    clearLocal()
   }
 
-  function reset() {
-    if (confirm('¿Borrar todo tu progreso? Esto no se puede deshacer (envíate un respaldo antes).')) {
-      resetProgress()
-      setNote({ ok: true, text: 'Progreso reiniciado.' })
-    }
-  }
-
+  const { settings } = progress
   const step = (d) => setSetting('newPerDay', Math.min(50, Math.max(0, settings.newPerDay + d)))
 
   return (
@@ -128,6 +159,9 @@ export default function Settings() {
               ]}
             />
           </Option>
+          <Option title="Voz" text="La que lee las palabras, las frases y el dictado. Automática usa la mejor que tenga este dispositivo.">
+            <VoicePicker value={settings.voz} />
+          </Option>
           <Option title="También al revés" text="Por defecto siempre escribes en inglés. Actívalo para que a veces veas el inglés y escribas el español.">
             <Segmented
               id="reverse"
@@ -142,29 +176,30 @@ export default function Settings() {
           </Option>
         </Card>
 
-        <Card title="Tus datos">
-          <p className="mb-4 text-sm text-muted">
-            Tu progreso vive en este dispositivo (la app de la pantalla de inicio y la pestaña de Safari guardan cada una el suyo). Para estudiar en dos,
-            envíalo y recíbelo en el otro: se combinan y no se pierde nada.
+        <Card title="Cuenta">
+          <p className="text-[15px] font-medium break-all">{account?.user?.email}</p>
+          <p className={`mt-1 text-sm ${sync.state === 'error' ? 'text-bad' : 'text-muted'}`}>{syncLabel(sync, progress.sync.lastSync, pendingCount)}</p>
+          <p className="mt-3 text-sm text-muted">
+            Tu progreso se guarda en tu cuenta y se sincroniza entre tus dispositivos. Sin conexión puedes estudiar igual: se sube cuando vuelva el
+            internet.
           </p>
-          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-            <button onClick={send} className={buttonClass('secondary')}>
-              Enviar progreso
+          <div className="mt-4 grid gap-3 md:grid-cols-2">
+            <button onClick={() => syncNow()} disabled={sync.state === 'syncing'} className={buttonClass('secondary')}>
+              {sync.state === 'syncing' ? 'Sincronizando…' : 'Sincronizar ahora'}
             </button>
-            <button onClick={() => file.current?.click()} className={buttonClass('secondary')}>
-              Recibir progreso
+            <button onClick={backup} className={buttonClass('secondary')}>
+              Descargar respaldo
             </button>
-            <input ref={file} type="file" accept="application/json,.json" onChange={receive} className="hidden" />
           </div>
-          <button onClick={reset} className={`${buttonClass('quiet')} mt-2 w-full text-bad! md:w-auto`}>
-            Reiniciar progreso
+          <button onClick={leave} className={`${buttonClass('quiet')} mt-2 w-full text-bad! md:w-auto`}>
+            Cerrar sesión
           </button>
-          {note && <p className={`mt-3 text-sm ${note.ok ? 'text-ok' : 'text-bad'}`}>{note.text}</p>}
         </Card>
 
         <p className="pt-4 text-center text-xs text-muted">
           <Wordmark className="text-sm" /> · hecho para aprender inglés escribiendo
         </p>
+        <AppVersion className="-mt-3" />
       </div>
     </Page>
   )

@@ -14,6 +14,9 @@ import Reading from './pages/Reading.jsx'
 import Settings from './pages/Settings.jsx'
 import Slang from './pages/Slang.jsx'
 import SlangPractice from './pages/SlangPractice.jsx'
+import Account from './pages/Account.jsx'
+import { isActive, useAccount } from './lib/account'
+import { UpdateBanner } from './components/Update.jsx'
 
 function Shell() {
   const studying = useMatch('/s/:deck/estudiar')
@@ -47,11 +50,19 @@ function Shell() {
   )
 }
 
+function RequireAccount({ children }) {
+  const account = useAccount()
+  return isActive(account) ? children : <Account />
+}
+
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
+      <UpdateBanner />
       <HashRouter>
-        <Shell />
+        <RequireAccount>
+          <Shell />
+        </RequireAccount>
       </HashRouter>
     </MotionConfig>
   )

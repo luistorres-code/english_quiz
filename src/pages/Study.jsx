@@ -47,9 +47,9 @@ function Session({ deck, category, free, limit }) {
     if (finished) setSealedNow(sealToday())
   }, [finished])
 
-  function handleDone({ rating, correct }) {
+  function handleDone({ rating, correct, mode: done }) {
     const now = new Date()
-    const updated = recordReview(entry.item.id, rating, now)
+    const updated = recordReview(entry.item.id, rating, now, { mode: done, correct })
     setSession((s) => {
       const again = free ? rating === Rating.Again : shouldRequeue(updated, now)
       const mode = modeFor(updated, entry.item, optionsOf(getState()))

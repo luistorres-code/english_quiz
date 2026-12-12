@@ -71,10 +71,10 @@ function Lesson({ deck, batch, exitTo, nextTo }) {
     if (finished) setSealedNow(sealToday())
   }, [finished])
 
-  function done({ correct }) {
+  function done({ correct, mode }) {
     const r = advance(lesson, correct)
     if (r.finished) {
-      recordReview(r.finished, learnRating(r.lesson.misses[r.finished]))
+      recordReview(r.finished, learnRating(r.lesson.misses[r.finished]), new Date(), { mode })
       setLearned((l) => [...l, byId.get(r.finished)])
     }
     setLesson(r.lesson)

@@ -82,8 +82,8 @@ function Exam({ onAgain }) {
     if (finished) setSealedNow(sealToday())
   }, [finished])
 
-  function done({ correct }) {
-    recordReview(entry.item.id, correct ? Rating.Good : Rating.Again)
+  function done({ correct, mode }) {
+    recordReview(entry.item.id, correct ? Rating.Good : Rating.Again, new Date(), { mode, correct })
     setAnswers((a) => [...a, { entry, correct }])
     setIndex((i) => i + 1)
   }
