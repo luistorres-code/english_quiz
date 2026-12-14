@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import { motion } from 'motion/react'
 import { DECKS, LECTURAS, POINTS } from '../data/load'
 import { useProgress } from '../lib/storage'
-import { State } from '../lib/srs'
+import { isLearned } from '../lib/srs'
 import { list, listItem } from '../lib/motion'
 import { Page, PageTitle, buttonClass } from '../components/Page.jsx'
 
@@ -13,7 +13,7 @@ export function pointStats(pointId, cards, now = new Date()) {
   return {
     total: items.length,
     seen: items.filter((i) => cards[i.id]).length,
-    learned: items.filter((i) => cards[i.id]?.state === State.Review).length,
+    learned: items.filter((i) => isLearned(cards[i.id])).length,
     due: items.filter((i) => cards[i.id] && cards[i.id].due <= now).length,
   }
 }

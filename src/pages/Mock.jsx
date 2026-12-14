@@ -5,6 +5,7 @@ import { ALL, DECKS, TONE } from '../data/load'
 import { getState, recordReview, sealToday, useProgress } from '../lib/storage'
 import { mockReport, pickMock } from '../lib/mock'
 import { Rating } from '../lib/srs'
+import { useEnglishVoice } from '../lib/speak'
 import { display } from '../lib/items'
 import { enter } from '../lib/motion'
 import { buttonClass } from '../components/Page.jsx'
@@ -12,7 +13,7 @@ import { SealStamp } from '../components/Seal.jsx'
 import { frame, SessionHeader } from '../components/StudyFrame.jsx'
 import ItemExercise from '../components/ItemExercise.jsx'
 
-const AREA = { 'vocabulario:type': 'Vocabulario · escribir', 'vocabulario:reverse': 'Vocabulario · entender', 'verbos:type': 'Verbos irregulares' }
+const AREA = { 'vocabulario:type': 'Vocabulario · escribir', 'vocabulario:dictado': 'Vocabulario · escuchar', 'verbos:type': 'Verbos irregulares' }
 
 function Report({ answers, sealedNow, onAgain }) {
   const report = useMemo(() => mockReport(answers), [answers])
@@ -70,7 +71,8 @@ function Report({ answers, sealedNow, onAgain }) {
 }
 
 function Exam({ onAgain }) {
-  const [queue] = useState(() => pickMock({ items: ALL.items, cards: getState().cards, inverso: getState().settings.inverso }))
+  const voice = useEnglishVoice()
+  const [queue] = useState(() => pickMock({ items: ALL.items, cards: getState().cards, listen: voice && getState().settings.escucha !== false }))
   const [index, setIndex] = useState(0)
   const [answers, setAnswers] = useState([])
   const [sealedNow, setSealedNow] = useState(false)
@@ -82,8 +84,8 @@ function Exam({ onAgain }) {
     if (finished) setSealedNow(sealToday())
   }, [finished])
 
-  function done({ correct, mode }) {
-    recordReview(entry.item.id, correct ? Rating.Good : Rating.Again, new Date(), { mode, correct })
+  function done({ correct, rating, mode }) {
+    recordReview(entry.item.id, rating ?? (correct ? Rating.Good : Rating.Again), new Date(), { mode, correct })
     setAnswers((a) => [...a, { entry, correct }])
     setIndex((i) => i + 1)
   }

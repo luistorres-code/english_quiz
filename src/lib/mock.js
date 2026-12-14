@@ -1,7 +1,7 @@
 import { shuffle } from './session'
 
-export function pickMock({ items, cards, size = 20, inverso = false, random = Math.random }) {
-  const MODES = { vocabulario: inverso ? ['type', 'reverse'] : ['type'], verbos: ['type'], frases: ['type'] }
+export function pickMock({ items, cards, size = 20, listen = false, random = Math.random }) {
+  const MODES = { vocabulario: listen ? ['type', 'dictado', 'type'] : ['type'], verbos: ['type'], frases: ['type'] }
   const seen = items.filter((i) => cards[i.id])
   const byDeck = Object.keys(MODES).map((d) => shuffle(seen.filter((i) => i.deck === d), random))
   const out = []

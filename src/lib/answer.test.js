@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { checkAnswer, checkEnglish } from './answer'
+import { checkAnswer, checkEnglish, diffRange } from './answer'
 
 describe('checkEnglish', () => {
   it('ignora mayúsculas, espacios y puntuación final', () => {
@@ -63,5 +63,15 @@ describe('checkAnswer (español)', () => {
 
   it('acepta cada parte de una barra', () => {
     expect(checkAnswer('maestra', ['maestro/maestra']).result).toBe('correct')
+  })
+})
+
+describe('diffRange', () => {
+  it('marca solo lo que difiere en lo que escribiste', () => {
+    expect(diffRange('brought', 'bringed')).toEqual({ start: 2, end: 7 })
+    expect(diffRange('gone', 'goen')).toEqual({ start: 2, end: 4 })
+    expect(diffRange('went', 'Went')).toEqual({ start: 4, end: 4 })
+    expect(diffRange('kitchen', 'kichen')).toEqual({ start: 2, end: 2 })
+    expect(diffRange('dog', 'cat')).toEqual({ start: 0, end: 3 })
   })
 })

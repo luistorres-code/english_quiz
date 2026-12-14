@@ -10,7 +10,7 @@ export function reviveSync(raw) {
 
 export function apiMode(mode) {
   if (mode === 'dictado') return 'escuchar'
-  if (mode === 'reverse' || mode === 'choice') return 'reconocer'
+  if (mode === 'reverse' || mode === 'choice' || mode === 'flash') return 'reconocer'
   return 'escribir'
 }
 
@@ -63,7 +63,7 @@ export function buildBody(app, state) {
   return body
 }
 
-export function applyServer(state, sent, payload, { now = new Date() } = {}) {
+export function applyServer(state, sent, payload, { now = new Date(), skillOfPass = () => null, addPass = (s) => s } = {}) {
   const sentIds = new Set(sent.reviews.map((r) => r.id))
   const outbox = state.sync.outbox.filter((e) => !sentIds.has(e.id))
   const pending = new Set(outbox.map((e) => e.item_id))
@@ -84,6 +84,9 @@ export function applyServer(state, sent, payload, { now = new Date() } = {}) {
     if (!same(lecturas[id], value)) dirtyReadings = mark(dirtyReadings, id)
   }
 
+  let skills = state.skills ?? {}
+  for (const p of payload.passes ?? []) skills = addPass(skills, p.item_id, skillOfPass(p.mode))
+
   const dirtyDays = state.sync.dirtyDays.filter((k) => !(k in sent.days) || !sameDay(state.days[k], sent.days[k]))
 
   return {
@@ -91,6 +94,7 @@ export function applyServer(state, sent, payload, { now = new Date() } = {}) {
     cards,
     days,
     lecturas,
+    skills,
     sync: {
       ...state.sync,
       outbox,

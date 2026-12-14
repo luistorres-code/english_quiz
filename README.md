@@ -29,12 +29,18 @@ Es la hermana de [Hanji](https://github.com/luistorres-code/hanji), la app de co
 
 Inicio te dice qué toca hoy, en dos pasos:
 
-**1. Repasar.** Lo que estás a punto de olvidar, todo **escrito**. Si te sale fácil, no lo verás en días o semanas; si lo fallas, regresa en unos minutos. Es la *repetición espaciada*.
+**1. Repasar.** Lo que estás a punto de olvidar, todo **escrito**; cerca de un tercio de las palabras que ya conoces te llegan solo por audio. Es la *repetición espaciada*, y la nota la pone la prueba, sin que te autoevalúes:
+
+- **Bien a la primera:** sigue su camino (días, luego semanas).
+- **Con ayuda** (pista o segundo intento): vuelve un poco antes.
+- **Mal:** regresa en unos minutos. Si lo que fallaste fue el audio, solo vuelve antes: no te castiga lo que sí sabes escribir.
+
+Una tarjeta cuenta como **aprendida** cuando la repetición espaciada ya la manda a 7 días o más. Si no hay nada pendiente, Inicio te dice cuándo es el próximo repaso.
 
 **2. Aprender.** Lo nuevo llega en **lotes de 8 de un mismo tema**. Cada tarjeta pasa por tres momentos:
 
-- **La conoces:** la ves, la escuchas 🔊 y lees qué significa (o, en frases, ves el ejemplo resuelto con su explicación).
-- **La reconoces:** eliges el inglés entre cuatro opciones (en frases: la escribes con pista).
+- **La conoces:** la ves y la escuchas 🔊. Primero intentas adivinar qué significa; luego lo revelas, con su ejemplo (en frases: piensas cómo lo dirías y luego ves la respuesta con su explicación).
+- **La reconoces:** eliges el inglés entre cuatro opciones (en frases: la escribes con pista). Es calentamiento: no pone nota.
 - **La escribes:** ves «supermercado» y escribes *supermarket*.
 
 Si fallas, baja un escalón y vuelve en un momento. Cuando la dominas, entra a tus repasos.
@@ -49,8 +55,9 @@ Si fallas, baja un escalón y vuelve en un momento. Cuando la dominas, entra a t
 | **Gramática** *Grammar* | 14 temas con explicación, ejemplos con audio y tips. Desde cada tema practicas sus frases. |
 | **Lecturas** *Reading* | 12 textos con preguntas. Es el único lugar con opción múltiple. |
 | **Slang** *Street talk* | 48 expresiones de la calle y de redes (*what's up*, *gonna*, *no cap*, *ghost*…) con su equivalente en México, ejemplo y audio. Es aparte: **no entra en tus repasos** y practicarlo no guarda nada. |
-| **Simulacro** | 20 preguntas revueltas y sin pistas de lo que ya viste, con reporte por área. |
-| **Práctica libre** | Cuando quieras, sin límite: eliges qué y cuántas. |
+| **Simulacro** | 20 preguntas revueltas de lo que ya viste (escribir y escuchar), con reporte por área. |
+| **Tarjetas libres** | Cuando quieras, sin límite: eliges qué, cuántas y cómo: producir o escuchar (con nota), o reconocer y voltear (calentamiento sin nota). |
+| **Por habilidad** | Inicio muestra cuántas tarjetas ya escuchaste, leíste y escribiste bien. |
 | **Buscador** | *¿Cómo se dice “cita”?* En español o en inglés. |
 | **Racha** | Cada día que terminas una sesión se marca con un sello. |
 
@@ -61,8 +68,9 @@ Si fallas, baja un escalón y vuelve en un momento. Cuando la dominas, entra a t
 - **Acepta sinónimos.** Si dos palabras comparten traducción (*flaw* y *defect* = defecto), cualquiera cuenta.
 - **Sabe cuándo casi le atinas.** En vocabulario, una letra de diferencia cuenta como buena y te muestra la ortografía. En gramática no: *go* y *goes* no son lo mismo.
 - **Conoce los errores típicos.** Si escribes *goed*, te avisa que es un error muy común.
+- **Te da otra oportunidad.** Si fallas al escribir, te marca lo que está mal y lo intentas de nuevo (cuenta como «con ayuda»). También puedes pedir una **pista** con las primeras letras.
 - **Te deja tener razón.** Si tu respuesta también era correcta, *Yo tenía razón* la cuenta como acierto.
-- **Dictado.** En el repaso, a veces escuchas la palabra y la escribes (si tu dispositivo tiene voz en inglés).
+- **Escucha en el repaso.** A veces escuchas la palabra y la escribes (si tu dispositivo tiene voz en inglés; se apaga en Ajustes).
 - **Se lleva con tu vista.** Modo claro y oscuro, siguiendo el de tu teléfono.
 
 <p align="center">

@@ -1,6 +1,6 @@
-import { forwardRef, useMemo, useRef, useState } from 'react'
+import { forwardRef, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { previewIntervals, Rating } from '../lib/srs'
+import { gradeFor, previewIntervals } from '../lib/srs'
 import { COPY, pick } from '../lib/copy'
 import { sheet, tap } from '../lib/motion'
 import { speak, useEnglishVoice } from '../lib/speak'
@@ -68,33 +68,11 @@ export function Feedback({ kind, title, children, actions }) {
   )
 }
 
-export const GRADE_UI = {
-  [Rating.Again]: { label: 'Otra vez', cls: 'text-bad', key: '1' },
-  [Rating.Hard]: { label: 'Difícil', cls: 'text-muted', key: '2' },
-  [Rating.Good]: { label: 'Bien', cls: 'text-ok', key: '3' },
-  [Rating.Easy]: { label: 'Fácil', cls: 'text-ocean', key: '4' },
-}
-
-export function GradeButton({ rating, interval, onClick, keyHint }) {
-  const ui = GRADE_UI[rating]
-  return (
-    <motion.button
-      whileTap={tap}
-      onClick={onClick}
-      className="flex min-h-16 flex-col items-center justify-center gap-0.5 rounded-2xl border border-line bg-surface px-2 shadow-soft transition-colors hover:bg-ink/3"
-    >
-      <span className={`flex items-center gap-1.5 text-[15px] font-semibold whitespace-nowrap ${ui.cls}`}>
-        {ui.label} <Kbd wide>{keyHint ?? ui.key}</Kbd>
-      </span>
-      {interval && <span className="text-[11px] text-muted tabular-nums">{interval}</span>}
-    </motion.button>
-  )
-}
-
 const INPUT_STATE = {
   idle: 'border-line focus:border-ink/40',
   ok: 'border-ok text-ok',
   bad: 'border-bad text-bad line-through decoration-1',
+  miss: 'border-bad/70 focus:border-bad',
 }
 
 export const TextInput = forwardRef(function TextInput({ state = 'idle', lang = 'en', className = '', size = 'lg', ...props }, ref) {
@@ -115,12 +93,17 @@ export const TextInput = forwardRef(function TextInput({ state = 'idle', lang = 
   )
 })
 
-export function SubmitRow({ onGiveUp, disabled }) {
+export function SubmitRow({ onGiveUp, onHint, disabled }) {
   return (
-    <div className="mt-4 grid grid-cols-[auto_1fr] gap-3">
+    <div className={`mt-4 grid gap-3 ${onHint ? 'grid-cols-[auto_auto_1fr]' : 'grid-cols-[auto_1fr]'}`}>
       <button type="button" onClick={onGiveUp} className={buttonClass('secondary')}>
         No sé
       </button>
+      {onHint && (
+        <button type="button" onClick={onHint} className={buttonClass('secondary')}>
+          Pista
+        </button>
+      )}
       <button type="submit" disabled={disabled} className={buttonClass('primary')}>
         Comprobar <Kbd>Enter</Kbd>
       </button>
@@ -128,53 +111,75 @@ export function SubmitRow({ onGiveUp, disabled }) {
   )
 }
 
-export function Verdict({ kind, graded = true, card, typed = true, onDone, children }) {
+export function Missed({ given, range }) {
+  const chars = [...(given ?? '')]
+  return (
+    <p className="mt-3 text-center text-sm text-muted">
+      Casi.{' '}
+      {range && (
+        <>
+          <span lang="en" className="text-base text-ink">
+            {chars.slice(0, range.start).join('')}
+            <span className="text-bad underline decoration-2 underline-offset-4">{chars.slice(range.start, range.end).join('') || '·'}</span>
+            {chars.slice(range.end).join('')}
+          </span>{' '}
+        </>
+      )}
+      Revisa lo marcado y vuelve a intentar.
+    </p>
+  )
+}
+
+export function NextIn({ card, rating }) {
+  const when = previewIntervals(card)[rating]
+  return <p className="mt-2 text-xs text-muted">{when === 'ahora' ? 'Vuelve enseguida.' : `Vuelve en ${when}.`}</p>
+}
+
+export function Verdict({ kind, rating, assisted = false, graded = true, card, typed = true, onDone, children }) {
   const [msg] = useState(() => ({ ok: pick(COPY.correct), close: pick(COPY.close), bad: pick(COPY.wrong) }))
-  const intervals = useMemo(() => (graded ? previewIntervals(card) : {}), [card, graded])
   const done = useRef(false)
   const ok = kind !== 'bad'
+  const grade = rating ?? gradeFor({ correct: ok, assisted })
 
-  function finish(rating, correct) {
+  function finish(correct) {
     if (done.current) return
     done.current = true
-    onDone({ rating, correct })
+    onDone({ rating: correct === ok ? grade : gradeFor({ correct }), correct })
   }
 
   useKeys((e) => {
-    if (e.key === 'Enter' || (!graded && e.key === ' ')) {
+    if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault()
-      ok ? finish(Rating.Good, true) : finish(Rating.Again, false)
-    } else if (graded && ok && e.key === '4') finish(Rating.Easy, true)
+      finish(ok)
+    }
   })
 
   const continueButton = (
-    <button onClick={() => (ok ? finish(Rating.Good, true) : finish(Rating.Again, false))} className={`${buttonClass('primary', ok ? 'ok' : 'ink')} w-full`}>
+    <button onClick={() => finish(ok)} className={`${buttonClass('primary', ok ? 'ok' : 'ink')} w-full`}>
       Continuar <Kbd>Enter</Kbd>
     </button>
   )
 
-  let actions = continueButton
-  if (graded && ok) {
-    actions = (
-      <div className="grid grid-cols-2 gap-2.5">
-        <GradeButton rating={Rating.Good} interval={intervals[Rating.Good]} keyHint="Enter" onClick={() => finish(Rating.Good, true)} />
-        <GradeButton rating={Rating.Easy} interval={intervals[Rating.Easy]} onClick={() => finish(Rating.Easy, true)} />
-      </div>
-    )
-  } else if (!ok && typed) {
-    actions = (
-      <div className="grid gap-2.5 md:grid-cols-[1fr_auto]">
-        {continueButton}
-        <button onClick={() => finish(Rating.Good, true)} className={buttonClass('quiet')}>
-          Yo tenía razón
-        </button>
-      </div>
-    )
-  }
-
   return (
-    <Feedback kind={kind} title={msg[kind]} actions={actions}>
+    <Feedback
+      kind={kind}
+      title={msg[kind]}
+      actions={
+        !ok && typed ? (
+          <div className="grid gap-2.5 md:grid-cols-[1fr_auto]">
+            {continueButton}
+            <button onClick={() => finish(true)} className={buttonClass('quiet')}>
+              Yo tenía razón
+            </button>
+          </div>
+        ) : (
+          continueButton
+        )
+      }
+    >
       {children}
+      {ok && assisted && <p className="mt-1 text-sm">Con ayuda: vuelve un poco antes.</p>}
+      {graded && <NextIn card={card} rating={grade} />}
     </Feedback>
   )
 }

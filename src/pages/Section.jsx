@@ -145,7 +145,7 @@ export default function Section() {
           Repasar{toStudy > 0 && <span className="tabular-nums opacity-80">· {toStudy}</span>}
         </Link>
         <Link to={`/s/${deck.key}/estudiar?modo=libre${query ? `&${query}` : ''}`} className={buttonClass('secondary')}>
-          Práctica libre
+          Tarjetas libres
         </Link>
       </div>
 

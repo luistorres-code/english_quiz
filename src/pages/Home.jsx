@@ -1,8 +1,10 @@
 import { Link } from "react-router";
 import { motion } from "motion/react";
-import { DECKS, LECTURAS, POINTS, SLANG, TONE } from "../data/load";
+import { ALL, DECKS, LECTURAS, POINTS, SLANG, TONE } from "../data/load";
 import { newLeftToday, useProgress } from "../lib/storage";
-import { summarize } from "../lib/session";
+import { nextDue, summarize } from "../lib/session";
+import { SKILLS, skillSummary } from "../lib/skills";
+import { formatInterval } from "../lib/dates";
 import { nextBatch, topicProgress } from "../lib/learn";
 import { BATCH } from "./Learn.jsx";
 import { greeting, COPY } from "../lib/copy";
@@ -13,6 +15,24 @@ import Streak from "../components/Streak.jsx";
 import SearchIcon from "../components/SearchIcon.jsx";
 
 const card = "rounded-3xl border border-line bg-surface p-5 shadow-soft transition-transform active:scale-[.99] md:p-6";
+
+function SkillRow({ counts, total, tone }) {
+	return (
+		<dl className="mt-4 grid grid-cols-3 gap-3">
+			{SKILLS.map(({ key, label }) => (
+				<div key={key}>
+					<dt className="flex justify-between text-[11px] text-muted">
+						<span>{label}</span>
+						<span className="tabular-nums">{counts[key]}</span>
+					</dt>
+					<dd className="mt-1 h-1 overflow-hidden rounded-full bg-ink/6">
+						<div className={`h-full rounded-full opacity-60 ${TONE[tone].bg}`} style={{ width: `${total ? (counts[key] / total) * 100 : 0}%` }} />
+					</dd>
+				</div>
+			))}
+		</dl>
+	);
+}
 
 export default function Home() {
 	const progress = useProgress();
@@ -35,6 +55,8 @@ export default function Home() {
 	const anyUnseen = decks.some((d) => d.fresh > 0);
 	const seen = decks.reduce((n, d) => n + d.total - d.fresh, 0);
 	const readingsDone = LECTURAS.filter((l) => progress.lecturas[l.id]).length;
+	const upcoming = pending === 0 ? nextDue(ALL.items, progress.cards, now) : null;
+	const skills = progress.skills ?? {};
 
 	return (
 		<Page>
@@ -72,14 +94,21 @@ export default function Home() {
 								<p className="mt-1 font-display text-5xl leading-none tabular-nums">{pending}</p>
 								<p className="mt-2 text-sm opacity-80">
 									{due} {due === 1 ? "repaso" : "repasos"}
-									{fresh > 0 && ` · ${fresh} ${fresh === 1 ? "nueva mezclada" : "nuevas mezcladas"}`} · todo escrito
+									{fresh > 0 && ` · ${fresh} ${fresh === 1 ? "nueva mezclada" : "nuevas mezcladas"}`}
 								</p>
 								<Link to="/s/todo/estudiar" className={`${buttonClass("primary")} mt-4 w-full bg-deep-ink! text-deep! md:w-auto`}>
 									Empezar repaso
 								</Link>
 							</>
 						) : (
-							<p className="mt-1 font-display text-xl leading-snug">{COPY.empty[0]}</p>
+							<>
+								<p className="mt-1 font-display text-xl leading-snug">{COPY.empty[0]}</p>
+								{upcoming && (
+									<p className="mt-1 text-sm opacity-80">
+										Próximo repaso en {formatInterval(upcoming.at - now)} · {upcoming.count} {upcoming.count === 1 ? "tarjeta" : "tarjetas"}
+									</p>
+								)}
+							</>
 						)}
 					</div>
 
@@ -110,7 +139,7 @@ export default function Home() {
 						)}
 						{pending === 0 && (
 							<Link to="/s/todo/estudiar?modo=libre" className="mt-4 inline-block text-sm font-semibold underline-offset-4 opacity-80 hover:underline">
-								Práctica libre →
+								Tarjetas libres →
 							</Link>
 						)}
 					</div>
@@ -139,6 +168,7 @@ export default function Home() {
 									<div className="h-1.5 overflow-hidden rounded-full bg-ink/6">
 										<motion.div className={`h-full rounded-full ${TONE[deck.tone].bg}`} initial={{ width: 0 }} animate={{ width: `${total ? (learned / total) * 100 : 0}%` }} transition={{ duration: 0.8, ease, delay: 0.2 }} />
 									</div>
+									<SkillRow counts={skillSummary(deck.items, skills)} total={total} tone={deck.tone} />
 								</div>
 							</Link>
 						</motion.div>
@@ -187,7 +217,7 @@ export default function Home() {
 					<Link to="/simulacro" className={`flex items-center justify-between gap-4 ${card} ${seen < 6 ? "pointer-events-none opacity-50" : ""}`} aria-disabled={seen < 6}>
 						<span>
 							<span className="block font-display text-xl leading-tight">Simulacro</span>
-							<span className="mt-0.5 block text-sm text-muted">20 preguntas revueltas y sin pistas, todas escritas.</span>
+							<span className="mt-0.5 block text-sm text-muted">20 preguntas revueltas de lo que ya viste: escribir y escuchar.</span>
 						</span>
 						<span lang="en" className="text-sm text-muted">
 							Test

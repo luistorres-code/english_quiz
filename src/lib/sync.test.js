@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { addPass, skillOfMode } from './skills'
 import { apiMode, applyServer, bestReading, buildBody, emptySync, makeEvent, markDay, markReading, mergeDay } from './sync'
 
 const now = new Date('2026-12-11T12:00:00.000Z')
@@ -13,6 +14,7 @@ describe('apiMode', () => {
     expect(apiMode('dictado')).toBe('escuchar')
     expect(apiMode('reverse')).toBe('reconocer')
     expect(apiMode('choice')).toBe('reconocer')
+    expect(apiMode('flash')).toBe('reconocer')
   })
 })
 
@@ -44,6 +46,12 @@ describe('buildBody', () => {
 })
 
 describe('applyServer', () => {
+  it('suma las habilidades que el servidor reporta', () => {
+    const s = base({ skills: { a: { leer: true } } })
+    const passes = [{ item_id: 'a', mode: 'escuchar' }, { item_id: 'b', mode: 'escribir' }, { item_id: 'c', mode: 'producir' }]
+    const next = applyServer(s, { reviews: [], days: {} }, { cursor: 1, cards: {}, days: {}, extras: {}, passes }, { now, skillOfPass: skillOfMode, addPass })
+    expect(next.skills).toEqual({ a: { leer: true, escuchar: true }, b: { escribir: true } })
+  })
   it('el servidor manda, salvo en tarjetas con repasos aún en la cola', () => {
     const sentEv = makeEvent('a', { id: 'e1', mode: 'escribir', rating: 3, correct: true, now })
     const newEv = makeEvent('b', { id: 'e2', mode: 'escribir', rating: 3, correct: true, now })

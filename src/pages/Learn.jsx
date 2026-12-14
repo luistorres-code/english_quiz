@@ -3,8 +3,9 @@ import { Link, Navigate, useLocation, useParams, useSearchParams } from 'react-r
 import { AnimatePresence, motion } from 'motion/react'
 import { DECKS, TONE } from '../data/load'
 import { advance, learnRating, nextBatch, startLesson } from '../lib/learn'
-import { getState, newLeftToday, recordReview, sealToday } from '../lib/storage'
+import { getState, newLeftToday, recordPractice, recordReview, sealToday } from '../lib/storage'
 import { shuffle } from '../lib/session'
+import { Rating } from '../lib/srs'
 import { display } from '../lib/items'
 import { COPY, pick } from '../lib/copy'
 import { enter } from '../lib/motion'
@@ -71,12 +72,13 @@ function Lesson({ deck, batch, exitTo, nextTo }) {
     if (finished) setSealedNow(sealToday())
   }, [finished])
 
-  function done({ correct, mode }) {
+  function done({ correct, rating, mode }) {
     const r = advance(lesson, correct)
     if (r.finished) {
-      recordReview(r.finished, learnRating(r.lesson.misses[r.finished]), new Date(), { mode })
+      const final = Math.min(learnRating(r.lesson.misses[r.finished]), rating ?? Rating.Good)
+      recordReview(r.finished, final, new Date(), { mode, correct: true })
       setLearned((l) => [...l, byId.get(r.finished)])
-    }
+    } else if (mode) recordPractice(entry.id, { mode, correct })
     setLesson(r.lesson)
   }
 
@@ -148,7 +150,7 @@ export default function Learn() {
     return (
       <Empty
         title="Por hoy ya aprendiste suficiente."
-        text="Lo nuevo de hoy se fija en el repaso de más tarde. Si te sobra tiempo, repasa o haz práctica libre."
+        text="Lo nuevo de hoy se fija en el repaso de más tarde. Si te sobra tiempo, repasa o practica con tarjetas libres."
         exitTo={exitTo}
         extraTo={`/s/${deck.key}/aprender?${query}`}
       />

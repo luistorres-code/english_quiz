@@ -1,14 +1,19 @@
 import { State } from 'ts-fsrs'
 import { acceptedAnswers, normalize } from './answer'
+import { isLearned } from './srs'
 
-export function modeFor(card, item, { inverso = false, dictado = false, random = Math.random } = {}) {
-  const mature = card?.state === State.Review
-  if (item.deck === 'frases') return mature ? 'type' : 'hint'
-  if (item.deck !== 'vocabulario' || !mature) return 'type'
-  const r = random()
-  if (dictado && r < 0.25) return 'dictado'
-  if (inverso && r < 0.55) return 'reverse'
-  return 'type'
+export const LISTEN_SHARE = 0.3
+
+export function modeFor(card, item, { escucha = true, random = Math.random } = {}) {
+  if (item.deck !== 'vocabulario' || card?.state !== State.Review) return 'type'
+  return escucha && random() < LISTEN_SHARE ? 'dictado' : 'type'
+}
+
+export function freeMode({ dir = 'es', formato = 'escribir' } = {}) {
+  if (formato === 'voltear') return { mode: 'flash', graded: false }
+  if (dir === 'en') return { mode: 'reverse', graded: false }
+  if (dir === 'oido') return { mode: 'dictado' }
+  return { mode: 'type' }
 }
 
 export function shuffle(list, random = Math.random) {
@@ -28,14 +33,17 @@ export function buildQueue({
   category = null,
   free = false,
   limit = Infinity,
-  options = {},
+  escucha = true,
+  dir = 'es',
+  formato = 'escribir',
   random = Math.random,
 }) {
   const pool = category ? items.filter((i) => i.categoria === category) : items
   if (free) {
+    const entry = freeMode({ dir, formato })
     return shuffle(pool, random)
       .slice(0, limit)
-      .map((item) => ({ item, mode: modeFor(cards[item.id], item, { ...options, random }) }))
+      .map((item) => ({ item, ...entry }))
   }
 
   const due = pool.filter((i) => cards[i.id] && cards[i.id].due <= now).sort((a, b) => cards[a.id].due - cards[b.id].due)
@@ -48,7 +56,7 @@ export function buildQueue({
     for (let k = 0; k < 2 && d < due.length; k++) out.push(due[d++])
     if (n < fresh.length) out.push(fresh[n++])
   }
-  return out.map((item) => ({ item, mode: modeFor(cards[item.id], item, { ...options, random }) }))
+  return out.map((item) => ({ item, mode: modeFor(cards[item.id], item, { escucha, random }) }))
 }
 
 export function shouldRequeue(card, now = new Date(), windowMinutes = 20) {
@@ -70,10 +78,21 @@ export function summarize(items, cards, now = new Date()) {
     if (!c) fresh++
     else {
       if (c.due <= now) due++
-      if (c.state === State.Review) learned++
+      if (isLearned(c)) learned++
     }
   }
   return { due, fresh, learned, total: items.length }
+}
+
+export function nextDue(items, cards, now = new Date(), windowMinutes = 60) {
+  const upcoming = items
+    .map((i) => cards[i.id]?.due)
+    .filter((d) => d && d > now)
+    .sort((a, b) => a - b)
+  if (!upcoming.length) return null
+  const at = upcoming[0]
+  const until = +at + windowMinutes * 60_000
+  return { at, count: upcoming.filter((d) => d <= until).length }
 }
 
 export function pickDistractors(item, pool, n = 3, random = Math.random) {

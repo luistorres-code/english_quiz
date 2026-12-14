@@ -147,32 +147,23 @@ export default function Settings() {
               ]}
             />
           </Option>
-          <Option title="Dictado" text="En el repaso, a veces escuchas la palabra y la escribes. Necesita una voz en inglés en el dispositivo.">
+          <Option
+            title="Escucha en el repaso"
+            text="Cerca de un tercio de las palabras que ya sabes te llegan solo por audio: escuchas y las escribes. Si fallas, vuelve antes, sin castigarte lo que sí sabes escribir. Necesita una voz en inglés en el dispositivo."
+          >
             <Segmented
-              id="dictation"
-              label="Dictado"
-              value={settings.dictado !== false}
-              onChange={(v) => setSetting('dictado', v)}
+              id="listen-mode"
+              label="Escucha en el repaso"
+              value={settings.escucha !== false}
+              onChange={(v) => setSetting('escucha', v)}
               options={[
-                { value: true, label: 'Sí' },
-                { value: false, label: 'No' },
+                { value: true, label: 'Sí', hint: 'recomendado' },
+                { value: false, label: 'No', hint: 'solo escribir' },
               ]}
             />
           </Option>
-          <Option title="Voz" text="La que lee las palabras, las frases y el dictado. Automática usa la mejor que tenga este dispositivo.">
+          <Option title="Voz" text="La que lee las palabras, las frases y la escucha. Automática usa la mejor que tenga este dispositivo.">
             <VoicePicker value={settings.voz} />
-          </Option>
-          <Option title="También al revés" text="Por defecto siempre escribes en inglés. Actívalo para que a veces veas el inglés y escribas el español.">
-            <Segmented
-              id="reverse"
-              label="También al revés"
-              value={Boolean(settings.inverso)}
-              onChange={(v) => setSetting('inverso', v)}
-              options={[
-                { value: false, label: 'Solo inglés', hint: 'español → EN' },
-                { value: true, label: 'Ambos', hint: 'EN → español' },
-              ]}
-            />
           </Option>
         </Card>
 

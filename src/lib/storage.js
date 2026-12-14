@@ -1,19 +1,23 @@
 import { useSyncExternalStore } from 'react'
 import { review } from './srs'
 import { dayKey } from './dates'
+import { addPass, skillOfMode } from './skills'
 import { apiMode, applyServer, emptySync, makeEvent, markDay, markReading, reviveSync } from './sync'
 
 export const APP = 'englifish'
 
 const KEY = 'englifish:v1'
 
+const VERSION = 2
+
 const defaults = () => ({
-  version: 1,
+  version: VERSION,
   cards: {},
   days: {},
   lecturas: {},
+  skills: {},
   sync: emptySync(),
-  settings: { newPerDay: 15, nuevas: 'tema', inverso: false, dictado: true, voz: null },
+  settings: { newPerDay: 15, nuevas: 'tema', escucha: true, voz: null },
 })
 
 function reviveCard(c) {
@@ -24,7 +28,19 @@ function revive(raw) {
   const base = defaults()
   const cards = {}
   for (const [id, c] of Object.entries(raw?.cards ?? {})) cards[id] = reviveCard(c)
-  return { ...base, cards, days: raw?.days ?? {}, lecturas: raw?.lecturas ?? {}, sync: reviveSync(raw?.sync), settings: { ...base.settings, ...raw?.settings } }
+  const settings = { ...base.settings, ...raw?.settings }
+  if ((raw?.version ?? 1) < 2) settings.escucha = raw?.settings?.dictado !== false
+  delete settings.dictado
+  delete settings.inverso
+  return {
+    ...base,
+    cards,
+    days: raw?.days ?? {},
+    lecturas: raw?.lecturas ?? {},
+    skills: raw?.skills ?? {},
+    sync: reviveSync(raw?.sync),
+    settings,
+  }
 }
 
 function load() {
@@ -64,20 +80,35 @@ export function newLeftToday(s = state, now = new Date()) {
   return Math.max(0, s.settings.newPerDay - (s.days[dayKey(now)]?.newSeen ?? 0))
 }
 
+function logged(s, itemId, { mode, rating, correct, now }) {
+  const event = makeEvent(itemId, { id: crypto.randomUUID(), mode, rating, correct, now })
+  return { ...s.sync, outbox: [...s.sync.outbox, event] }
+}
+
 export function recordReview(id, rating, now = new Date(), { mode = 'type', correct = rating > 1 } = {}) {
+  const api = apiMode(mode)
   setState((s) => {
     const prev = s.cards[id]
     const key = dayKey(now)
     const day = s.days[key] ?? emptyDay()
-    const event = makeEvent(id, { id: crypto.randomUUID(), mode: apiMode(mode), rating, correct, now })
     return {
       ...s,
       cards: { ...s.cards, [id]: review(prev, rating, now) },
+      skills: correct ? addPass(s.skills, id, skillOfMode(api)) : s.skills,
       days: { ...s.days, [key]: { ...day, reviews: day.reviews + 1, newSeen: day.newSeen + (prev ? 0 : 1) } },
-      sync: markDay({ ...s.sync, outbox: [...s.sync.outbox, event] }, key),
+      sync: markDay(logged(s, id, { mode: api, rating, correct, now }), key),
     }
   })
   return state.cards[id]
+}
+
+export function recordPractice(id, { mode = 'choice', correct = true } = {}, now = new Date()) {
+  const api = apiMode(mode)
+  setState((s) => ({
+    ...s,
+    skills: correct ? addPass(s.skills, id, skillOfMode(api)) : s.skills,
+    sync: logged(s, id, { mode: api, rating: null, correct, now }),
+  }))
 }
 
 export function recordReading(id, good, total, now = new Date()) {
@@ -101,7 +132,7 @@ export function setSetting(name, value) {
 }
 
 export function applySync(sent, payload) {
-  setState((s) => applyServer(s, sent, payload))
+  setState((s) => applyServer(s, sent, payload, { skillOfPass: skillOfMode, addPass }))
 }
 
 export function adoptUser(userId) {

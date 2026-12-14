@@ -117,3 +117,13 @@ export function checkAnswer(input, es) {
   if (close) return { result: 'close', match: close.raw }
   return { result: 'wrong' }
 }
+
+export function diffRange(expected, given) {
+  const t = [...String(expected ?? '').toLowerCase()]
+  const g = [...String(given ?? '').toLowerCase()]
+  let start = 0
+  while (start < g.length && start < t.length && g[start] === t[start]) start++
+  let end = 0
+  while (end < g.length - start && end < t.length - start && g[g.length - 1 - end] === t[t.length - 1 - end]) end++
+  return { start, end: Math.max(start, g.length - end) }
+}

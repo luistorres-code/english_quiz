@@ -18,12 +18,13 @@ export default function ItemExercise({ item, mode, graded = true, blind = false,
   const voice = useEnglishVoice()
   const accept = useMemo(() => (item.deck === 'vocabulario' || item.deck === 'slang' ? enAccepted(item, poolOf(item)) : null), [item])
   const options = useMemo(() => (mode === 'choice' && item.deck !== 'frases' ? choicesFor(item) : null), [item, mode])
+  const tagged = (m) => (r) => onDone(m === 'intro' ? r : { ...r, mode: m })
   if (item.deck === 'frases') {
-    const m = mode === 'choice' ? 'hint' : mode
-    return <FraseExercise item={item} mode={m} graded={graded} blind={blind} card={card} onDone={(r) => onDone({ ...r, mode: m })} />
+    const m = mode === 'choice' ? 'hint' : mode === 'reverse' || mode === 'dictado' ? 'type' : mode
+    return <FraseExercise item={item} mode={m} graded={graded} blind={blind} card={card} onDone={tagged(m)} />
   }
   let m = mode
   if (m === 'choice' && options.length < 2) m = 'type'
   if (m === 'dictado' && !voice) m = 'type'
-  return <WordExercise key={m} item={item} mode={m} options={options} accept={accept} graded={graded} card={card} onDone={(r) => onDone({ ...r, mode: m })} />
+  return <WordExercise key={m} item={item} mode={m} options={options} accept={accept} graded={graded} card={card} onDone={tagged(m)} />
 }

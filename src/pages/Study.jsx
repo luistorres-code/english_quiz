@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react'
 import { Link, Navigate, useLocation, useParams, useSearchParams } from 'react-router'
 import { AnimatePresence, motion } from 'motion/react'
 import { getDeck, TONE } from '../data/load'
-import { getState, newLeftToday, recordReview, sealToday, useProgress } from '../lib/storage'
-import { buildQueue, modeFor, requeue, shouldRequeue } from '../lib/session'
-import { Rating } from '../lib/srs'
+import { getState, newLeftToday, recordPractice, recordReview, sealToday, useProgress } from '../lib/storage'
+import { buildQueue, modeFor, nextDue, requeue, shouldRequeue } from '../lib/session'
 import { COPY, pick } from '../lib/copy'
+import { formatInterval } from '../lib/dates'
 import { enter } from '../lib/motion'
 import { buttonClass } from '../components/Page.jsx'
 import SessionSummary from '../components/SessionSummary.jsx'
@@ -13,13 +13,13 @@ import FreeSetup from '../components/FreeSetup.jsx'
 import ItemExercise from '../components/ItemExercise.jsx'
 import { CloseLink, frame, SessionHeader } from '../components/StudyFrame.jsx'
 
-const optionsOf = (s) => ({ inverso: s.settings.inverso, dictado: s.settings.dictado })
+const escuchaOn = (s) => s.settings.escucha !== false
 
-function makeQueue(deck, category, free, limit) {
+function makeQueue(deck, category, free, limit, dir, formato) {
   const s = getState()
   const now = new Date()
   const newLimit = s.settings.nuevas === 'mezcladas' ? newLeftToday(s, now) : 0
-  return buildQueue({ items: deck.items, cards: s.cards, now, newLimit, category, free, limit, options: optionsOf(s) })
+  return buildQueue({ items: deck.items, cards: s.cards, now, newLimit, category, free, limit, escucha: escuchaOn(s), dir, formato })
 }
 
 function exitPath(deck, category) {
@@ -28,8 +28,8 @@ function exitPath(deck, category) {
   return `/s/${deck.key}${category ? `?categoria=${encodeURIComponent(category)}` : ''}`
 }
 
-function Session({ deck, category, free, limit }) {
-  const [session, setSession] = useState(() => ({ queue: makeQueue(deck, category, free, limit), index: 0, results: [] }))
+function Session({ deck, category, free, limit, dir, formato }) {
+  const [session, setSession] = useState(() => ({ queue: makeQueue(deck, category, free, limit, dir, formato), index: 0, results: [] }))
   const [sealedNow, setSealedNow] = useState(false)
   const [emptyMsg] = useState(() => pick(COPY.empty))
   const progress = useProgress()
@@ -47,19 +47,27 @@ function Session({ deck, category, free, limit }) {
     if (finished) setSealedNow(sealToday())
   }, [finished])
 
+  const graded = entry?.graded !== false
+  const upcoming = queue.length === 0 ? nextDue(deck.items, progress.cards) : null
+
   function handleDone({ rating, correct, mode: done }) {
+    if (!graded) {
+      recordPractice(entry.item.id, { mode: done, correct })
+      setSession((s) => ({ ...s, index: s.index + 1, results: [...s.results, { item: entry.item, correct }] }))
+      return
+    }
     const now = new Date()
     const updated = recordReview(entry.item.id, rating, now, { mode: done, correct })
     setSession((s) => {
-      const again = free ? rating === Rating.Again : shouldRequeue(updated, now)
-      const mode = modeFor(updated, entry.item, optionsOf(getState()))
+      const again = shouldRequeue(updated, now)
+      const mode = free ? entry.mode : modeFor(updated, entry.item, { escucha: escuchaOn(getState()) })
       const next = again ? requeue(s.queue, s.index, { item: entry.item, mode }) : s.queue
       return { queue: next, index: s.index + 1, results: [...s.results, { item: entry.item, correct }] }
     })
   }
 
-  const again = () => setSession({ queue: makeQueue(deck, category, free, limit), index: 0, results: [] })
-  const canGoAgain = finished && (free || makeQueue(deck, category, free, limit).length > 0)
+  const again = () => setSession({ queue: makeQueue(deck, category, free, limit, dir, formato), index: 0, results: [] })
+  const canGoAgain = finished && (free || makeQueue(deck, category, free, limit, dir, formato).length > 0)
   const tone = TONE[entry ? getDeck(entry.item.deck).tone : deck.tone]
 
   return (
@@ -72,7 +80,13 @@ function Session({ deck, category, free, limit }) {
             Done!
           </p>
           <p className="mt-5 font-display text-2xl leading-snug">{emptyMsg}</p>
-          <p className="mt-2 text-muted">{setupTo ? 'Vuelve más tarde, o haz práctica libre.' : 'Vuelve más tarde.'}</p>
+          <p className="mt-2 text-muted">
+            {upcoming
+              ? `Próximo repaso en ${formatInterval(upcoming.at - new Date())} · ${upcoming.count} ${upcoming.count === 1 ? 'tarjeta' : 'tarjetas'}.`
+              : setupTo
+                ? 'Vuelve más tarde, o practica con tarjetas libres.'
+                : 'Vuelve más tarde.'}
+          </p>
           <div className="mt-8 grid w-full max-w-sm gap-3">
             {learnTo && (
               <Link to={learnTo} className={buttonClass('primary', deck.tone)}>
@@ -81,7 +95,7 @@ function Session({ deck, category, free, limit }) {
             )}
             {setupTo && (
               <Link to={setupTo} className={buttonClass(learnTo ? 'secondary' : 'primary')}>
-                Práctica libre
+                Tarjetas libres
               </Link>
             )}
             <Link to={exitTo} className={buttonClass('quiet')}>
@@ -94,7 +108,7 @@ function Session({ deck, category, free, limit }) {
       ) : (
         <AnimatePresence mode="wait">
           <motion.div key={index} {...enter} className="flex flex-1 flex-col pt-8 md:pt-14">
-            <ItemExercise item={entry.item} mode={entry.mode} card={progress.cards[entry.item.id]} onDone={handleDone} />
+            <ItemExercise item={entry.item} mode={entry.mode} graded={graded} card={progress.cards[entry.item.id]} onDone={handleDone} />
           </motion.div>
         </AnimatePresence>
       )}
@@ -113,6 +127,8 @@ export default function Study() {
   const category = params.get('categoria')
   const free = params.get('modo') === 'libre'
   const n = params.get('n')
+  const dir = ['es', 'en', 'oido'].includes(params.get('dir')) ? params.get('dir') : 'es'
+  const formato = params.get('formato') === 'voltear' ? 'voltear' : 'escribir'
 
   if (free && !n) {
     return (
@@ -131,6 +147,8 @@ export default function Study() {
       deck={deck}
       category={category}
       free={free}
+      dir={dir}
+      formato={formato}
       limit={free && n !== 'todas' ? Math.max(1, Number(n) || Infinity) : Infinity}
     />
   )
