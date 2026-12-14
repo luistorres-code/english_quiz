@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import { review } from './srs'
 import { dayKey } from './dates'
+import { newsPaused } from './pace'
 import { addPass, skillOfMode } from './skills'
 import { apiMode, applyServer, emptySync, makeEvent, markDay, markReading, reviveSync } from './sync'
 
@@ -8,7 +9,9 @@ export const APP = 'englifish'
 
 const KEY = 'englifish:v1'
 
-const VERSION = 2
+const VERSION = 3
+
+const FULL_RESYNC_BEFORE = 3
 
 const defaults = () => ({
   version: VERSION,
@@ -29,7 +32,12 @@ function reviveCard(c) {
   }
 }
 
-function revive(raw) {
+function resync(raw) {
+  const sync = reviveSync(raw?.sync)
+  return (raw?.version ?? 1) < FULL_RESYNC_BEFORE ? { ...sync, cursor: 0 } : sync
+}
+
+export function revive(raw) {
   const base = defaults()
   const cards = {}
   for (const [id, c] of Object.entries(raw?.cards ?? {})) cards[id] = reviveCard(c)
@@ -43,7 +51,7 @@ function revive(raw) {
     days: raw?.days ?? {},
     lecturas: raw?.lecturas ?? {},
     skills: raw?.skills ?? {},
-    sync: reviveSync(raw?.sync),
+    sync: resync(raw),
     settings,
   }
 }
@@ -112,6 +120,7 @@ export function recordTime(seconds, now = new Date()) {
 }
 
 export function newLeftToday(s = state, now = new Date()) {
+  if (newsPaused(s.cards, now)) return 0
   return Math.max(0, s.settings.newPerDay - (s.days[dayKey(now)]?.newSeen ?? 0))
 }
 

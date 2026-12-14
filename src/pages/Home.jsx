@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import { motion } from "motion/react";
 import { ALL, DECKS, LECTURAS, POINTS, SLANG, TONE } from "../data/load";
 import { newLeftToday, useProgress } from "../lib/storage";
+import { BACKLOG_LIMIT, dueCount, ROUND_SIZE } from "../lib/pace";
 import { nextDue, summarize } from "../lib/session";
 import { SKILLS, skillSummary } from "../lib/skills";
 import { formatInterval } from "../lib/dates";
@@ -40,6 +41,8 @@ export default function Home() {
 	const decks = DECKS.map((d) => ({ deck: d, ...summarize(d.items, progress.cards, now) }));
 	const due = decks.reduce((n, d) => n + d.due, 0);
 	const newLeft = newLeftToday(progress, now);
+	const backlog = dueCount(progress.cards, now);
+	const paused = backlog > BACKLOG_LIMIT;
 	const mixedNew = progress.settings.nuevas === "mezcladas";
 	const fresh = mixedNew
 		? Math.min(
@@ -97,7 +100,7 @@ export default function Home() {
 									{fresh > 0 && ` · ${fresh} ${fresh === 1 ? "nueva mezclada" : "nuevas mezcladas"}`}
 								</p>
 								<Link to="/s/todo/estudiar" className={`${buttonClass("primary")} mt-4 w-full bg-deep-ink! text-deep! md:w-auto`}>
-									Empezar repaso
+									{pending > ROUND_SIZE ? `Empezar ronda de ${ROUND_SIZE}` : "Empezar repaso"}
 								</Link>
 							</>
 						) : (
@@ -135,7 +138,13 @@ export default function Home() {
 								</div>
 							</>
 						) : (
-							<p className="mt-1 text-sm opacity-80">{anyUnseen ? "Listo por hoy. Lo nuevo se fija en el repaso de más tarde; mañana siguen más." : "Ya viste todo. Solo queda repasar."}</p>
+							<p className="mt-1 text-sm opacity-80">
+								{paused
+									? `En pausa: tienes ${backlog} repasos pendientes. Las nuevas vuelven cuando bajen de ${BACKLOG_LIMIT}, para que no se te junte todo.`
+									: anyUnseen
+										? "Listo por hoy. Lo nuevo se fija en el repaso de más tarde; mañana siguen más."
+										: "Ya viste todo. Solo queda repasar."}
+							</p>
 						)}
 						{pending === 0 && (
 							<Link to="/s/todo/estudiar?modo=libre" className="mt-4 inline-block text-sm font-semibold underline-offset-4 opacity-80 hover:underline">

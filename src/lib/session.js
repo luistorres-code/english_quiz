@@ -1,6 +1,7 @@
 import { State } from 'ts-fsrs'
 import { acceptedAnswers, normalize } from './answer'
 import { isLearned } from './srs'
+import { byRisk } from './pace'
 
 export const LISTEN_SHARE = 0.3
 
@@ -36,6 +37,7 @@ export function buildQueue({
   escucha = true,
   dir = 'es',
   formato = 'escribir',
+  round = Infinity,
   random = Math.random,
 }) {
   const pool = category ? items.filter((i) => i.categoria === category) : items
@@ -46,7 +48,11 @@ export function buildQueue({
       .map((item) => ({ item, ...entry }))
   }
 
-  const due = pool.filter((i) => cards[i.id] && cards[i.id].due <= now).sort((a, b) => cards[a.id].due - cards[b.id].due)
+  const due = byRisk(
+    pool.filter((i) => cards[i.id] && cards[i.id].due <= now),
+    cards,
+    now,
+  ).slice(0, round)
   const fresh = pool.filter((i) => !cards[i.id]).slice(0, Math.max(0, newLimit))
 
   const out = []

@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { getDeck, TONE } from '../data/load'
 import { getState, newLeftToday, recordPractice, recordReview, sealToday, useProgress } from '../lib/storage'
 import { buildQueue, modeFor, nextDue, requeue, shouldRequeue } from '../lib/session'
+import { duePending, ROUND_SIZE } from '../lib/pace'
 import { COPY, pick } from '../lib/copy'
 import { formatInterval } from '../lib/dates'
 import { enter } from '../lib/motion'
@@ -19,7 +20,8 @@ function makeQueue(deck, category, free, limit, dir, formato) {
   const s = getState()
   const now = new Date()
   const newLimit = s.settings.nuevas === 'mezcladas' ? newLeftToday(s, now) : 0
-  return buildQueue({ items: deck.items, cards: s.cards, now, newLimit, category, free, limit, escucha: escuchaOn(s), dir, formato })
+  const round = free ? Infinity : ROUND_SIZE
+  return buildQueue({ items: deck.items, cards: s.cards, now, newLimit, category, free, limit, escucha: escuchaOn(s), dir, formato, round })
 }
 
 function exitPath(deck, category) {
@@ -104,7 +106,14 @@ function Session({ deck, category, free, limit, dir, formato }) {
           </div>
         </motion.div>
       ) : finished ? (
-        <SessionSummary results={results} sealedNow={sealedNow} exitTo={exitTo} onAgain={canGoAgain ? again : null} setupTo={free ? setupTo : null} />
+        <SessionSummary
+          results={results}
+          sealedNow={sealedNow}
+          exitTo={exitTo}
+          onAgain={canGoAgain ? again : null}
+          setupTo={free ? setupTo : null}
+          left={free ? 0 : duePending(deck.items, progress.cards, new Date())}
+        />
       ) : (
         <AnimatePresence mode="wait">
           <motion.div key={index} {...enter} className="flex flex-1 flex-col pt-8 md:pt-14">

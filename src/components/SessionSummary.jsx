@@ -7,7 +7,7 @@ import { buttonClass } from './Page.jsx'
 import { SealStamp } from './Seal.jsx'
 import { display } from '../lib/items'
 
-export default function SessionSummary({ results, sealedNow, exitTo, onAgain, setupTo }) {
+export default function SessionSummary({ results, sealedNow, exitTo, onAgain, setupTo, left = 0 }) {
   const [msg] = useState(() => pick(COPY.end))
 
   const firstTry = new Map()
@@ -25,6 +25,11 @@ export default function SessionSummary({ results, sealedNow, exitTo, onAgain, se
       <SealStamp />
       <h2 className="mt-8 font-display text-2xl leading-snug md:text-3xl">{msg}</h2>
       {sealedNow && <p className="mt-2 text-sm text-muted">Día sellado. Tu racha sigue viva.</p>}
+      {left > 0 && (
+        <p className="mt-2 text-sm text-muted">
+          {left === 1 ? 'Queda 1 repaso pendiente.' : `Quedan ${left} repasos pendientes.`} Puedes seguir con otra ronda o dejarlo para más tarde.
+        </p>
+      )}
 
       <dl className="mt-8 grid w-full grid-cols-2 gap-3">
         <div className="rounded-2xl border border-line bg-surface p-4 shadow-soft">

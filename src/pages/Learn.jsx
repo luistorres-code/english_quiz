@@ -13,6 +13,7 @@ import { buttonClass } from '../components/Page.jsx'
 import { SealStamp } from '../components/Seal.jsx'
 import { CloseLink, frame, SessionHeader } from '../components/StudyFrame.jsx'
 import ItemExercise from '../components/ItemExercise.jsx'
+import { BACKLOG_LIMIT, dueCount, newsPaused } from '../lib/pace'
 
 export const BATCH = 8
 
@@ -98,16 +99,18 @@ function Lesson({ deck, batch, exitTo, nextTo }) {
   )
 }
 
-function Empty({ title, text, exitTo, extraTo }) {
+function Empty({ title, text, exitTo, extraTo, done = true }) {
   return (
     <div className={frame}>
       <header className="flex items-center py-2">
         <CloseLink to={exitTo} />
       </header>
       <motion.div {...enter} className="flex flex-1 flex-col items-center justify-center text-center">
-        <p lang="en" className="font-wordmark text-7xl text-ok">
-          Done!
-        </p>
+        {done && (
+          <p lang="en" className="font-wordmark text-7xl text-ok">
+            Done!
+          </p>
+        )}
         <p className="mt-5 font-display text-2xl leading-snug">{title}</p>
         <p className="mt-2 max-w-md text-muted">{text}</p>
         <div className="mt-8 grid w-full max-w-sm gap-3">
@@ -137,7 +140,7 @@ export default function Learn() {
     if (!deck) return null
     const s = getState()
     const left = extra ? BATCH : newLeftToday(s)
-    return { left, batch: nextBatch(deck.items, s.cards, { size: Math.min(BATCH, left), category }) }
+    return { left, paused: newsPaused(s.cards), due: dueCount(s.cards), batch: nextBatch(deck.items, s.cards, { size: Math.min(BATCH, left), category }) }
   }, [location.key])
 
   if (!deck) return <Navigate to="/" replace />
@@ -145,6 +148,18 @@ export default function Learn() {
   const query = new URLSearchParams({ ...(category ? { categoria: category } : {}), ...(from ? { desde: from } : {}) })
   const sameTopic = `/s/${deck.key}/aprender${query.size ? `?${query}` : ''}`
 
+  if (plan.left <= 0 && plan.paused) {
+    query.set('extra', '1')
+    return (
+      <Empty
+        done={false}
+        title="Primero, pon al día tu repaso."
+        text={`Tienes ${plan.due} repasos pendientes. Las palabras nuevas vuelven cuando bajen de ${BACKLOG_LIMIT}; así no se te junta todo.`}
+        exitTo={exitTo}
+        extraTo={`/s/${deck.key}/aprender?${query}`}
+      />
+    )
+  }
   if (plan.left <= 0) {
     query.set('extra', '1')
     return (

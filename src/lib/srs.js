@@ -31,6 +31,10 @@ export function gradeFor({ correct, assisted = false, mode = null }) {
   return assisted ? Rating.Hard : Rating.Good
 }
 
+export function retrievability(card, now = new Date()) {
+  return scheduler.get_retrievability(card, now, false)
+}
+
 export function isLearned(card) {
   return card?.state === State.Review && (card.scheduled_days ?? 0) >= LEARNED_DAYS
 }
