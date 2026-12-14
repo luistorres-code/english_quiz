@@ -10,6 +10,7 @@ import { Wordmark } from '../components/Seal.jsx'
 import Segmented from '../components/Segmented.jsx'
 import { AppVersion } from '../components/Update.jsx'
 import Reminders from '../components/Reminders.jsx'
+import Digest from '../components/Digest.jsx'
 import { disableReminders } from '../lib/reminders'
 
 const THEMES = [
@@ -171,6 +172,8 @@ export default function Settings() {
         </Card>
 
         <Reminders appName="EngliFish" />
+
+        <Digest appName="EngliFish" color="#f2653f" />
 
         <Card title="Cuenta">
           <p className="text-[15px] font-medium break-all">{account?.user?.email}</p>
