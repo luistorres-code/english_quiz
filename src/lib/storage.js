@@ -21,7 +21,12 @@ const defaults = () => ({
 })
 
 function reviveCard(c) {
-  return { ...c, due: new Date(c.due), last_review: c.last_review ? new Date(c.last_review) : undefined }
+  return {
+    ...c,
+    due: new Date(c.due),
+    last_review: c.last_review ? new Date(c.last_review) : undefined,
+    learned_at: c.learned_at ? new Date(c.learned_at) : undefined,
+  }
 }
 
 function revive(raw) {
@@ -74,7 +79,37 @@ export function useProgress() {
   return useSyncExternalStore(subscribe, getState)
 }
 
-const emptyDay = () => ({ reviews: 0, newSeen: 0, sealed: false })
+const emptyDay = () => ({ reviews: 0, newSeen: 0, sealed: false, seconds: {} })
+
+const DEVICE_KEY = `${APP}:device`
+let device = null
+
+export function deviceId() {
+  if (device) return device
+  try {
+    device = localStorage.getItem(DEVICE_KEY)
+  } catch {}
+  if (!device) {
+    device = crypto.randomUUID()
+    try {
+      localStorage.setItem(DEVICE_KEY, device)
+    } catch {}
+  }
+  return device
+}
+
+export const MAX_DAY_SECONDS = 86400
+
+export function recordTime(seconds, now = new Date()) {
+  if (!(seconds > 0)) return
+  const key = dayKey(now)
+  const id = deviceId()
+  setState((s) => {
+    const day = s.days[key] ?? emptyDay()
+    const mine = Math.min(MAX_DAY_SECONDS, (day.seconds?.[id] ?? 0) + Math.round(seconds))
+    return { ...s, days: { ...s.days, [key]: { ...day, seconds: { ...day.seconds, [id]: mine } } }, sync: markDay(s.sync, key) }
+  })
+}
 
 export function newLeftToday(s = state, now = new Date()) {
   return Math.max(0, s.settings.newPerDay - (s.days[dayKey(now)]?.newSeen ?? 0))

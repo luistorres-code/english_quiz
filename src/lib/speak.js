@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { chooseVoice, rankVoices } from './voices'
 import { getState } from './storage'
+import { touchClock } from './clock'
 
 const LANG = 'en-US'
 
@@ -43,5 +44,7 @@ export function speak(text, rate = 0.9, voice) {
   u.lang = LANG
   u.voice = voice ?? englishVoice() ?? null
   u.rate = rate
+  u.onend = touchClock
+  touchClock()
   synth.speak(u)
 }

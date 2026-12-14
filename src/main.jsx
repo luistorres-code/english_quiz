@@ -6,6 +6,7 @@ import './lib/theme.js'
 import App from './App.jsx'
 import { startSync } from './lib/syncer'
 import { startUpdates } from './lib/update'
+import { refreshReminders } from './lib/reminders'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -15,3 +16,4 @@ createRoot(document.getElementById('root')).render(
 
 startSync()
 startUpdates()
+refreshReminders()

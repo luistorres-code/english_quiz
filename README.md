@@ -59,7 +59,7 @@ Si fallas, baja un escalón y vuelve en un momento. Cuando la dominas, entra a t
 | **Tarjetas libres** | Cuando quieras, sin límite: eliges qué, cuántas y cómo: producir o escuchar (con nota), o reconocer y voltear (calentamiento sin nota). |
 | **Por habilidad** | Inicio muestra cuántas tarjetas ya escuchaste, leíste y escribiste bien. |
 | **Buscador** | *¿Cómo se dice “cita”?* En español o en inglés. |
-| **Racha** | Cada día que terminas una sesión se marca con un sello. |
+| **Racha** | Cada día que terminas una sesión se marca con un sello de tinta, como los de la escuela. Tocando la racha ves tu progreso: tiempo de estudio, palabras nuevas y aprendidas, y los días sellados de la semana, el mes o el año. |
 
 ## Pequeños detalles
 
@@ -81,6 +81,8 @@ Si fallas, baja un escalón y vuelve en un momento. Cuando la dominas, entra a t
 ## En tu teléfono o iPad
 
 Pensada primero para el teléfono, se ve igual de bien en iPad y en computadora. Para tenerla como app: ábrela en **Safari** → **Compartir** → **Agregar a pantalla de inicio**. Funciona **sin internet**.
+
+**Recordatorios:** en **Ajustes → Recordatorios** eliges una o dos horas al día. El aviso solo llega si ese día todavía no sellas. En iPhone y iPad funciona solo con EngliFish instalada en la pantalla de inicio: ábrela en Safari → Compartir → Agregar a pantalla de inicio, y actívalo desde el ícono.
 
 ## Agregar contenido
 

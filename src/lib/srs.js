@@ -9,8 +9,16 @@ export const GRADES = [Rating.Again, Rating.Hard, Rating.Good]
 
 export const LEARNED_DAYS = 7
 
+export function learnedAt(card) {
+  if (!card) return undefined
+  return card.learned_at ?? (isLearned(card) ? card.last_review : undefined)
+}
+
 export function review(card, rating, now = new Date()) {
-  return scheduler.next(card ?? createEmptyCard(now), now, rating).card
+  const { learned_at, ...plain } = card ?? createEmptyCard(now)
+  const next = scheduler.next(plain, now, rating).card
+  const learned = learnedAt(card) ?? (isLearned(next) ? now : undefined)
+  return learned ? { ...next, learned_at: learned } : next
 }
 
 export function previewIntervals(card, now = new Date()) {

@@ -15,8 +15,10 @@ import Settings from './pages/Settings.jsx'
 import Slang from './pages/Slang.jsx'
 import SlangPractice from './pages/SlangPractice.jsx'
 import Account from './pages/Account.jsx'
+import Progress from './pages/Progress.jsx'
 import { isActive, useAccount } from './lib/account'
 import { UpdateBanner } from './components/Update.jsx'
+import { useStudyClock } from './lib/clock'
 
 function Shell() {
   const studying = useMatch('/s/:deck/estudiar')
@@ -25,6 +27,7 @@ function Shell() {
   const reading = useMatch('/lecturas/:id')
   const slang = useMatch('/slang/practicar')
   const full = studying || learning || mock || reading || slang
+  useStudyClock(Boolean(full))
   return (
     <>
       {!full && <TabBar />}
@@ -43,6 +46,7 @@ function Shell() {
           <Route path="/slang" element={<Slang />} />
           <Route path="/slang/practicar" element={<SlangPractice />} />
           <Route path="/ajustes" element={<Settings />} />
+          <Route path="/progreso" element={<Progress />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>

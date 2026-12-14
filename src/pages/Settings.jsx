@@ -9,6 +9,8 @@ import { Page, PageTitle, buttonClass } from '../components/Page.jsx'
 import { Wordmark } from '../components/Seal.jsx'
 import Segmented from '../components/Segmented.jsx'
 import { AppVersion } from '../components/Update.jsx'
+import Reminders from '../components/Reminders.jsx'
+import { disableReminders } from '../lib/reminders'
 
 const THEMES = [
   { value: 'system', label: 'Sistema' },
@@ -104,6 +106,7 @@ export default function Settings() {
       ? `Hay ${left} ${left === 1 ? 'repaso' : 'repasos'} sin subir (no hay conexión). Si sales ahora se pierden. ¿Salir de todos modos?`
       : '¿Cerrar sesión? Tu progreso queda guardado en tu cuenta y se borra de este dispositivo.'
     if (!confirm(ask)) return
+    await disableReminders().catch(() => {})
     signOut()
     clearLocal()
   }
@@ -166,6 +169,8 @@ export default function Settings() {
             <VoicePicker value={settings.voz} />
           </Option>
         </Card>
+
+        <Reminders appName="EngliFish" />
 
         <Card title="Cuenta">
           <p className="text-[15px] font-medium break-all">{account?.user?.email}</p>

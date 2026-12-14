@@ -14,17 +14,33 @@ export function apiMode(mode) {
   return 'escribir'
 }
 
+export function mergeSeconds(a = {}, b = {}) {
+  const out = { ...a }
+  for (const [device, seconds] of Object.entries(b)) out[device] = Math.max(out[device] ?? 0, seconds)
+  return out
+}
+
 export function mergeDay(a, b) {
   return {
     reviews: Math.max(a?.reviews ?? 0, b?.reviews ?? 0),
     newSeen: Math.max(a?.newSeen ?? 0, b?.newSeen ?? 0),
     sealed: Boolean(a?.sealed || b?.sealed),
+    seconds: mergeSeconds(a?.seconds, b?.seconds),
   }
 }
 
-const same = (a, b) => JSON.stringify(a) === JSON.stringify(b)
+function sameSeconds(a = {}, b = {}) {
+  for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) if ((a[k] ?? 0) !== (b[k] ?? 0)) return false
+  return true
+}
 
-const sameDay = (a, b) => same(mergeDay(a, {}), mergeDay(b, {}))
+export function sameDay(a, b) {
+  const x = mergeDay(a, {})
+  const y = mergeDay(b, {})
+  return x.reviews === y.reviews && x.newSeen === y.newSeen && x.sealed === y.sealed && sameSeconds(x.seconds, y.seconds)
+}
+
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b)
 
 const score = (r) => (r?.total ? r.good / r.total : -1)
 
@@ -49,7 +65,12 @@ export function markReading(sync, id) {
 }
 
 export function reviveCard(c) {
-  return { ...c, due: new Date(c.due), last_review: c.last_review ? new Date(c.last_review) : undefined }
+  return {
+    ...c,
+    due: new Date(c.due),
+    last_review: c.last_review ? new Date(c.last_review) : undefined,
+    learned_at: c.learned_at ? new Date(c.learned_at) : undefined,
+  }
 }
 
 export function buildBody(app, state) {
